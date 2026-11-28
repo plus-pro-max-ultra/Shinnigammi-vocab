@@ -3247,5 +3247,94 @@
         "a": "(b) - the main action comes after ながら"
       }
     ]
+  },
+  {
+    "id": "2026-11-29-sun",
+    "num": 7,
+    "date": "2026-11-29",
+    "lang": "mixed",
+    "title": "Japanese + German - Quiz 7 (weekly checkpoint)",
+    "sections": [
+      {
+        "h": "Japanese part",
+        "en": "(1) [word] 締め切り（しめきり）- what does it mean?\n(2) [word] How do you say \"jet lag\" in Japanese?\n(3) [grammar] Fill in: パーティーの前に飲み物を買って___。(I will buy drinks in advance, before the party.)\n(4) [grammar] Choose: だんだん寒くなって___。(It has been getting colder.) (a) いきました (b) きました\n(5) [grammar] Fill in: 座った___、話しました。(We talked while staying seated.)\n(6) [phrase] Translate to English: コーヒーを飲みながら新聞を読みます。",
+        "zh": "(1)【單字】締め切り（しめきり）是什麼意思?\n(2)【單字】「時差不適」日文怎麼說?\n(3)【文法】填空:パーティーの前に飲み物を買って___。(派對前先把飲料買好。)\n(4)【文法】選擇:だんだん寒くなって___。(天漸漸變冷了。)(a) いきました (b) きました\n(5)【文法】填空:座った___、話しました。(我們坐著聊。)\n(6)【句子】翻譯成英文:コーヒーを飲みながら新聞を読みます。"
+      },
+      {
+        "h": "German part",
+        "en": "(7) [word] verstehen - what does it mean? (answer in English)\n(8) [word] der Termin - what does it mean? (answer in English)\n(9) [grammar] weil or denn? Ich bleibe zu Hause, ___ ich krank bin. (hint: look at the word order)\n(10) [grammar] Fill in: Weißt du, ___ er heute kommt? (whether)\n(11) [grammar] Rewrite with dass: \"Das Konzert ist gut.\" -> Ich finde, ...\n(12) [phrase] Translate to English: Ich weiß nicht, ob der Termin heute ist.",
+        "zh": "(7)【單字】verstehen 是什麼意思?(英文回答)\n(8)【單字】der Termin 是什麼意思?(英文回答)\n(9)【文法】weil 還是 denn?Ich bleibe zu Hause, ___ ich krank bin.(提示:看語序)\n(10)【文法】填空:Weißt du, ___ er heute kommt?(是否)\n(11)【文法】用 dass 改寫:「Das Konzert ist gut.」 -> Ich finde, ...\n(12)【句子】翻譯成英文:Ich weiß nicht, ob der Termin heute ist."
+      },
+      {
+        "h": "Answers 答案",
+        "en": "Answers\n\n(1) deadline\n(2) 時差ぼけ（じさぼけ）\n(3) おきます (買っておきます - buy in advance)\n(4) (b) - the change has continued up to now, so てくる.\n(5) まま (座ったまま - staying seated)\n(6) I read the newspaper while drinking coffee.\n(7) to understand\n(8) appointment\n(9) weil - the verb (bin) is at the end, so only weil fits; denn would need \"ich bin krank\".\n(10) ob\n(11) Ich finde, dass das Konzert gut ist.\n(12) I don't know whether the appointment is today.",
+        "zh": "答案\n\n(1) 截止期限\n(2) 時差ぼけ（じさぼけ）\n(3) おきます(買っておきます - 事先買好)\n(4) (b) - 變化一路持續到現在,所以用 てくる。\n(5) まま(座ったまま - 保持坐著)\n(6) I read the newspaper while drinking coffee.(我邊喝咖啡邊看報紙。)\n(7) to understand\n(8) appointment\n(9) weil - 動詞(bin)在句尾,所以只有 weil 可以;denn 要用 \"ich bin krank\"。\n(10) ob\n(11) Ich finde, dass das Konzert gut ist.\n(12) I don't know whether the appointment is today.(我不知道約會是不是今天。)"
+      }
+    ],
+    "words": [
+      "jpl22-23",
+      "jpl21-30",
+      "jp-447",
+      "jp-108",
+      "de-430",
+      "de-263",
+      "de-380"
+    ],
+    "grammar": [
+      {
+        "point": "Week's coverage",
+        "note": "JP: ておく/てある (L20), ていく/てくる (L21), ながら/まま (L22). DE: weil (L19), dass (L20), ob (L21)."
+      }
+    ],
+    "practice": [
+      {
+        "q": "[word] 締め切り（しめきり）- what does it mean?",
+        "a": "deadline 截止期限"
+      },
+      {
+        "q": "[word] How do you say \"jet lag\" in Japanese?",
+        "a": "時差ぼけ（じさぼけ）"
+      },
+      {
+        "q": "[grammar] Fill in: パーティーの前に飲み物を買って___。(buy in advance)",
+        "a": "おきます"
+      },
+      {
+        "q": "[grammar] Choose: だんだん寒くなって___。(has been getting colder) (a) いきました (b) きました",
+        "a": "(b) - the change continued up to now"
+      },
+      {
+        "q": "[grammar] Fill in: 座った___、話しました。(staying seated)",
+        "a": "まま"
+      },
+      {
+        "q": "[phrase] Translate to English: コーヒーを飲みながら新聞を読みます。",
+        "a": "I read the newspaper while drinking coffee. 我邊喝咖啡邊看報紙。"
+      },
+      {
+        "q": "[word] verstehen - what does it mean?",
+        "a": "to understand"
+      },
+      {
+        "q": "[word] der Termin - what does it mean?",
+        "a": "appointment"
+      },
+      {
+        "q": "[grammar] weil or denn? Ich bleibe zu Hause, ___ ich krank bin.",
+        "a": "weil - the verb is at the end; denn needs V2"
+      },
+      {
+        "q": "[grammar] Fill in: Weißt du, ___ er heute kommt? (whether)",
+        "a": "ob"
+      },
+      {
+        "q": "[grammar] Rewrite with dass: \"Das Konzert ist gut.\" -> Ich finde, ...",
+        "a": "Ich finde, dass das Konzert gut ist."
+      },
+      {
+        "q": "[phrase] Translate to English: Ich weiß nicht, ob der Termin heute ist.",
+        "a": "I don't know whether the appointment is today."
+      }
+    ]
   }
 ]
