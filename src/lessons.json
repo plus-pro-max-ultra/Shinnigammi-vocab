@@ -3336,5 +3336,60 @@
         "a": "I don't know whether the appointment is today."
       }
     ]
+  },
+  {
+    "id": "2026-11-30-de",
+    "num": 22,
+    "date": "2026-11-30",
+    "lang": "de",
+    "title": "German Lesson 22 - indirect questions with question words",
+    "sections": [
+      {
+        "h": "Grammar: question word + verb at the end",
+        "en": "Take a direct question with a question word and tuck it inside another sentence. The question word leads, and the conjugated verb moves to the end:\n\nWo ist der Bahnhof? -> Weißt du, wo der Bahnhof ist? (Do you know where the station is?)\nWann beginnt das Konzert? -> Ich weiß nicht, wann das Konzert beginnt. (I don't know when the concert starts.)\nWoher kommst du? -> Sie fragt, woher ich komme. (She asks where I come from.)\nWer ist das? -> Er fragt, wer das ist. (He asks who that is.)\n\nThe same two rules as ob, weil, and dass:\n1. There is always a comma before the indirect question.\n2. The conjugated verb goes to the final position.\n\nob or a question word? (from Lesson 21)\n- ob: the direct question is a yes/no question. Kommt er? -> ..., ob er kommt.\n- question word: the direct question asks for information (who, when, where, how), so the answer is never just yes or no. Wann kommt er? -> ..., wann er kommt.\n\nThis also makes your questions more polite: Kannst du mir sagen, wie spät es ist? (Can you tell me what time it is?)",
+        "zh": "把一個帶疑問詞的直接問句包進另一個句子裡。疑問詞帶頭,變化動詞移到句尾:\n\nWo ist der Bahnhof? -> Weißt du, wo der Bahnhof ist?(你知道車站在哪裡嗎?)\nWann beginnt das Konzert? -> Ich weiß nicht, wann das Konzert beginnt.(我不知道音樂會幾點開始。)\nWoher kommst du? -> Sie fragt, woher ich komme.(她問我從哪裡來。)\nWer ist das? -> Er fragt, wer das ist.(他問那是誰。)\n\n和 ob、weil、dass 一樣的兩條規則:\n1. 間接問句前面永遠有逗號。\n2. 變化動詞放到最後的位置。\n\n用 ob 還是疑問詞?(複習第 21 課)\n- ob:原來的問題是是非題。Kommt er? -> ..., ob er kommt.\n- 疑問詞:原來的問題在問資訊(誰、何時、哪裡、如何),答案不會只是是或否。Wann kommt er? -> ..., wann er kommt.\n\n這樣問也比較客氣:Kannst du mir sagen, wie spät es ist?(你可以告訴我現在幾點嗎?)"
+      },
+      {
+        "h": "Review words 複習單字",
+        "en": "- wo (de-115) - where\n- wann (de-197) - when\n- wer (de-114) - who\n- wie (de-113) - how\n- welche (de-426) - which\n- woher (de-116) - where from",
+        "zh": "- wo (de-115) - where\n- wann (de-197) - when\n- wer (de-114) - who\n- wie (de-113) - how\n- welche (de-426) - which\n- woher (de-116) - where from"
+      }
+    ],
+    "words": [
+      "de-115",
+      "de-197",
+      "de-114",
+      "de-113",
+      "de-426",
+      "de-116"
+    ],
+    "grammar": [
+      {
+        "point": "indirect questions with W-words",
+        "note": "question word + subject + verb-final; comma before; ob for yes/no vs W-word for information questions"
+      }
+    ],
+    "practice": [
+      {
+        "q": "Fill in the verb: Weißt du, wann das Konzert ___? (beginnt)",
+        "a": "beginnt - verb to the end."
+      },
+      {
+        "q": "ob or wo? Er fragt, ___ der Bahnhof ist. (where)",
+        "a": "wo - it asks for information, not yes/no."
+      },
+      {
+        "q": "Rewrite: \"Woher kommst du?\" -> Sie fragt, ...",
+        "a": "Sie fragt, woher ich komme."
+      },
+      {
+        "q": "Which is correct? (a) Ich weiß nicht, wer das ist. (b) Ich weiß nicht, wer ist das.",
+        "a": "(a) - the conjugated verb goes to the final position."
+      },
+      {
+        "q": "Translate to English: Kannst du mir sagen, wie spät es ist?",
+        "a": "Can you tell me what time it is?"
+      }
+    ]
   }
 ]
