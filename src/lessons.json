@@ -3554,5 +3554,112 @@
         "a": "I always study when I have time."
       }
     ]
+  },
+  {
+    "id": "2026-12-03-jp",
+    "num": 24,
+    "date": "2026-12-03",
+    "lang": "jp",
+    "title": "Japanese - Lesson 24: Phone, Internet and Tech and ～たら (if / when)",
+    "sections": [
+      {
+        "h": "Intro 簡介",
+        "en": "Today: 30 words for phones, the internet and email, and one pattern, ～たら (if / when), plus how to ask for and give advice with it. About 5 minutes.",
+        "zh": "今天學 30 個手機、網路、電子郵件相關單字,再學一個句型「～たら」(如果～/ ～之後),並用它問建議、給建議。約 5 分鐘。"
+      },
+      {
+        "h": "Point: ～たら (if / when)",
+        "en": "～たら (if / when / after): \"if X happens, then Y\" or \"when X is done, then Y.\"\n\nHow to make it: take the plain past (た-form) of a verb, adjective or noun and add ら.\n1) Verb: 食べる→食べたら / 行く→行ったら / 飲む→飲んだら / 来る→来たら / する→したら / 切れる→切れたら\n2) い-adjective: 安い→安かったら (if it is cheap)\n3) Noun / な-adjective: 無料だったら (if it is free) / 雨だったら (if it rains)\n\nWhy it matters: unlike ～と, the second half of ～たら can be a request, an invitation or your own plan (～てください、～ましょう、～たいです). So it is the safe \"if / when\" pattern to use first.\n\nExamples:\n1. 電池が切れたら、充電器を使ってください。\n   でんちがきれたら、じゅうでんきをつかってください。\n   If the battery runs out, please use the charger.\n2. 家に着いたら、メールを送信します。\n   いえについたら、メールをそうしんします。\n   When I get home, I will send an email.\n3. パスワードを忘れたら、設定を開いてください。\n   パスワードをわすれたら、せっていをひらいてください。\n   If you forget the password, please open the settings.\n4. 時間があったら、写真を印刷したいです。\n   じかんがあったら、しゃしんをいんさつしたいです。\n   If I have time, I want to print some photos.\n5. 安かったら、ノートパソコンを買います。\n   やすかったら、ノートパソコンをかいます。\n   If it is cheap, I will buy a laptop.\n\nPoint 2: ～たらいいですか / ～たらどうですか (asking for advice, and giving it)\n1) ～たらいいですか = \"What should I do if ...? / How should I ...?\"  パソコンが壊れたら、どうしたらいいですか。 (If the computer breaks, what should I do?)\n2) ～たらどうですか = \"Why don't you ...? / How about ...?\" (a gentle suggestion)  修理に出したらどうですか。 しゅうりにだしたらどうですか。 (Why don't you take it in for repair?)\nNote: たらどうですか is a suggestion, not a command. Use it with friends and colleagues; to a boss, ～てはいかがですか is politer (later lesson).",
+        "zh": "「～たら」表示「如果～的話 / ～之後」。\n\n接法:動詞、形容詞、名詞都先變成「た形」(過去式),再加「ら」。\n1) 動詞:食べる→食べたら / 行く→行ったら / 飲む→飲んだら / 来る→来たら / する→したら / 切れる→切れたら\n2) い形容詞:安い→安かったら(如果便宜)\n3) 名詞、な形容詞:無料だったら(如果免費)/ 雨だったら(如果下雨)\n\n重點:和「～と」不同,「～たら」後半句可以是請求、邀約或自己的打算(～てください、～ましょう、～たいです)。所以學「如果」時,先用「～たら」最安全。\n\n例句:\n1. 電池が切れたら、充電器を使ってください。\n   でんちがきれたら、じゅうでんきをつかってください。\n   如果電池沒電了,請用充電器。\n2. 家に着いたら、メールを送信します。\n   いえについたら、メールをそうしんします。\n   到家之後,我會寄電子郵件。\n3. パスワードを忘れたら、設定を開いてください。\n   パスワードをわすれたら、せっていをひらいてください。\n   如果忘了密碼,請打開設定。\n4. 時間があったら、写真を印刷したいです。\n   じかんがあったら、しゃしんをいんさつしたいです。\n   如果有時間,我想把照片印出來。\n5. 安かったら、ノートパソコンを買います。\n   やすかったら、ノートパソコンをかいます。\n   如果便宜,我就買筆記型電腦。\n\n第二點:～たらいいですか / ～たらどうですか(問建議、給建議)\n1) ～たらいいですか =「如果～,該怎麼辦?/ 要怎麼做才好?」 パソコンが壊れたら、どうしたらいいですか。(電腦壞了的話,該怎麼辦?)\n2) ～たらどうですか =「要不要～?」(委婉的建議) 修理に出したらどうですか。 しゅうりにだしたらどうですか。(要不要送去修理?)\n注意:たらどうですか 是建議,不是命令。對朋友、同事可以用;對上司要說更禮貌的「～てはいかがですか」(之後的課再學)。"
+      },
+      {
+        "h": "New words 新單字",
+        "en": "Devices 人與機器\njpl24-01. 携帯電話 (けいたいでんわ) [keitaidenwa] - mobile phone; cell phone\njpl24-02. スマホ [sumaho] - smartphone\n   Note: 「スマートフォン」的簡稱。 Short for スマートフォン.\njpl24-03. 充電器 (じゅうでんき) [juudenki] - (battery) charger; AC adapter\njpl24-04. 電池 (でんち) [denchi] - battery; cell\njpl24-05. ノートパソコン [nootopasokon] - laptop (computer); notebook\n   Note: 「パソコン」是複習字。 パソコン is in today's review.\njpl24-06. キーボード [kiiboodo] - keyboard (computer, piano, etc.)\njpl24-07. マウス [mausu] - mouse (computer; also lab mouse)\n   Note: 日文的マウス兩個意思都有，看上下文。 Both senses exist; context decides.\njpl24-08. プリンター [purintaa] - printer\n\nInternet and apps 網路與軟體\njpl24-09. インターネット [intaanetto] - the Internet\njpl24-10. アプリ [apuri] - app; application\n   Note: 「アプリケーション」的簡稱。 Short for アプリケーション.\njpl24-11. サイト [saito] - site; website\njpl24-12. パスワード [pasuwaado] - password\njpl24-13. ログイン [roguin] - login\n   Note: 加 する:ログインする\njpl24-14. ダウンロード [daunroodo] - download\n   Note: 加 する:ダウンロードする\njpl24-15. 接続 (せつぞく) [setsuzoku] - connection; connecting\n   Note: 加 する:接続する\njpl24-16. 電波 (でんぱ) [denpa] - radio wave; signal; reception\n   Note: 電波が悪い = 訊號不好。 電波が悪い = the signal is bad.\n\nActions and settings 操作與設定\njpl24-17. 検索 (けんさく) [kensaku] - search; looking up\n   Note: 加 する:検索する\njpl24-18. 登録 (とうろく) [touroku] - registration; to register\n   Note: 加 する:登録する\njpl24-19. 設定 (せってい) [settei] - settings; configuration; to set up\n   Note: 加 する:設定する\njpl24-20. 保存 (ほぞん) [hozon] - save (to storage); preservation\n   Note: 加 する:保存する\njpl24-21. 削除 (さくじょ) [sakujo] - deletion; erasure\n   Note: 加 する:削除する\njpl24-22. 印刷 (いんさつ) [insatsu] - printing\n   Note: 加 する:印刷する\n\nMessages and power 訊息與電源\njpl24-23. メール [meeru] - email; mail\n   Note: 加 する:メールする\njpl24-24. 送信 (そうしん) [soushin] - sending; transmission\n   Note: 加 する:送信する\njpl24-25. 受信 (じゅしん) [jushin] - receiving (a message, email)\n   Note: 加 する:受信する\njpl24-26. 返信 (へんしん) [henshin] - reply (to an email or letter)\n   Note: 加 する:返信する\njpl24-27. 添付 (てんぷ) [tenpu] - attaching (files, documents)\n   Note: 加 する:添付する\njpl24-28. 通知 (つうち) [tsuuchi] - notice; notification\n   Note: 加 する:通知する\njpl24-29. 電源 (でんげん) [dengen] - power (source or button)\njpl24-30. 修理 (しゅうり) [shuuri] - repair; fixing\n   Note: 加 する:修理する",
+        "zh": "人與機器\njpl24-01. 携帯電話 (けいたいでんわ) - 手機、行動電話\njpl24-02. スマホ - 智慧型手機\n   註: 「スマートフォン」的簡稱。 Short for スマートフォン.\njpl24-03. 充電器 (じゅうでんき) - 充電器\njpl24-04. 電池 (でんち) - 電池\njpl24-05. ノートパソコン - 筆記型電腦\n   註: 「パソコン」是複習字。 パソコン is in today's review.\njpl24-06. キーボード - 鍵盤(電腦、鋼琴等)\njpl24-07. マウス - 滑鼠(也指實驗鼠)\n   註: 日文的マウス兩個意思都有，看上下文。 Both senses exist; context decides.\njpl24-08. プリンター - 印表機\n\n網路與軟體\njpl24-09. インターネット - 網際網路\njpl24-10. アプリ - 應用程式、App\n   註: 「アプリケーション」的簡稱。 Short for アプリケーション.\njpl24-11. サイト - 網站\njpl24-12. パスワード - 密碼\njpl24-13. ログイン - 登入\n   註: 加 する:ログインする\njpl24-14. ダウンロード - 下載\n   註: 加 する:ダウンロードする\njpl24-15. 接続 (せつぞく) - 連線、連接\n   註: 加 する:接続する\njpl24-16. 電波 (でんぱ) - 電波、(手機)訊號\n   註: 電波が悪い = 訊號不好。 電波が悪い = the signal is bad.\n\n操作與設定\njpl24-17. 検索 (けんさく) - 搜尋、查詢\n   註: 加 する:検索する\njpl24-18. 登録 (とうろく) - 登錄、註冊\n   註: 加 する:登録する\njpl24-19. 設定 (せってい) - 設定、設置\n   註: 加 する:設定する\njpl24-20. 保存 (ほぞん) - 儲存、保存\n   註: 加 する:保存する\njpl24-21. 削除 (さくじょ) - 刪除\n   註: 加 する:削除する\njpl24-22. 印刷 (いんさつ) - 列印、印刷\n   註: 加 する:印刷する\n\n訊息與電源\njpl24-23. メール - 電子郵件、簡訊\n   註: 加 する:メールする\njpl24-24. 送信 (そうしん) - 傳送、寄出\n   註: 加 する:送信する\njpl24-25. 受信 (じゅしん) - 接收(郵件、訊息)\n   註: 加 する:受信する\njpl24-26. 返信 (へんしん) - 回覆(郵件、信件)\n   註: 加 する:返信する\njpl24-27. 添付 (てんぷ) - 附加(檔案、文件)\n   註: 加 する:添付する\njpl24-28. 通知 (つうち) - 通知(手機推播也是)\n   註: 加 する:通知する\njpl24-29. 電源 (でんげん) - 電源、開關\njpl24-30. 修理 (しゅうり) - 修理\n   註: 加 する:修理する"
+      },
+      {
+        "h": "Review words 複習單字",
+        "en": "- jp-082 電話（でんわ）- telephone call; phone call\n- jp-123 写真（しゃしん）- photograph; photo; picture\n- jp-1227 パソコン（パソコン）- personal computer; PC\n- jpl17-29 充電（じゅうでん）- charging (battery)\n- jp-926 連絡（れんらく）- contacting; (making) contact; getting in touch\n- jp-919 壊れる（こわれる）- to be broken; to break; to fall apart",
+        "zh": "- jp-082 電話（でんわ）- telephone call; phone call\n- jp-123 写真（しゃしん）- photograph; photo; picture\n- jp-1227 パソコン（パソコン）- personal computer; PC\n- jpl17-29 充電（じゅうでん）- charging (battery)\n- jp-926 連絡（れんらく）- contacting; (making) contact; getting in touch\n- jp-919 壊れる（こわれる）- to be broken; to break; to fall apart"
+      }
+    ],
+    "words": [
+      "jpl24-01",
+      "jpl24-02",
+      "jpl24-03",
+      "jpl24-04",
+      "jpl24-05",
+      "jpl24-06",
+      "jpl24-07",
+      "jpl24-08",
+      "jpl24-09",
+      "jpl24-10",
+      "jpl24-11",
+      "jpl24-12",
+      "jpl24-13",
+      "jpl24-14",
+      "jpl24-15",
+      "jpl24-16",
+      "jpl24-17",
+      "jpl24-18",
+      "jpl24-19",
+      "jpl24-20",
+      "jpl24-21",
+      "jpl24-22",
+      "jpl24-23",
+      "jpl24-24",
+      "jpl24-25",
+      "jpl24-26",
+      "jpl24-27",
+      "jpl24-28",
+      "jpl24-29",
+      "jpl24-30",
+      "jp-082",
+      "jp-123",
+      "jp-1227",
+      "jpl17-29",
+      "jp-926",
+      "jp-919"
+    ],
+    "grammar": [
+      {
+        "point": "～たら",
+        "note": "plain past (た-form) + ら: if / when; the main clause may be a request, invitation or intention (unlike ～と)"
+      },
+      {
+        "point": "～たらいいですか / ～たらどうですか",
+        "note": "asking what to do (～たらいいですか) and gently suggesting (～たらどうですか)"
+      }
+    ],
+    "practice": [
+      {
+        "q": "Reading: 充電器",
+        "a": "じゅうでんき"
+      },
+      {
+        "q": "Meaning: 返信 (a. 傳送 sending  b. 回覆 reply  c. 刪除 deletion)",
+        "a": "b. 回覆 / reply (送信 = sending, 削除 = deletion)"
+      },
+      {
+        "q": "Make the ～たら form: 切れる / 行く / 来る / 安い",
+        "a": "切れたら / 行ったら / 来たら / 安かったら"
+      },
+      {
+        "q": "Fill in: 電池が切れ(　)、充電器を使ってください。 (たら / ると / たり)",
+        "a": "たら (電池が切れたら、充電器を使ってください。 如果電池沒電了,請用充電器。)"
+      },
+      {
+        "q": "Build (到家之後,我會寄電子郵件 / When I get home, I will send an email): 家に着く / メールを送信します / たら",
+        "a": "家に着いたら、メールを送信します。 (いえについたら、メールをそうしんします。)"
+      },
+      {
+        "q": "Build (如果忘了密碼,請打開設定 / If you forget the password, open the settings): パスワードを忘れる / 設定を開いてください / たら",
+        "a": "パスワードを忘れたら、設定を開いてください。 (パスワードをわすれたら、せっていをひらいてください。)"
+      },
+      {
+        "q": "Ask for advice (電腦壞了,我該怎麼辦? / My computer broke. What should I do?): パソコンが壊れる / どうする / たらいいですか",
+        "a": "パソコンが壊れたら、どうしたらいいですか。 (パソコンがこわれたら、どうしたらいいですか。)"
+      }
+    ]
   }
 ]
