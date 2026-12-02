@@ -82063,8 +82063,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/新人",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "彼は新人俳優ながら、すでに多くのファンの支持を得ている。",
+    "src": "tatoeba",
+    "tid": "13795145",
+    "zh": "他雖然是新演員，但已經累積不少粉絲支持。",
+    "zhtid": "13754432"
+   },
+   {
+    "text": "心身共にベストのコンディションで新人養成合宿に臨みましょう。",
+    "src": "tatoeba",
+    "tid": "74812",
+    "zh": "以最佳的身心狀態，來迎接新人集訓吧！",
+    "zhtid": "13907207"
+   }
+  ]
  },
  {
   "id": "jpl23-04",
@@ -82078,8 +82092,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/役職",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "役職は何ですか？",
+    "src": "tatoeba",
+    "tid": "4406395",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl23-05",
@@ -82108,8 +82130,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/就職",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "兄は大企業に就職した。",
+    "src": "tatoeba",
+    "tid": "176573",
+    "zh": "我哥在大公司上班。",
+    "zhtid": "1883647"
+   },
+   {
+    "text": "大学へ行くか就職するか、まだ決めていません。",
+    "src": "tatoeba",
+    "tid": "137628",
+    "zh": "去讀大學還是去上班，我還沒決定。",
+    "zhtid": "2029439"
+   }
+  ]
  },
  {
   "id": "jpl23-07",
@@ -82123,8 +82159,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/転職",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "ひさしぶりだね。また転職したんだって？",
+    "src": "tatoeba",
+    "tid": "424128",
+    "zh": "好久不見。聽說你又換工作了？",
+    "zhtid": "8742129"
+   },
+   {
+    "text": "転職したんだ。",
+    "src": "tatoeba",
+    "tid": "11671269",
+    "zh": "我換了工作。",
+    "zhtid": "13543753"
+   }
+  ]
  },
  {
   "id": "jpl23-08",
@@ -82138,8 +82188,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/履歴書",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "私は自分の履歴書など気にしません。",
+    "src": "tatoeba",
+    "tid": "541636",
+    "zh": "我對自己的履歷不那麼在意。",
+    "zhtid": "8679963"
+   },
+   {
+    "text": "俺は自分の履歴書など気にしない、気にしない。",
+    "src": "tatoeba",
+    "tid": "541004",
+    "zh": "我根本不在乎我的簡歷。",
+    "zhtid": "504940"
+   }
+  ]
  },
  {
   "id": "jpl23-09",
@@ -82153,8 +82217,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/昇進",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "彼女は昇進した。",
+    "src": "tatoeba",
+    "tid": "1211965",
+    "zh": "她晉升了。",
+    "zhtid": "826096"
+   },
+   {
+    "text": "彼は大佐に昇進した。",
+    "src": "tatoeba",
+    "tid": "102414",
+    "zh": "他晉升為大佐。",
+    "zhtid": "2032235"
+   }
+  ]
  },
  {
   "id": "jpl23-10",
@@ -82183,8 +82261,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/契約",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "彼らの契約は今月末で終わることになっている。",
+    "src": "tatoeba",
+    "tid": "98527",
+    "zh": "他們的合同在這個月底到期。",
+    "zhtid": "332799"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl23-12",
@@ -82213,8 +82299,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/請求書",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "請求書を合計してください。",
+    "src": "tatoeba",
+    "tid": "1250672",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl23-14",
@@ -82228,8 +82322,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/領収書",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "領収書がほしいのですが。",
+    "src": "tatoeba",
+    "tid": "77817",
+    "zh": "麻煩我要一張收據。",
+    "zhtid": "835852"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl23-15",
@@ -82273,8 +82375,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/報告",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "進捗状況を報告してください。",
+    "src": "tatoeba",
+    "tid": "2951458",
+    "zh": "請把進展情況報告一下。",
+    "zhtid": "8697597"
+   },
+   {
+    "text": "要求通りに最終報告書を提出します。",
+    "src": "tatoeba",
+    "tid": "78805",
+    "zh": "將按照要求提交最終報告書。",
+    "zhtid": "13940589"
+   }
+  ]
  },
  {
   "id": "jpl23-18",
@@ -82288,8 +82404,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/相談",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "医者に相談した方がいいよ。",
+    "src": "tatoeba",
+    "tid": "1226201",
+    "zh": "您最好請教一下醫生。",
+    "zhtid": "469289"
+   },
+   {
+    "text": "その件について父に相談してみます。",
+    "src": "tatoeba",
+    "tid": "211073",
+    "zh": "我會和父親討論這件事的。",
+    "zhtid": "10629862"
+   }
+  ]
  },
  {
   "id": "jpl23-19",
@@ -82303,8 +82433,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/提出",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "もう宿題を提出しましたか。",
+    "src": "tatoeba",
+    "tid": "194158",
+    "zh": "你交功課了嗎？",
+    "zhtid": "838635"
+   },
+   {
+    "text": "報告書は月曜日に提出ですからね。",
+    "src": "tatoeba",
+    "tid": "10104899",
+    "zh": "星期一你必須繳交報告。",
+    "zhtid": "775741"
+   }
+  ]
  },
  {
   "id": "jpl23-20",
@@ -82318,8 +82462,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/承認",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；辦公室裡「核准、批准」的意思，超出辭典前幾個釋義，這裡先記「承認/認可」即可。 The strict office sense \"approval\" goes beyond the dictionary's first senses; learn it as recognition/approval for now."
+  "examples": [
+   {
+    "text": "トムは委員会が彼の提議を承認することを望んでいた。",
+    "src": "tatoeba",
+    "tid": "1641301",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl23-21",
@@ -82333,8 +82485,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/営業",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "彼は営業部の部長です。",
+    "src": "tatoeba",
+    "tid": "109784",
+    "zh": "他是營銷部的負責人。",
+    "zhtid": "333101"
+   },
+   {
+    "text": "日曜は営業していますか？",
+    "src": "tatoeba",
+    "tid": "13150755",
+    "zh": "星期天有營業嗎？",
+    "zhtid": "13523674"
+   }
+  ]
  },
  {
   "id": "jpl23-22",
@@ -82348,8 +82514,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/目標",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；讀音是 もくひょう，不是 めじるし。 Reading is もくひょう, NOT めじるし."
+  "examples": [
+   {
+    "text": "私の目標は医者になることだ。",
+    "src": "tatoeba",
+    "tid": "866827",
+    "zh": "我的目標是成為一個醫生。",
+    "zhtid": "383277"
+   },
+   {
+    "text": "彼女たちは目標を達成した。",
+    "src": "tatoeba",
+    "tid": "1865034",
+    "zh": "她們達到目標了。",
+    "zhtid": "1865017"
+   }
+  ]
  },
  {
   "id": "jpl23-23",
@@ -82393,8 +82573,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/責任",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "その責任は彼には負担だ。",
+    "src": "tatoeba",
+    "tid": "1772636",
+    "zh": "那個責任對他是個負擔。",
+    "zhtid": "336466"
+   },
+   {
+    "text": "私の責任です。",
+    "src": "tatoeba",
+    "tid": "163204",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
  },
  {
   "id": "jpl23-26",
@@ -82438,8 +82632,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/休憩",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "休憩しましょうか。",
+    "src": "tatoeba",
+    "tid": "182641",
+    "zh": "我們休息一下吧？",
+    "zhtid": "884727"
+   },
+   {
+    "text": "少し休憩しましょう。",
+    "src": "tatoeba",
+    "tid": "10614663",
+    "zh": "讓我們休息一會兒。",
+    "zhtid": "748747"
+   }
+  ]
  },
  {
   "id": "jpl23-29",
@@ -82468,7 +82676,15 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/日程",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "私たちは日程を考慮に入れるべきだった。",
+    "src": "tatoeba",
+    "tid": "165370",
+    "zh": "我們本該考慮一下行程。",
+    "zhtid": "363978"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  }
 ]
