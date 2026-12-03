@@ -82699,8 +82699,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/携帯電話",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "携帯電話を持っていますか？",
+    "src": "tatoeba",
+    "tid": "536737",
+    "zh": "您有手機嗎？",
+    "zhtid": "745160"
+   },
+   {
+    "text": "携帯電話から電話しています。",
+    "src": "tatoeba",
+    "tid": "2110069",
+    "zh": "我正在用手機打電話。",
+    "zhtid": "8777601"
+   }
+  ]
  },
  {
   "id": "jpl24-02",
@@ -82714,9 +82728,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/スマホ",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；「スマートフォン」的簡稱。 Short for スマートフォン."
+  "examples": [
+   {
+    "text": "まだスマホ持ってないの。",
+    "src": "tatoeba",
+    "tid": "9725504",
+    "zh": "我還是沒有手機。",
+    "zhtid": "13839315"
+   },
+   {
+    "text": "スマホって持ってる？",
+    "src": "tatoeba",
+    "tid": "9725484",
+    "zh": "您有手機嗎？",
+    "zhtid": "745160"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-03",
@@ -82730,8 +82758,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/充電器",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "携帯の充電器が壊れた。",
+    "src": "tatoeba",
+    "tid": "3137938",
+    "zh": "我的手機充電器壞了。",
+    "zhtid": "6183603"
+   },
+   {
+    "text": "充電器を見つけられない。",
+    "src": "tatoeba",
+    "tid": "7897668",
+    "zh": "我找不著我的充電器。",
+    "zhtid": "10640470"
+   }
+  ]
  },
  {
   "id": "jpl24-04",
@@ -82745,8 +82787,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/電池",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "携帯の電池が切れてしまった。",
+    "src": "tatoeba",
+    "tid": "1508729",
+    "zh": "我的手機沒電了。",
+    "zhtid": "984472"
+   },
+   {
+    "text": "このおもちゃの車は電池で動きます。",
+    "src": "tatoeba",
+    "tid": "10901432",
+    "zh": "這個玩具汽車是裝電池的。",
+    "zhtid": "1517478"
+   }
+  ]
  },
  {
   "id": "jpl24-05",
@@ -82760,9 +82816,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/ノートパソコン",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；「パソコン」是複習字。 パソコン is in today's review."
+  "examples": [
+   {
+    "text": "このノートパソコンは薄くて軽いです。",
+    "src": "tatoeba",
+    "tid": "4394082",
+    "zh": "這個筆記本電腦又薄又輕。",
+    "zhtid": "4394139"
+   },
+   {
+    "text": "私のノートパソコン、落ちちゃったよ。",
+    "src": "tatoeba",
+    "tid": "9065746",
+    "zh": "我的筆記本電腦發生故障了。",
+    "zhtid": "5301836"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-06",
@@ -82776,9 +82846,17 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/キーボード",
-  "examples": [],
+  "examples": [
+   {
+    "text": "今、キーボードがダブって見えるぐらい酔ってます。",
+    "src": "tatoeba",
+    "tid": "74635",
+    "zh": "我現在醉到看鍵盤都有重影了。",
+    "zhtid": "14012307"
+   }
+  ],
   "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl24-07",
@@ -82808,9 +82886,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/プリンター",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "昨日このプリンターを買ったんだ。",
+    "src": "tatoeba",
+    "tid": "161137",
+    "zh": "我昨天買了這個打印機。",
+    "zhtid": "574569"
+   },
+   {
+    "text": "プリンター持ってる？",
+    "src": "tatoeba",
+    "tid": "10171368",
+    "zh": "你有打印機嗎？",
+    "zhtid": "10484811"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-09",
@@ -82824,9 +82916,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/インターネット",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "インターネットの接続が遮断された。",
+    "src": "tatoeba",
+    "tid": "76852",
+    "zh": "我的網路連線被切斷了。",
+    "zhtid": "858728"
+   },
+   {
+    "text": "インターネットによると、非常に興味深いと思います。",
+    "src": "tatoeba",
+    "tid": "4589996",
+    "zh": "看網上說好像挺有趣的。",
+    "zhtid": "13502348"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-10",
@@ -82840,9 +82946,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/アプリ",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；「アプリケーション」的簡稱。 Short for アプリケーション."
+  "examples": [
+   {
+    "text": "このアプリ、すごいよ。",
+    "src": "tatoeba",
+    "tid": "9959791",
+    "zh": "這個應用好極了。",
+    "zhtid": "10308981"
+   },
+   {
+    "text": "アプリをアップデートしてください。",
+    "src": "tatoeba",
+    "tid": "12593222",
+    "zh": "更新應用程式。",
+    "zhtid": "13175369"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-11",
@@ -82856,9 +82976,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/サイト",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "このサイト凄い！",
+    "src": "tatoeba",
+    "tid": "11254686",
+    "zh": "這網站真好！",
+    "zhtid": "13138922"
+   },
+   {
+    "text": "このサイトをブックマークしておいて。",
+    "src": "tatoeba",
+    "tid": "2097881",
+    "zh": "將此網站存入書籤。",
+    "zhtid": "13138921"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-12",
@@ -82872,9 +83006,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/パスワード",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "パスワードが変更されました。",
+    "src": "tatoeba",
+    "tid": "10734195",
+    "zh": "您的密碼已被更改。",
+    "zhtid": "10734193"
+   },
+   {
+    "text": "Wi-Fiのパスワードを教えていただけますか？",
+    "src": "tatoeba",
+    "tid": "4769884",
+    "zh": "能不能請你告訴我Wi-Fi的密碼呢?",
+    "zhtid": "4795923"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-13",
@@ -82888,9 +83036,17 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/ログイン",
-  "examples": [],
+  "examples": [
+   {
+    "text": "ログアウト後に再度ログインするにはパスワードが必要です。",
+    "src": "tatoeba",
+    "tid": "13543201",
+    "zh": "登出後重新登入需要密碼。",
+    "zhtid": "13514670"
+   }
+  ],
   "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:ログインする"
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl24-14",
@@ -82904,9 +83060,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/ダウンロード",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:ダウンロードする"
+  "examples": [
+   {
+    "text": "ダウンロードを開始するには「保存」ボタンをクリックしてください。",
+    "src": "tatoeba",
+    "tid": "3749550",
+    "zh": "開始下載時，請點擊“保存”按鈕。",
+    "zhtid": "3805027"
+   },
+   {
+    "text": "このプログラムを持っていないならば、今ダウンロードすることができます。",
+    "src": "tatoeba",
+    "tid": "138762",
+    "zh": "假如你沒有這個程序，你現在就可以去下載。",
+    "zhtid": "478786"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-15",
@@ -82920,8 +83090,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/接続",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:接続する"
+  "examples": [
+   {
+    "text": "インターネットの接続が遮断された。",
+    "src": "tatoeba",
+    "tid": "76852",
+    "zh": "我的網路連線被切斷了。",
+    "zhtid": "858728"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl24-16",
@@ -82950,8 +83128,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/検索",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:検索する"
+  "examples": [
+   {
+    "text": "何を検索していますか。",
+    "src": "tatoeba",
+    "tid": "779003",
+    "zh": "你們在找什麼？",
+    "zhtid": "1188965"
+   },
+   {
+    "text": "ウェブサイトの訪問者の内90パーセント以上は、検索エンジンから来ています。",
+    "src": "tatoeba",
+    "tid": "1662807",
+    "zh": "一個網頁超過百分之九十的訪問量是來自於搜索引擎的。",
+    "zhtid": "389821"
+   }
+  ]
  },
  {
   "id": "jpl24-18",
@@ -82965,8 +83157,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/登録",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:登録する"
+  "examples": [
+   {
+    "text": "その名前では誰も学校の名簿に登録されていません。",
+    "src": "tatoeba",
+    "tid": "2552214",
+    "zh": "學校的名冊裡沒有這個名字的人。",
+    "zhtid": "8936269"
+   },
+   {
+    "text": "このサイトをお気に入りに登録しておいて。",
+    "src": "tatoeba",
+    "tid": "2097882",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
  },
  {
   "id": "jpl24-19",
@@ -82980,8 +83186,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/設定",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:設定する"
+  "examples": [
+   {
+    "text": "通知が多すぎるので、設定でオフにした。",
+    "src": "tatoeba",
+    "tid": "13537416",
+    "zh": "推送通知太多了，我在設定裡關掉了。",
+    "zhtid": "13512876"
+   },
+   {
+    "text": "スパイダー ソリティアの難易度を「ハード」に設定したら、全然クリアできなくなった。",
+    "src": "tatoeba",
+    "tid": "13530130",
+    "zh": "把連環新接龍的難度設成「困難」後，就完全無法通關了。",
+    "zhtid": "13530131"
+   }
+  ]
  },
  {
   "id": "jpl24-20",
@@ -82995,8 +83215,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/保存",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:保存する"
+  "examples": [
+   {
+    "text": "早く保存して！",
+    "src": "tatoeba",
+    "tid": "13535233",
+    "zh": "快點儲存！",
+    "zhtid": "13201785"
+   },
+   {
+    "text": "どのフォルダにファイルを保存しましたか。",
+    "src": "tatoeba",
+    "tid": "138738",
+    "zh": "您把文件存在哪個文件夾裡了呀？",
+    "zhtid": "10522529"
+   }
+  ]
  },
  {
   "id": "jpl24-21",
@@ -83010,8 +83244,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/削除",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:削除する"
+  "examples": [
+   {
+    "text": "この文は削除しなさい。",
+    "src": "tatoeba",
+    "tid": "10191356",
+    "zh": "請刪除這段話。",
+    "zhtid": "10538299"
+   },
+   {
+    "text": "自分のフェイスブックのアカウントを削除した。",
+    "src": "tatoeba",
+    "tid": "8748307",
+    "zh": "我刪除了我的Facebook帳號。",
+    "zhtid": "5414833"
+   }
+  ]
  },
  {
   "id": "jpl24-22",
@@ -83025,8 +83273,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/印刷",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:印刷する"
+  "examples": [
+   {
+    "text": "この本は英国で印刷された。",
+    "src": "tatoeba",
+    "tid": "219671",
+    "zh": "這本書在英國印刷。",
+    "zhtid": "813500"
+   },
+   {
+    "text": "印刷術が発明されたのはいつですか？",
+    "src": "tatoeba",
+    "tid": "2455302",
+    "zh": "印刷術是哪年發明的？",
+    "zhtid": "2456088"
+   }
+  ]
  },
  {
   "id": "jpl24-23",
@@ -83040,9 +83302,23 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/メール",
-  "examples": [],
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:メールする"
+  "examples": [
+   {
+    "text": "メールをお送りしました。",
+    "src": "tatoeba",
+    "tid": "10838340",
+    "zh": "我給你發了封郵件。",
+    "zhtid": "1870348"
+   },
+   {
+    "text": "メールアドレスは何ですか？",
+    "src": "tatoeba",
+    "tid": "13224746",
+    "zh": "電郵地址是什麼？",
+    "zhtid": "13519569"
+   }
+  ],
+  "loan": "外來語"
  },
  {
   "id": "jpl24-24",
@@ -83071,8 +83347,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/受信",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:受信する"
+  "examples": [
+   {
+    "text": "既にアカウントがあるのなら、システムを使って電子メールを送受信できます。",
+    "src": "tatoeba",
+    "tid": "234524",
+    "zh": "如果有帳戶，你就能通過一個系統發送和接收郵件了。",
+    "zhtid": "349658"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl24-26",
@@ -83086,8 +83370,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/返信",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:返信する"
+  "examples": [
+   {
+    "text": "このメールを受け取ったらすぐに返信をください。",
+    "src": "tatoeba",
+    "tid": "2236641",
+    "zh": "收到此郵件後請儘快給我答覆。",
+    "zhtid": "528038"
+   },
+   {
+    "text": "早速のご返信ありがとうございます。",
+    "src": "tatoeba",
+    "tid": "11324213",
+    "zh": "感謝您的迅速回覆。",
+    "zhtid": "13917369"
+   }
+  ]
  },
  {
   "id": "jpl24-27",
@@ -83101,8 +83399,22 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/添付",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:添付する"
+  "examples": [
+   {
+    "text": "あなたの写真を申込書に添付することが必要だ。",
+    "src": "tatoeba",
+    "tid": "483619",
+    "zh": "你必須把你的照片貼在申請書上。",
+    "zhtid": "8829221"
+   },
+   {
+    "text": "申込書にはご本人の写真を添付する必要があります。",
+    "src": "tatoeba",
+    "tid": "1590440",
+    "zh": "你必須把你的照片貼在申請書上。",
+    "zhtid": "8829221"
+   }
+  ]
  },
  {
   "id": "jpl24-28",
@@ -83116,8 +83428,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/通知",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:通知する"
+  "examples": [
+   {
+    "text": "通知が多すぎるので、設定でオフにした。",
+    "src": "tatoeba",
+    "tid": "13537416",
+    "zh": "推送通知太多了，我在設定裡關掉了。",
+    "zhtid": "13512876"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl24-29",
@@ -83131,8 +83451,16 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/電源",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "「パソコンの電源、落としとく？」「そのままにしといて。まだ使ってるんだ」",
+    "src": "tatoeba",
+    "tid": "11066545",
+    "zh": "「要把電腦的電源關掉嗎？」「就這樣放著吧，我還在用。」",
+    "zhtid": "13311097"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl24-30",
@@ -83146,7 +83474,21 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/修理",
-  "examples": [],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）；加 する:修理する"
+  "examples": [
+   {
+    "text": "私の時計は修理が必要だ。",
+    "src": "tatoeba",
+    "tid": "163481",
+    "zh": "我的手錶需要修理。",
+    "zhtid": "651177"
+   },
+   {
+    "text": "橋は修理中です。",
+    "src": "tatoeba",
+    "tid": "180119",
+    "zh": "橋處於修理中。",
+    "zhtid": "1753032"
+   }
+  ]
  }
 ]
