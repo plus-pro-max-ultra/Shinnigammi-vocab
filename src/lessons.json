@@ -3832,5 +3832,91 @@
         "a": "Model: 毎日日本語を勉強するようにしています。/ 日本語で自己紹介ができるようになりました。 (Send yours for correction.)"
       }
     ]
+  },
+  {
+    "id": "2026-12-06-sun",
+    "num": 8,
+    "date": "2026-12-06",
+    "lang": "mixed",
+    "title": "Japanese + German - Quiz 8 (weekly checkpoint)",
+    "sections": [
+      {
+        "h": "Japanese part",
+        "en": "(1) [word] 契約（けいやく）- what does it mean?\n(2) [word] How do you say \"battery\" in Japanese?\n(3) [grammar] Fill in: 昇進する___、成果を出したいです。(I want to produce results in order to get promoted.)\n(4) [grammar] Fill in: 返信が来___、教えてください。(Please tell me when a reply comes.)\n(5) [grammar] Choose: 去年は泳げませんでしたが、今は泳げる___。(Last year I couldn't swim, but now I've come to be able to.) (a) ようになりました (b) ようにしました\n(6) [phrase] Translate to English: 毎日野菜を食べるようにしています。",
+        "zh": "(1)【單字】契約（けいやく）是什麼意思?\n(2)【單字】「電池」日文怎麼說?(請寫日文)\n(3)【文法】填空:昇進する___、成果を出したいです。(為了升遷,我想做出成果。)\n(4)【文法】填空:返信が来___、教えてください。(回信來了的話,請告訴我。)\n(5)【文法】選擇:去年は泳げませんでしたが、今は泳げる___。(去年不會游泳,現在變得會游了。)(a) ようになりました (b) ようにしました\n(6)【句子】翻譯成英文:毎日野菜を食べるようにしています。"
+      },
+      {
+        "h": "German part",
+        "en": "(7) [word] pünktlich - what does it mean? (answer in English)\n(8) [word] immer - what does it mean? (answer in English)\n(9) [grammar] wenn or wann? ___ kommst du nach Hause? (at what time)\n(10) [grammar] Fill in the correct form of sein: Ihr ___ gestern sehr müde.\n(11) [grammar] Rewrite with the wenn-clause first: \"Ich bleibe zu Hause, wenn ich müde bin.\" -> Wenn ich müde bin, ...\n(12) [phrase] Translate to English: Letzte Woche war ich krank, und ich hatte keine Zeit.",
+        "zh": "(7)【單字】pünktlich 是什麼意思?(英文回答)\n(8)【單字】immer 是什麼意思?(英文回答)\n(9)【文法】wenn 還是 wann?___ kommst du nach Hause?(幾點、什麼時候)\n(10)【文法】填入 sein 的正確變化:Ihr ___ gestern sehr müde.\n(11)【文法】把 wenn 子句放句首改寫:「Ich bleibe zu Hause, wenn ich müde bin.」 -> Wenn ich müde bin, ...\n(12)【句子】翻譯成英文:Letzte Woche war ich krank, und ich hatte keine Zeit."
+      },
+      {
+        "h": "Answers 答案",
+        "en": "Answers\n\n(1) contract; agreement\n(2) 電池（でんち）\n(3) ために (昇進するために - in order to get promoted; dictionary form + ために)\n(4) たら (来たら - when / if it comes; 来る becomes 来たら)\n(5) (a) - a change over time (\"have come to be able to\"), so ようになる. ようにする is for something you do on purpose.\n(6) I try to eat vegetables every day.\n(7) punctual; on time\n(8) always\n(9) Wann - wann is the question word \"at what time\"; wenn means \"if / whenever\".\n(10) wart (ihr wart)\n(11) Wenn ich müde bin, bleibe ich zu Hause. (the whole wenn-clause is position 1, so the verb comes right after the comma)\n(12) Last week I was sick, and I had no time.",
+        "zh": "答案\n\n(1) 合約;契約\n(2) 電池（でんち）\n(3) ために(昇進するために - 為了升遷;辭書形 + ために)\n(4) たら(来たら - 來了的話;来る 變成 来たら)\n(5) (a) - 隨時間產生的變化(變得會游了),所以用 ようになる。ようにする 是刻意去做某件事。\n(6) I try to eat vegetables every day.(我盡量每天吃蔬菜。)\n(7) punctual; on time(準時)\n(8) always(總是)\n(9) Wann - wann 是疑問詞「幾點、什麼時候」;wenn 是「如果、每當」。\n(10) wart(ihr wart)\n(11) Wenn ich müde bin, bleibe ich zu Hause.(wenn 子句整句算第一位,所以動詞緊接在逗號後面)\n(12) Last week I was sick, and I had no time.(上週我生病了,而且我沒有時間。)"
+      }
+    ],
+    "words": [
+      "jpl23-11",
+      "jpl24-04",
+      "de-639",
+      "de-434"
+    ],
+    "grammar": [
+      {
+        "point": "Week's coverage",
+        "note": "JP: ために (L23), たら and たらいいですか/たらどうですか (L24), ようになる/ようにする (L25). DE: wenn (L23), war/hatte (L24)."
+      }
+    ],
+    "practice": [
+      {
+        "q": "[word] 契約（けいやく）- what does it mean?",
+        "a": "contract; agreement 合約;契約"
+      },
+      {
+        "q": "[word] How do you say \"battery\" in Japanese?",
+        "a": "電池（でんち）"
+      },
+      {
+        "q": "[grammar] Fill in: 昇進する___、成果を出したいです。(in order to get promoted)",
+        "a": "ために"
+      },
+      {
+        "q": "[grammar] Fill in: 返信が来___、教えてください。(when a reply comes)",
+        "a": "たら"
+      },
+      {
+        "q": "[grammar] Choose: 去年は泳げませんでしたが、今は泳げる___。(a) ようになりました (b) ようにしました",
+        "a": "(a) - a change over time"
+      },
+      {
+        "q": "[phrase] Translate to English: 毎日野菜を食べるようにしています。",
+        "a": "I try to eat vegetables every day. 我盡量每天吃蔬菜。"
+      },
+      {
+        "q": "[word] pünktlich - what does it mean?",
+        "a": "punctual; on time"
+      },
+      {
+        "q": "[word] immer - what does it mean?",
+        "a": "always"
+      },
+      {
+        "q": "[grammar] wenn or wann? ___ kommst du nach Hause? (at what time)",
+        "a": "Wann - the question word for time"
+      },
+      {
+        "q": "[grammar] Fill in the correct form of sein: Ihr ___ gestern sehr müde.",
+        "a": "wart"
+      },
+      {
+        "q": "[grammar] Rewrite with the wenn-clause first: \"Ich bleibe zu Hause, wenn ich müde bin.\"",
+        "a": "Wenn ich müde bin, bleibe ich zu Hause."
+      },
+      {
+        "q": "[phrase] Translate to English: Letzte Woche war ich krank, und ich hatte keine Zeit.",
+        "a": "Last week I was sick, and I had no time. 上週我生病了,而且我沒有時間。"
+      }
+    ]
   }
 ]
