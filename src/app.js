@@ -16129,6 +16129,8 @@ Error generating stack: ` +
       d = {};
     let [ord, setOrd] = (0, s.useState)("asc");
     let [flt, setFlt] = (0, s.useState)("all");
+    let scrL = (0, s.useRef)(sScr || 0),
+      prevN = (0, s.useRef)(n);
     (0, s.useEffect)(() => {
       if (n != null && sScr)
         requestAnimationFrame(() => {
@@ -16136,6 +16138,14 @@ Error generating stack: ` +
           el && (el.scrollTop = sScr);
         });
     }, []);
+    (0, s.useEffect)(() => {
+      if (prevN.current === n) return;
+      prevN.current = n;
+      requestAnimationFrame(() => {
+        let el = document.querySelector(".reaper-app");
+        el && (el.scrollTop = n == null ? scrL.current : 0);
+      });
+    }, [n]);
     t.forEach((v) => (d[v.id] = v));
     let p = [...e].sort((v, y) => (v.date < y.date ? 1 : -1)),
       h = e.find((v) => v.id === n);
@@ -16223,7 +16233,7 @@ Error generating stack: ` +
               .map((v) =>
                 s.default.createElement(
                   "button",
-                  { className: "lesson-row", key: v.id, onClick: () => a(v.id) },
+                  { className: "lesson-row", key: v.id, onClick: () => { let el = document.querySelector(".reaper-app"); scrL.current = el ? el.scrollTop : 0; a(v.id); } },
                   s.default.createElement(
                     "span",
                     { className: "lesson-meta" },
