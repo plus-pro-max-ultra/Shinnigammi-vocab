@@ -84260,5 +84260,791 @@
     "zhPending": true
    }
   ]
+ },
+ {
+  "id": "jpl26-01",
+  "lang": "jp",
+  "word": "嵐",
+  "reading": "あらし",
+  "romaji": "arashi",
+  "pos": "名詞",
+  "zh": "暴風雨、風暴",
+  "en": "storm; tempest",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/嵐",
+  "examples": [
+   {
+    "text": "嵐は静まった。",
+    "src": "tatoeba",
+    "tid": "78408",
+    "zh": "暴風雨平息下來了。",
+    "zhtid": "8800827"
+   },
+   {
+    "text": "これは嵐の前の静けさだ。",
+    "src": "tatoeba",
+    "tid": "218066",
+    "zh": "這是暴風雨前的平靜。",
+    "zhtid": "10584336"
+   }
+  ]
+ },
+ {
+  "id": "jpl26-02",
+  "lang": "jp",
+  "word": "夕立",
+  "reading": "ゆうだち",
+  "romaji": "yuudachi",
+  "pos": "名詞",
+  "zh": "午後雷陣雨、驟雨",
+  "en": "(sudden, heavy) evening shower (summer)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/夕立",
+  "examples": [
+   {
+    "text": "夕立に遭いました。",
+    "src": "tatoeba",
+    "tid": "79036",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "昨日、家に帰る途中、夕立にあいました。",
+    "src": "tatoeba",
+    "tid": "169919",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-03",
+  "lang": "jp",
+  "word": "虹",
+  "reading": "にじ",
+  "romaji": "niji",
+  "pos": "名詞",
+  "zh": "彩虹",
+  "en": "rainbow",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/虹",
+  "examples": [
+   {
+    "text": "虹は自然現象である。",
+    "src": "tatoeba",
+    "tid": "122964",
+    "zh": "彩虹是一種自然現象。",
+    "zhtid": "565438"
+   },
+   {
+    "text": "ほら、見て見て！あそこに大きな虹があるよ！",
+    "src": "tatoeba",
+    "tid": "1015622",
+    "zh": "喏，快看快看！那有一道巨大的彩虹！",
+    "zhtid": "9932494"
+   }
+  ]
+ },
+ {
+  "id": "jpl26-04",
+  "lang": "jp",
+  "word": "氷",
+  "reading": "こおり",
+  "romaji": "koori",
+  "pos": "名詞",
+  "zh": "冰",
+  "en": "ice",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/氷",
+  "examples": [
+   {
+    "text": "水は氷になりました。",
+    "src": "tatoeba",
+    "tid": "4638686",
+    "zh": "水結成冰了。",
+    "zhtid": "2241817"
+   },
+   {
+    "text": "ロジェは氷で滑って脚に怪我をした。",
+    "src": "tatoeba",
+    "tid": "991911",
+    "zh": "羅傑在冰上滑倒了，弄傷了腿。",
+    "zhtid": "8736999"
+   }
+  ]
+ },
+ {
+  "id": "jpl26-05",
+  "lang": "jp",
+  "word": "温度",
+  "reading": "おんど",
+  "romaji": "ondo",
+  "pos": "名詞",
+  "zh": "溫度",
+  "en": "temperature",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/温度",
+  "examples": [
+   {
+    "text": "水の温度は38℃です。",
+    "src": "tatoeba",
+    "tid": "10569688",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "温度は七十度です。",
+    "src": "tatoeba",
+    "tid": "188325",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-06",
+  "lang": "jp",
+  "word": "気象",
+  "reading": "きしょう",
+  "romaji": "kishou",
+  "pos": "名詞",
+  "zh": "氣象",
+  "en": "weather (conditions); meteorology",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/気象",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-07",
+  "lang": "jp",
+  "word": "気圧",
+  "reading": "きあつ",
+  "romaji": "kiatsu",
+  "pos": "名詞",
+  "zh": "氣壓",
+  "en": "atmospheric pressure",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/気圧",
+  "examples": [
+   {
+    "text": "気圧が高い。",
+    "src": "tatoeba",
+    "tid": "12146764",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-08",
+  "lang": "jp",
+  "word": "低気圧",
+  "reading": "ていきあつ",
+  "romaji": "teikiatsu",
+  "pos": "名詞",
+  "zh": "低氣壓",
+  "en": "low-pressure system",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/低気圧",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-09",
+  "lang": "jp",
+  "word": "高気圧",
+  "reading": "こうきあつ",
+  "romaji": "koukiatsu",
+  "pos": "名詞",
+  "zh": "高氣壓",
+  "en": "high-pressure system",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/高気圧",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-10",
+  "lang": "jp",
+  "word": "猛暑",
+  "reading": "もうしょ",
+  "romaji": "mousho",
+  "pos": "名詞",
+  "zh": "猛暑、酷熱",
+  "en": "heat wave; fierce heat",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/猛暑",
+  "examples": [
+   {
+    "text": "今年は３０年ぶりの猛暑です。",
+    "src": "tatoeba",
+    "tid": "10525227",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "猛暑の峠は越えたようだが、日中はまだまだ暑い。",
+    "src": "tatoeba",
+    "tid": "2624253",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-11",
+  "lang": "jp",
+  "word": "大雨",
+  "reading": "おおあめ",
+  "romaji": "ooame",
+  "pos": "名詞",
+  "zh": "大雨、豪雨",
+  "en": "heavy rain; downpour",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/大雨",
+  "examples": [
+   {
+    "text": "昨日は大雨だった。",
+    "src": "tatoeba",
+    "tid": "169961",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "家を出たとたんに大雨が降り出した。",
+    "src": "tatoeba",
+    "tid": "186986",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-12",
+  "lang": "jp",
+  "word": "大雪",
+  "reading": "おおゆき",
+  "romaji": "ooyuki",
+  "pos": "名詞",
+  "zh": "大雪",
+  "en": "heavy snow",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/大雪",
+  "examples": [
+   {
+    "text": "夕べ大雪が降った。",
+    "src": "tatoeba",
+    "tid": "79131",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼は大雪にもかかわらず来ました。",
+    "src": "tatoeba",
+    "tid": "102382",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-13",
+  "lang": "jp",
+  "word": "落雷",
+  "reading": "らくらい",
+  "romaji": "rakurai",
+  "pos": "名詞",
+  "zh": "落雷、雷擊",
+  "en": "lightning strike",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/落雷",
+  "examples": [
+   {
+    "text": "ピカッと光るのも怖いのですが、どうしても音が怖いで、一度家に落雷してからさらに苦手になりました。",
+    "src": "tatoeba",
+    "tid": "394735",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）",
+  "usageNote": "加 する：落雷する"
+ },
+ {
+  "id": "jpl26-14",
+  "lang": "jp",
+  "word": "噴火",
+  "reading": "ふんか",
+  "romaji": "funka",
+  "pos": "名詞",
+  "zh": "噴火",
+  "en": "(volcanic) eruption",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/噴火",
+  "examples": [
+   {
+    "text": "火山はいつ噴火してもおかしくない。",
+    "src": "tatoeba",
+    "tid": "10289494",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "ヴェスヴィオ火山の噴火は、ポンペイの街を壊滅させた。",
+    "src": "tatoeba",
+    "tid": "4879074",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：噴火する"
+ },
+ {
+  "id": "jpl26-15",
+  "lang": "jp",
+  "word": "火山",
+  "reading": "かざん",
+  "romaji": "kazan",
+  "pos": "名詞",
+  "zh": "火山",
+  "en": "volcano",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/火山",
+  "examples": [
+   {
+    "text": "火山が再び活動を始めた。",
+    "src": "tatoeba",
+    "tid": "186710",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "その火山は突然噴火し、多くの人が亡くなった。",
+    "src": "tatoeba",
+    "tid": "211956",
+    "zh": "火山突然噴發，造成了多人死亡。",
+    "zhtid": "8938668"
+   }
+  ]
+ },
+ {
+  "id": "jpl26-16",
+  "lang": "jp",
+  "word": "冷え込む",
+  "reading": "ひえこむ",
+  "romaji": "hiekomu",
+  "pos": "動詞",
+  "zh": "變冷、轉冷",
+  "en": "to get (much) colder",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/冷え込む",
+  "examples": [
+   {
+    "text": "明け方近くは、ぐっと冷え込む。",
+    "src": "tatoeba",
+    "tid": "80727",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "最近、夜になると冷え込むので、厚手の布団を出した。",
+    "src": "tatoeba",
+    "tid": "13059103",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "気温が冷え込む = 氣溫驟降。"
+ },
+ {
+  "id": "jpl26-17",
+  "lang": "jp",
+  "word": "暖まる",
+  "reading": "あたたまる",
+  "romaji": "atatamaru",
+  "pos": "動詞",
+  "zh": "變暖、取暖",
+  "en": "to warm up; to warm oneself",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/暖まる",
+  "examples": [
+   {
+    "text": "暖まるまでエンジンをかけておきなさい。",
+    "src": "tatoeba",
+    "tid": "127293",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-18",
+  "lang": "jp",
+  "word": "冷める",
+  "reading": "さめる",
+  "romaji": "sameru",
+  "pos": "動詞",
+  "zh": "變涼、冷卻",
+  "en": "to cool down; to get cold",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/冷める",
+  "examples": [
+   {
+    "text": "お茶が冷めるよ。",
+    "src": "tatoeba",
+    "tid": "11879048",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私の作る天ぷらは冷めるとすぐにべちゃっとなってしまい、あまりおいしくない。",
+    "src": "tatoeba",
+    "tid": "1111452",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "スープが冷める = 湯冷掉。"
+ },
+ {
+  "id": "jpl26-19",
+  "lang": "jp",
+  "word": "凍る",
+  "reading": "こおる",
+  "romaji": "kooru",
+  "pos": "動詞",
+  "zh": "結冰、凍結",
+  "en": "to freeze",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/凍る",
+  "examples": [
+   {
+    "text": "水は摂氏０度で凍る。",
+    "src": "tatoeba",
+    "tid": "143743",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "水は凍ると固体になる。",
+    "src": "tatoeba",
+    "tid": "143737",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-20",
+  "lang": "jp",
+  "word": "降り始める",
+  "reading": "ふりはじめる",
+  "romaji": "furihajimeru",
+  "pos": "動詞",
+  "zh": "開始下（雨、雪）",
+  "en": "to begin to fall (rain, snow)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/降り始める",
+  "examples": [
+   {
+    "text": "雨が降り始めると、私は友達の傘に入った。",
+    "src": "tatoeba",
+    "tid": "3367032",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-21",
+  "lang": "jp",
+  "word": "積もる",
+  "reading": "つもる",
+  "romaji": "tsumoru",
+  "pos": "動詞",
+  "zh": "積（雪）、堆積",
+  "en": "to pile up; to accumulate",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/積もる",
+  "examples": [
+   {
+    "text": "この町の冬はとても寒く、毎年雪が積もる。",
+    "src": "tatoeba",
+    "tid": "13070441",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "まさかこんなに雪が積もるとは思ってなかったからさ、雪かきやら何やらで、もう朝からてんてこまいだったんだ。",
+    "src": "tatoeba",
+    "tid": "9634072",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "雪が積もる = 積雪。"
+ },
+ {
+  "id": "jpl26-22",
+  "lang": "jp",
+  "word": "溶ける",
+  "reading": "とける",
+  "romaji": "tokeru",
+  "pos": "動詞",
+  "zh": "融化",
+  "en": "to melt",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/溶ける",
+  "examples": [
+   {
+    "text": "砂糖は水に溶ける。",
+    "src": "tatoeba",
+    "tid": "170881",
+    "zh": "糖溶於水。",
+    "zhtid": "736554"
+   },
+   {
+    "text": "氷が溶けると水になる。",
+    "src": "tatoeba",
+    "tid": "85396",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-23",
+  "lang": "jp",
+  "word": "桜",
+  "reading": "さくら",
+  "romaji": "sakura",
+  "pos": "名詞",
+  "zh": "櫻花、櫻樹",
+  "en": "cherry tree; cherry blossom",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/桜",
+  "examples": [
+   {
+    "text": "桜が見ごろだ。",
+    "src": "tatoeba",
+    "tid": "169593",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "以前は私の家の裏に、大きな桜の木がありました。",
+    "src": "tatoeba",
+    "tid": "191168",
+    "zh": "我家後面曾經有棵大櫻桃樹。",
+    "zhtid": "3667779"
+   }
+  ]
+ },
+ {
+  "id": "jpl26-24",
+  "lang": "jp",
+  "word": "紅葉",
+  "reading": "こうよう",
+  "romaji": "kouyou",
+  "pos": "名詞・する動詞",
+  "zh": "紅葉、楓紅",
+  "en": "autumn leaves; leaves turning red",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/紅葉",
+  "examples": [
+   {
+    "text": "秋には山全体が紅葉する。",
+    "src": "tatoeba",
+    "tid": "686054",
+    "zh": "在秋天，整座山都會變成紅色。",
+    "zhtid": "8778515"
+   },
+   {
+    "text": "２、３週間もすれば木の葉は紅葉するでしょう。",
+    "src": "tatoeba",
+    "tid": "235633",
+    "zh": "再過兩三週，樹葉就會變紅吧。",
+    "zhtid": "8759509"
+   }
+  ],
+  "usageNote": "作「賞楓、紅葉」義時也讀 もみじ。"
+ },
+ {
+  "id": "jpl26-25",
+  "lang": "jp",
+  "word": "新緑",
+  "reading": "しんりょく",
+  "romaji": "shinryoku",
+  "pos": "名詞",
+  "zh": "新綠",
+  "en": "fresh greenery; new green leaves",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/新緑",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-26",
+  "lang": "jp",
+  "word": "落ち葉",
+  "reading": "おちば",
+  "romaji": "ochiba",
+  "pos": "名詞",
+  "zh": "落葉",
+  "en": "fallen leaves",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/落ち葉",
+  "examples": [
+   {
+    "text": "池に落ち葉が点々と浮かんでいた。",
+    "src": "tatoeba",
+    "tid": "126789",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "登山道は一面の落ち葉で柔らかく歩きやすかった。",
+    "src": "tatoeba",
+    "tid": "398100",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl26-27",
+  "lang": "jp",
+  "word": "つぼみ",
+  "reading": "つぼみ",
+  "romaji": "tsubomi",
+  "pos": "名詞",
+  "zh": "花蕾、花苞",
+  "en": "(flower) bud",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/つぼみ",
+  "examples": [
+   {
+    "text": "花ならつぼみの私の人生、この青春の始まりを、悔しいのないように大切にしたい。",
+    "src": "tatoeba",
+    "tid": "4760186",
+    "zh": "我的人生正如未開的花蕾。想在這青春的開始，不留下後悔好好珍惜。",
+    "zhtid": "4760193"
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl26-28",
+  "lang": "jp",
+  "word": "開花",
+  "reading": "かいか",
+  "romaji": "kaika",
+  "pos": "名詞",
+  "zh": "開花",
+  "en": "flowering; blooming",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/開花",
+  "examples": [
+   {
+    "text": "２、３日すれば開花するでしょう。",
+    "src": "tatoeba",
+    "tid": "235627",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）",
+  "usageNote": "加 する：開花する"
+ },
+ {
+  "id": "jpl26-29",
+  "lang": "jp",
+  "word": "満開",
+  "reading": "まんかい",
+  "romaji": "mankai",
+  "pos": "名詞",
+  "zh": "盛開",
+  "en": "full bloom",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/満開",
+  "examples": [
+   {
+    "text": "桜が満開です。",
+    "src": "tatoeba",
+    "tid": "6878812",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "バラの花が満開だ。",
+    "src": "tatoeba",
+    "tid": "197894",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "桜が満開だ = 櫻花盛開。"
+ },
+ {
+  "id": "jpl26-30",
+  "lang": "jp",
+  "word": "真冬",
+  "reading": "まふゆ",
+  "romaji": "mafuyu",
+  "pos": "名詞",
+  "zh": "隆冬、嚴冬",
+  "en": "midwinter; dead of winter",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/真冬",
+  "examples": [
+   {
+    "text": "真冬にパンツ一枚で寝たら風邪ひくよ。",
+    "src": "tatoeba",
+    "tid": "10022750",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "しかもやたらと散歩好きで、真冬だというのに、こうして一日二回の散歩は欠かさずに要求してくる。",
+    "src": "tatoeba",
+    "tid": "76680",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
  }
 ]
