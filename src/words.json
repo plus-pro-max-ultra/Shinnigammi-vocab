@@ -85046,5 +85046,838 @@
     "zhPending": true
    }
   ]
+ },
+ {
+  "id": "jpl27-01",
+  "lang": "jp",
+  "word": "煮る",
+  "reading": "にる",
+  "romaji": "niru",
+  "pos": "動詞",
+  "zh": "煮、燉",
+  "en": "to boil; to simmer; to stew",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/煮る",
+  "examples": [
+   {
+    "text": "くたくたに煮る。",
+    "src": "tatoeba",
+    "tid": "225682",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "こんなにあった白菜が、煮るとこれっぽっちになる。",
+    "src": "tatoeba",
+    "tid": "11055467",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-02",
+  "lang": "jp",
+  "word": "蒸す",
+  "reading": "むす",
+  "romaji": "musu",
+  "pos": "動詞",
+  "zh": "蒸",
+  "en": "to steam (food)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蒸す",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl27-03",
+  "lang": "jp",
+  "word": "揚げる",
+  "reading": "あげる",
+  "romaji": "ageru",
+  "pos": "動詞",
+  "zh": "油炸",
+  "en": "to deep-fry",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/揚げる",
+  "examples": [
+   {
+    "text": "ひまわり油を使って揚げてみました。",
+    "src": "tatoeba",
+    "tid": "10899760",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼はたこを揚げた。",
+    "src": "tatoeba",
+    "tid": "112044",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "與 上げる（舉起）同音不同字。"
+ },
+ {
+  "id": "jpl27-04",
+  "lang": "jp",
+  "word": "炒める",
+  "reading": "いためる",
+  "romaji": "itameru",
+  "pos": "動詞",
+  "zh": "炒",
+  "en": "to stir-fry; to saute",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/炒める",
+  "examples": [
+   {
+    "text": "「焼く」のと「炒める」のって、何が違うの？",
+    "src": "tatoeba",
+    "tid": "10612490",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "ケチャップをたっぷりかけてじっくり炒める。",
+    "src": "tatoeba",
+    "tid": "11027987",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-05",
+  "lang": "jp",
+  "word": "茹でる",
+  "reading": "ゆでる",
+  "romaji": "yuderu",
+  "pos": "動詞",
+  "zh": "川燙、水煮",
+  "en": "to boil (something in hot water)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/茹でる",
+  "examples": [
+   {
+    "text": "卵を一つ茹でてよ。",
+    "src": "tatoeba",
+    "tid": "78479",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "栗は少なくとも15分は茹でなくてはいけない。",
+    "src": "tatoeba",
+    "tid": "179221",
+    "zh": "栗子至少要煮15分鐘。",
+    "zhtid": "348587"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-06",
+  "lang": "jp",
+  "word": "混ぜる",
+  "reading": "まぜる",
+  "romaji": "mazeru",
+  "pos": "動詞",
+  "zh": "攪拌、混合",
+  "en": "to mix; to stir; to blend",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/混ぜる",
+  "examples": [
+   {
+    "text": "青と赤を混ぜると紫になる。",
+    "src": "tatoeba",
+    "tid": "2380296",
+    "zh": "把藍色和紅色混在一起就是紫色。",
+    "zhtid": "2394525"
+   },
+   {
+    "text": "絵具の赤と青を混ぜると紫になるって知ってた？",
+    "src": "tatoeba",
+    "tid": "891803",
+    "zh": "你知道把紅色和藍色顏料混在一起會變成紫色嗎？",
+    "zhtid": "13887900"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-07",
+  "lang": "jp",
+  "word": "煮える",
+  "reading": "にえる",
+  "romaji": "nieru",
+  "pos": "動詞",
+  "zh": "煮好、煮熟",
+  "en": "to be boiled; to be cooked",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/煮える",
+  "examples": [
+   {
+    "text": "タマネギはジャガイモよりはやく煮える。",
+    "src": "tatoeba",
+    "tid": "203276",
+    "zh": "洋蔥比土豆煮得更快些。",
+    "zhtid": "7780139"
+   },
+   {
+    "text": "スープがなべでぐつぐつ煮えている。",
+    "src": "tatoeba",
+    "tid": "215043",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "自動詞；他動詞是 煮る。"
+ },
+ {
+  "id": "jpl27-08",
+  "lang": "jp",
+  "word": "盛り付ける",
+  "reading": "もりつける",
+  "romaji": "moritsukeru",
+  "pos": "動詞",
+  "zh": "盛盤、擺盤",
+  "en": "to dish up; to arrange (food) on a plate",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/盛り付ける",
+  "examples": [
+   {
+    "text": "トムはお皿に盛り付けられた料理のすべてを食べなかった。",
+    "src": "tatoeba",
+    "tid": "10142801",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl27-09",
+  "lang": "jp",
+  "word": "冷凍",
+  "reading": "れいとう",
+  "romaji": "reitou",
+  "pos": "名詞",
+  "zh": "冷凍",
+  "en": "freezing; cold storage",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/冷凍",
+  "examples": [
+   {
+    "text": "お肉は冷凍だよ。",
+    "src": "tatoeba",
+    "tid": "9544359",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "冷凍みかんの味が恋しい。",
+    "src": "tatoeba",
+    "tid": "9699179",
+    "zh": "好懷念凍橘子的味道。",
+    "zhtid": "13605592"
+   }
+  ],
+  "usageNote": "加 する：冷凍する"
+ },
+ {
+  "id": "jpl27-10",
+  "lang": "jp",
+  "word": "解凍",
+  "reading": "かいとう",
+  "romaji": "kaitou",
+  "pos": "名詞",
+  "zh": "解凍",
+  "en": "thawing; defrosting",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/解凍",
+  "examples": [
+   {
+    "text": "鶏肉は調理前に必ず解凍してください。",
+    "src": "tatoeba",
+    "tid": "10068234",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼女は電子レンジで肉を解凍することにした。",
+    "src": "tatoeba",
+    "tid": "10017944",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：解凍する"
+ },
+ {
+  "id": "jpl27-11",
+  "lang": "jp",
+  "word": "包丁",
+  "reading": "ほうちょう",
+  "romaji": "houchou",
+  "pos": "名詞",
+  "zh": "菜刀",
+  "en": "kitchen knife",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/包丁",
+  "examples": [
+   {
+    "text": "包丁が必要だ。",
+    "src": "tatoeba",
+    "tid": "1006943",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "包丁を研いでたわよ。",
+    "src": "tatoeba",
+    "tid": "10735913",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-12",
+  "lang": "jp",
+  "word": "材料",
+  "reading": "ざいりょう",
+  "romaji": "zairyou",
+  "pos": "名詞",
+  "zh": "材料、食材",
+  "en": "materials; ingredients",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/材料",
+  "examples": [
+   {
+    "text": "材料をよく混ぜ合わせます。",
+    "src": "tatoeba",
+    "tid": "11548189",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "日曜日、カレーの材料を買いました。",
+    "src": "tatoeba",
+    "tid": "792553",
+    "zh": "星期日買了咖哩的材料。",
+    "zhtid": "13603155"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-13",
+  "lang": "jp",
+  "word": "調味料",
+  "reading": "ちょうみりょう",
+  "romaji": "choumiryou",
+  "pos": "名詞",
+  "zh": "調味料",
+  "en": "seasoning; flavoring; condiment",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/調味料",
+  "examples": [
+   {
+    "text": "この調味料をかけるだけで、いくらでもイケる。",
+    "src": "tatoeba",
+    "tid": "11023144",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "この調味料、万能すぎて何にでもかけてる。",
+    "src": "tatoeba",
+    "tid": "11045416",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-14",
+  "lang": "jp",
+  "word": "酢",
+  "reading": "す",
+  "romaji": "su",
+  "pos": "名詞",
+  "zh": "醋",
+  "en": "vinegar",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/酢",
+  "examples": [
+   {
+    "text": "お酢と油を持ってきてください。",
+    "src": "tatoeba",
+    "tid": "10582928",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "お酢が安くて買いだめしたから、酢の物を毎日作ろう。",
+    "src": "tatoeba",
+    "tid": "11056632",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-15",
+  "lang": "jp",
+  "word": "油",
+  "reading": "あぶら",
+  "romaji": "abura",
+  "pos": "名詞",
+  "zh": "油",
+  "en": "oil",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/油",
+  "examples": [
+   {
+    "text": "油っぽい食事は嫌いだ。",
+    "src": "tatoeba",
+    "tid": "79457",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "オリーブの実から油が取れます。",
+    "src": "tatoeba",
+    "tid": "227468",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-16",
+  "lang": "jp",
+  "word": "小麦粉",
+  "reading": "こむぎこ",
+  "romaji": "komugiko",
+  "pos": "名詞",
+  "zh": "麵粉",
+  "en": "wheat flour",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/小麦粉",
+  "examples": [
+   {
+    "text": "小麦粉と卵２つを混ぜて。",
+    "src": "tatoeba",
+    "tid": "10952393",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "小麦粉は小麦から作られる。",
+    "src": "tatoeba",
+    "tid": "146886",
+    "zh": "麵粉是小麥製成的。",
+    "zhtid": "401129"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-17",
+  "lang": "jp",
+  "word": "片栗粉",
+  "reading": "かたくりこ",
+  "romaji": "katakuriko",
+  "pos": "名詞",
+  "zh": "太白粉、馬鈴薯澱粉",
+  "en": "potato starch",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/片栗粉",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl27-18",
+  "lang": "jp",
+  "word": "皮",
+  "reading": "かわ",
+  "romaji": "kawa",
+  "pos": "名詞",
+  "zh": "皮",
+  "en": "skin; peel; rind",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/皮",
+  "examples": [
+   {
+    "text": "リンゴの皮をむいた。",
+    "src": "tatoeba",
+    "tid": "13029066",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私は鶏の皮は食べません。",
+    "src": "tatoeba",
+    "tid": "1558346",
+    "zh": "我吃不下雞皮。",
+    "zhtid": "2031425"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-19",
+  "lang": "jp",
+  "word": "種",
+  "reading": "たね",
+  "romaji": "tane",
+  "pos": "名詞",
+  "zh": "種子",
+  "en": "seed; pip; kernel; stone (of fruit)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/種",
+  "examples": [
+   {
+    "text": "彼女は庭に野菜の種をまいた。",
+    "src": "tatoeba",
+    "tid": "87810",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "農業家が小麦の種を畑に撒いた。",
+    "src": "tatoeba",
+    "tid": "1540034",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-20",
+  "lang": "jp",
+  "word": "具",
+  "reading": "ぐ",
+  "romaji": "gu",
+  "pos": "名詞",
+  "zh": "配料、放入料理中的料",
+  "en": "ingredients (mixed into a dish, soup, etc.)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/具",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）",
+  "usageNote": "汁の具 = 湯裡的料。"
+ },
+ {
+  "id": "jpl27-21",
+  "lang": "jp",
+  "word": "朝食",
+  "reading": "ちょうしょく",
+  "romaji": "choushoku",
+  "pos": "名詞",
+  "zh": "早餐",
+  "en": "breakfast",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/朝食",
+  "examples": [
+   {
+    "text": "朝食は何を食べたの？",
+    "src": "tatoeba",
+    "tid": "126196",
+    "zh": "你早餐吃了些甚麼？",
+    "zhtid": "346926"
+   },
+   {
+    "text": "朝食の準備ができました。",
+    "src": "tatoeba",
+    "tid": "10941198",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-22",
+  "lang": "jp",
+  "word": "昼食",
+  "reading": "ちゅうしょく",
+  "romaji": "chuushoku",
+  "pos": "名詞",
+  "zh": "午餐",
+  "en": "lunch; midday meal",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/昼食",
+  "examples": [
+   {
+    "text": "昼食が済んだとこだよ。",
+    "src": "tatoeba",
+    "tid": "9124986",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼は昼食をとっている。",
+    "src": "tatoeba",
+    "tid": "2408814",
+    "zh": "他在吃午餐。",
+    "zhtid": "591215"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-23",
+  "lang": "jp",
+  "word": "間食",
+  "reading": "かんしょく",
+  "romaji": "kanshoku",
+  "pos": "名詞",
+  "zh": "點心、零食（正餐之間吃的）",
+  "en": "eating between meals; snacking",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/間食",
+  "examples": [
+   {
+    "text": "体重を減らしたいのなら、間食は減らすべきだよ。",
+    "src": "tatoeba",
+    "tid": "137975",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "「ママ、ビスケット食べてもいいでしょ」「だめです。間食はいけません」",
+    "src": "tatoeba",
+    "tid": "236432",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：間食する"
+ },
+ {
+  "id": "jpl27-24",
+  "lang": "jp",
+  "word": "おかわり",
+  "reading": "おかわり",
+  "romaji": "okawari",
+  "pos": "名詞",
+  "zh": "再來一份、續碗",
+  "en": "another helping; second helping; refill",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/おかわり",
+  "examples": [
+   {
+    "text": "お水のおかわりをお願いします。",
+    "src": "tatoeba",
+    "tid": "11062662",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "パンのおかわりをお願いします。",
+    "src": "tatoeba",
+    "tid": "9532921",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "おかわりする = 再盛一份。"
+ },
+ {
+  "id": "jpl27-25",
+  "lang": "jp",
+  "word": "残す",
+  "reading": "のこす",
+  "romaji": "nokosu",
+  "pos": "動詞",
+  "zh": "留下、剩",
+  "en": "to leave (behind); to leave over",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/残す",
+  "examples": [
+   {
+    "text": "私の分のケーキは残しておいてよ。",
+    "src": "tatoeba",
+    "tid": "10528427",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "料理をちょこっと残してしまった。",
+    "src": "tatoeba",
+    "tid": "75664",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "ご飯を残す = 剩飯。"
+ },
+ {
+  "id": "jpl27-26",
+  "lang": "jp",
+  "word": "満腹",
+  "reading": "まんぷく",
+  "romaji": "manpuku",
+  "pos": "名詞",
+  "zh": "吃飽、飽足",
+  "en": "full stomach; eating one's fill",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/満腹",
+  "examples": [
+   {
+    "text": "もう満腹です。",
+    "src": "tatoeba",
+    "tid": "193981",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "少年は満腹だった。",
+    "src": "tatoeba",
+    "tid": "146516",
+    "zh": "男孩吃飽了。",
+    "zhtid": "9467040"
+   }
+  ],
+  "usageNote": "加 する：満腹になる = 吃飽了。"
+ },
+ {
+  "id": "jpl27-27",
+  "lang": "jp",
+  "word": "空腹",
+  "reading": "くうふく",
+  "romaji": "kuufuku",
+  "pos": "名詞",
+  "zh": "空腹、肚子餓",
+  "en": "empty stomach; hunger",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/空腹",
+  "examples": [
+   {
+    "text": "空腹を感じた。",
+    "src": "tatoeba",
+    "tid": "179297",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私は空腹でめまいがした。",
+    "src": "tatoeba",
+    "tid": "157526",
+    "zh": "因為太餓，我頭暈眼花。",
+    "zhtid": "13972565"
+   }
+  ]
+ },
+ {
+  "id": "jpl27-28",
+  "lang": "jp",
+  "word": "献立",
+  "reading": "こんだて",
+  "romaji": "kondate",
+  "pos": "名詞",
+  "zh": "菜單、餐點安排",
+  "en": "menu; bill of fare",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/献立",
+  "examples": [
+   {
+    "text": "毎日の献立を考えるのも大変なんだよ。",
+    "src": "tatoeba",
+    "tid": "892990",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "栄養バランスを気にした献立は手間がかかる。",
+    "src": "tatoeba",
+    "tid": "11056613",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl27-29",
+  "lang": "jp",
+  "word": "新鮮",
+  "reading": "しんせん",
+  "romaji": "shinsen",
+  "pos": "な形容詞",
+  "zh": "新鮮",
+  "en": "fresh",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/新鮮",
+  "examples": [
+   {
+    "text": "新鮮な魚が食べたいな。",
+    "src": "tatoeba",
+    "tid": "145237",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "新鮮な果物や野菜は健康によい。",
+    "src": "tatoeba",
+    "tid": "145238",
+    "zh": "新鮮水果和蔬菜有益健康。",
+    "zhtid": "899970"
+   }
+  ],
+  "usageNote": "新鮮な野菜 = 新鮮的蔬菜。"
+ },
+ {
+  "id": "jpl27-30",
+  "lang": "jp",
+  "word": "しょっぱい",
+  "reading": "しょっぱい",
+  "romaji": "shoppai",
+  "pos": "い形容詞",
+  "zh": "鹹",
+  "en": "salty",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/しょっぱい",
+  "examples": [
+   {
+    "text": "この料理、しょっぱいよ。",
+    "src": "tatoeba",
+    "tid": "9831568",
+    "zh": "這個食物太鹹了。",
+    "zhtid": "3163368"
+   },
+   {
+    "text": "このスープ、しょっぱくて飲めないよ。",
+    "src": "tatoeba",
+    "tid": "9837997",
+    "zh": "這碗湯大鹹了，喝不下。",
+    "zhtid": "346112"
+   }
+  ],
+  "usageNote": "口語，同 塩辛い（しおからい）。"
  }
 ]
