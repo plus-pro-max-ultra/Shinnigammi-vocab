@@ -85903,5 +85903,843 @@
    }
   ],
   "usageNote": "口語，同 塩辛い（しおからい）。"
+ },
+ {
+  "id": "jpl28-01",
+  "lang": "jp",
+  "word": "新幹線",
+  "reading": "しんかんせん",
+  "romaji": "shinkansen",
+  "pos": "名詞",
+  "zh": "新幹線",
+  "en": "Shinkansen; bullet train",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/新幹線",
+  "examples": [
+   {
+    "text": "台湾の新幹線は速く、とても便利です。",
+    "src": "tatoeba",
+    "tid": "8868870",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私は新幹線から見える景色が大好きです。",
+    "src": "tatoeba",
+    "tid": "3421881",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-02",
+  "lang": "jp",
+  "word": "定期券",
+  "reading": "ていきけん",
+  "romaji": "teikiken",
+  "pos": "名詞",
+  "zh": "定期票、月票",
+  "en": "commuter pass; season ticket",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/定期券",
+  "examples": [
+   {
+    "text": "ボブは定期券を持ってくるのを忘れて、そのために学校に遅れた。",
+    "src": "tatoeba",
+    "tid": "195992",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私の定期券は３月３１日で期限が切れる。",
+    "src": "tatoeba",
+    "tid": "163006",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-03",
+  "lang": "jp",
+  "word": "運賃",
+  "reading": "うんちん",
+  "romaji": "unchin",
+  "pos": "名詞",
+  "zh": "車資、運費",
+  "en": "(passenger) fare",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/運賃",
+  "examples": [
+   {
+    "text": "バスの運賃はいくらですか？",
+    "src": "tatoeba",
+    "tid": "13189496",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "バスの運賃が20%値上げされました。",
+    "src": "tatoeba",
+    "tid": "11750610",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-04",
+  "lang": "jp",
+  "word": "時刻表",
+  "reading": "じこくひょう",
+  "romaji": "jikokuhyou",
+  "pos": "名詞",
+  "zh": "時刻表",
+  "en": "timetable; schedule",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/時刻表",
+  "examples": [
+   {
+    "text": "時刻表はありますか？",
+    "src": "tatoeba",
+    "tid": "8724681",
+    "zh": "有时间表吗？",
+    "zhtid": "5763020"
+   },
+   {
+    "text": "バスの時刻表をいただけませんか。",
+    "src": "tatoeba",
+    "tid": "934582",
+    "zh": "能让我看看公交车的发车表吗？",
+    "zhtid": "13883800"
+   }
+  ]
+ },
+ {
+  "id": "jpl28-05",
+  "lang": "jp",
+  "word": "入口",
+  "reading": "いりぐち",
+  "romaji": "iriguchi",
+  "pos": "名詞",
+  "zh": "入口",
+  "en": "entrance; entry",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/入口",
+  "examples": [
+   {
+    "text": "数人が入口でたむろしていた。",
+    "src": "tatoeba",
+    "tid": "11262118",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "ここは入口ではありません。",
+    "src": "tatoeba",
+    "tid": "2988140",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "出口是 出口（でぐち）。"
+ },
+ {
+  "id": "jpl28-06",
+  "lang": "jp",
+  "word": "駅員",
+  "reading": "えきいん",
+  "romaji": "ekiiin",
+  "pos": "名詞",
+  "zh": "站務員",
+  "en": "station attendant; station staff",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/駅員",
+  "examples": [
+   {
+    "text": "私は駅員に切符を見せました。",
+    "src": "tatoeba",
+    "tid": "10899803",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "どれに乗ったらよいか分からない。駅員を探すが見つからなかった。",
+    "src": "tatoeba",
+    "tid": "394839",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-07",
+  "lang": "jp",
+  "word": "乗り場",
+  "reading": "のりば",
+  "romaji": "noriba",
+  "pos": "名詞",
+  "zh": "乘車處、月台",
+  "en": "boarding point; bus stop; platform",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/乗り場",
+  "examples": [
+   {
+    "text": "バス乗り場はどこですか。",
+    "src": "tatoeba",
+    "tid": "198059",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "すみません、タクシー乗り場はどこですか？",
+    "src": "tatoeba",
+    "tid": "3071318",
+    "zh": "请问，出租车站在哪里？",
+    "zhtid": "9589451"
+   }
+  ]
+ },
+ {
+  "id": "jpl28-08",
+  "lang": "jp",
+  "word": "乗車",
+  "reading": "じょうしゃ",
+  "romaji": "jousha",
+  "pos": "名詞",
+  "zh": "乘車、上車",
+  "en": "boarding (a train, bus, etc.)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/乗車",
+  "examples": [
+   {
+    "text": "列車に乗車した後で、私は財布を家に置き忘れてきたことに気が付いた。",
+    "src": "tatoeba",
+    "tid": "77548",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "乗車の際、運転手に合図を送らなければならない。",
+    "src": "tatoeba",
+    "tid": "774432",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：乗車する。口語動詞是 乗る。"
+ },
+ {
+  "id": "jpl28-09",
+  "lang": "jp",
+  "word": "下車",
+  "reading": "げしゃ",
+  "romaji": "gesha",
+  "pos": "名詞",
+  "zh": "下車",
+  "en": "alighting; getting off",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/下車",
+  "examples": [],
+  "usageNote": "加 する：下車する。口語動詞是 降りる。",
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl28-10",
+  "lang": "jp",
+  "word": "車内",
+  "reading": "しゃない",
+  "romaji": "shanai",
+  "pos": "名詞",
+  "zh": "車內",
+  "en": "inside a car (train, bus, etc.)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/車内",
+  "examples": [
+   {
+    "text": "混んでいるバスの車内では、若者はお年寄りに席を譲るべきだ。",
+    "src": "tatoeba",
+    "tid": "1204087",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "ご乗車の皆様、車内ではマナーを守りましょう。お年寄りやお体の不自由なお客様に席をお譲りください。",
+    "src": "tatoeba",
+    "tid": "11218623",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-11",
+  "lang": "jp",
+  "word": "乗客",
+  "reading": "じょうきゃく",
+  "romaji": "joukyaku",
+  "pos": "名詞",
+  "zh": "乘客",
+  "en": "passenger",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/乗客",
+  "examples": [
+   {
+    "text": "列車は乗客でいっぱいだった。",
+    "src": "tatoeba",
+    "tid": "77485",
+    "zh": "火車裡擠滿了乘客。",
+    "zhtid": "569772"
+   },
+   {
+    "text": "タクシーは二人の乗客を乗せた。",
+    "src": "tatoeba",
+    "tid": "237382",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-12",
+  "lang": "jp",
+  "word": "車掌",
+  "reading": "しゃしょう",
+  "romaji": "shashou",
+  "pos": "名詞",
+  "zh": "車掌、列車員",
+  "en": "(train) conductor",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/車掌",
+  "examples": [
+   {
+    "text": "大人になったら、車掌になりたい。",
+    "src": "tatoeba",
+    "tid": "9737004",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl28-13",
+  "lang": "jp",
+  "word": "優先席",
+  "reading": "ゆうせんせき",
+  "romaji": "yuusenseki",
+  "pos": "名詞",
+  "zh": "博愛座、優先座位",
+  "en": "priority seat; courtesy seat",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/優先席",
+  "examples": [],
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl28-14",
+  "lang": "jp",
+  "word": "窓側",
+  "reading": "まどがわ",
+  "romaji": "madogawa",
+  "pos": "名詞",
+  "zh": "靠窗（側）",
+  "en": "window side; window seat",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/窓側",
+  "examples": [
+   {
+    "text": "窓側の席をお願いします。",
+    "src": "tatoeba",
+    "tid": "140321",
+    "zh": "請給我靠窗口的位子。",
+    "zhtid": "856389"
+   },
+   {
+    "text": "窓側か通路側どちらになさいますか。",
+    "src": "tatoeba",
+    "tid": "140325",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-15",
+  "lang": "jp",
+  "word": "満員",
+  "reading": "まんいん",
+  "romaji": "man'in",
+  "pos": "名詞",
+  "zh": "客滿、滿座",
+  "en": "full (train, house); sold out",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/満員",
+  "examples": [
+   {
+    "text": "バスは満員だった。",
+    "src": "tatoeba",
+    "tid": "198098",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "電車は満員でした。",
+    "src": "tatoeba",
+    "tid": "10934624",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "満員電車 = 客滿的電車。"
+ },
+ {
+  "id": "jpl28-16",
+  "lang": "jp",
+  "word": "空く",
+  "reading": "すく",
+  "romaji": "suku",
+  "pos": "動詞",
+  "zh": "（車廂等）變空、不擠；（肚子）餓",
+  "en": "to become less crowded; to thin out; to be hungry",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/空く",
+  "examples": [
+   {
+    "text": "通りは空いている。",
+    "src": "tatoeba",
+    "tid": "4562231",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "お腹が空いているのですか。",
+    "src": "tatoeba",
+    "tid": "226684",
+    "zh": "你饿了吗？",
+    "zhtid": "380871"
+   }
+  ],
+  "usageNote": "「不擁擠」與「肚子餓」義讀 すく；「開著、有空位」讀 あく（如 席が空いている）。"
+ },
+ {
+  "id": "jpl28-17",
+  "lang": "jp",
+  "word": "線路",
+  "reading": "せんろ",
+  "romaji": "senro",
+  "pos": "名詞",
+  "zh": "鐵軌、鐵路線",
+  "en": "railway track; railway line",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/線路",
+  "examples": [
+   {
+    "text": "鉄道の線路を歩くのは危険だ。",
+    "src": "tatoeba",
+    "tid": "125232",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "通行には歩道橋で線路を渡らなくてはならない。",
+    "src": "tatoeba",
+    "tid": "1125051",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-18",
+  "lang": "jp",
+  "word": "踏切",
+  "reading": "ふみきり",
+  "romaji": "fumikiri",
+  "pos": "名詞",
+  "zh": "平交道",
+  "en": "railway (level) crossing",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/踏切",
+  "examples": [
+   {
+    "text": "警報機が鳴っているときは絶対に踏切を渡らないでください。",
+    "src": "tatoeba",
+    "tid": "176056",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "踏切でトラックが立ち往生してしまった。",
+    "src": "tatoeba",
+    "tid": "9950391",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-19",
+  "lang": "jp",
+  "word": "始発",
+  "reading": "しはつ",
+  "romaji": "shihatsu",
+  "pos": "名詞",
+  "zh": "首班車",
+  "en": "first train (of the day); first departure",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/始発",
+  "examples": [
+   {
+    "text": "始発は何時に出ますか。",
+    "src": "tatoeba",
+    "tid": "237332",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "始発の電車に乗らないといけないんだ。",
+    "src": "tatoeba",
+    "tid": "12258188",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "末班車是 終電（しゅうでん）。"
+ },
+ {
+  "id": "jpl28-20",
+  "lang": "jp",
+  "word": "運転",
+  "reading": "うんてん",
+  "romaji": "unten",
+  "pos": "名詞",
+  "zh": "駕駛、運轉",
+  "en": "driving; operation (of a machine)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/運転",
+  "examples": [
+   {
+    "text": "車は運転できるの？",
+    "src": "tatoeba",
+    "tid": "1158821",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼は運転が下手だ。",
+    "src": "tatoeba",
+    "tid": "109798",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：運転する。司機是 運転手。"
+ },
+ {
+  "id": "jpl28-21",
+  "lang": "jp",
+  "word": "土産",
+  "reading": "みやげ",
+  "romaji": "miyage",
+  "pos": "名詞",
+  "zh": "伴手禮、土產",
+  "en": "souvenir; gift brought back from a trip",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/土産",
+  "examples": [
+   {
+    "text": "家族にお土産を買います。",
+    "src": "tatoeba",
+    "tid": "10983265",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "友達に旅行のお土産をもらいました。",
+    "src": "tatoeba",
+    "tid": "10899848",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "常說 お土産。"
+ },
+ {
+  "id": "jpl28-22",
+  "lang": "jp",
+  "word": "迷う",
+  "reading": "まよう",
+  "romaji": "mayou",
+  "pos": "動詞",
+  "zh": "迷路；猶豫",
+  "en": "to lose one's way; to get lost; to waver",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/迷う",
+  "examples": [
+   {
+    "text": "どこへ行くにしても私は道に迷う。",
+    "src": "tatoeba",
+    "tid": "1075190",
+    "zh": "不论去哪，我都会迷路。",
+    "zhtid": "1314149"
+   },
+   {
+    "text": "トムは地図がないと、いつも道に迷うんだよ。",
+    "src": "tatoeba",
+    "tid": "8895521",
+    "zh": "汤姆每次要是不带地图的话就会迷路。",
+    "zhtid": "10648750"
+   }
+  ],
+  "usageNote": "道に迷う = 迷路。"
+ },
+ {
+  "id": "jpl28-23",
+  "lang": "jp",
+  "word": "徒歩",
+  "reading": "とほ",
+  "romaji": "toho",
+  "pos": "名詞",
+  "zh": "步行",
+  "en": "walking; going on foot",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/徒歩",
+  "examples": [
+   {
+    "text": "彼は徒歩で通学している。",
+    "src": "tatoeba",
+    "tid": "115421",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "徒歩５分以内に着くはずです。",
+    "src": "tatoeba",
+    "tid": "75200",
+    "zh": "徒步五分钟内应该能到达。",
+    "zhtid": "8679676"
+   }
+  ],
+  "usageNote": "徒歩５分 = 走路五分鐘。"
+ },
+ {
+  "id": "jpl28-24",
+  "lang": "jp",
+  "word": "まっすぐ",
+  "reading": "まっすぐ",
+  "romaji": "massugu",
+  "pos": "な形容詞・副詞",
+  "zh": "筆直、一直（往前）",
+  "en": "straight (ahead); direct",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/まっすぐ",
+  "examples": [
+   {
+    "text": "私は脇目もふらず道をまっすぐに歩いていった。",
+    "src": "tatoeba",
+    "tid": "158223",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "トムはまっすぐベッドに向かった。",
+    "src": "tatoeba",
+    "tid": "7477542",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "まっすぐ行く = 一直往前走。"
+ },
+ {
+  "id": "jpl28-25",
+  "lang": "jp",
+  "word": "信号",
+  "reading": "しんごう",
+  "romaji": "shingou",
+  "pos": "名詞",
+  "zh": "紅綠燈、信號",
+  "en": "traffic light; signal",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/信号",
+  "examples": [
+   {
+    "text": "信号が青に変わったわよ。",
+    "src": "tatoeba",
+    "tid": "145720",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "信号が青になるまで待ちなさい。",
+    "src": "tatoeba",
+    "tid": "145718",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl28-26",
+  "lang": "jp",
+  "word": "渋滞",
+  "reading": "じゅうたい",
+  "romaji": "juutai",
+  "pos": "名詞",
+  "zh": "塞車、壅塞",
+  "en": "(traffic) congestion; traffic jam",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/渋滞",
+  "examples": [
+   {
+    "text": "渋滞で遅れました。",
+    "src": "tatoeba",
+    "tid": "147991",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "渋滞だったため、会議に遅れた。",
+    "src": "tatoeba",
+    "tid": "988134",
+    "zh": "因为堵车， 我开会迟到了。",
+    "zhtid": "8775992"
+   }
+  ],
+  "usageNote": "加 する：渋滞する。"
+ },
+ {
+  "id": "jpl28-27",
+  "lang": "jp",
+  "word": "滞在",
+  "reading": "たいざい",
+  "romaji": "taizai",
+  "pos": "名詞",
+  "zh": "停留、逗留",
+  "en": "stay; sojourn",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/滞在",
+  "examples": [
+   {
+    "text": "３日間そこに滞在した。",
+    "src": "tatoeba",
+    "tid": "235271",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "どのくらい滞在しますか。",
+    "src": "tatoeba",
+    "tid": "200409",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：滞在する。"
+ },
+ {
+  "id": "jpl28-28",
+  "lang": "jp",
+  "word": "搭乗",
+  "reading": "とうじょう",
+  "romaji": "toujou",
+  "pos": "名詞",
+  "zh": "搭乘（飛機、船）",
+  "en": "boarding (a ship or aircraft)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/搭乗",
+  "examples": [],
+  "usageNote": "加 する：搭乗する。搭機口是 搭乗口。",
+  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+ },
+ {
+  "id": "jpl28-29",
+  "lang": "jp",
+  "word": "欠航",
+  "reading": "けっこう",
+  "romaji": "kekkou",
+  "pos": "名詞",
+  "zh": "停飛、取消航班",
+  "en": "cancellation (of a flight or sea voyage)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/欠航",
+  "examples": [
+   {
+    "text": "私たちのフライトが欠航になりました。",
+    "src": "tatoeba",
+    "tid": "1388957",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "台風のため、多くの飛行機が欠航となりました。",
+    "src": "tatoeba",
+    "tid": "10142685",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "加 する：欠航する。"
+ },
+ {
+  "id": "jpl28-30",
+  "lang": "jp",
+  "word": "保険",
+  "reading": "ほけん",
+  "romaji": "hoken",
+  "pos": "名詞",
+  "zh": "保險",
+  "en": "insurance",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/保険",
+  "examples": [
+   {
+    "text": "うちの家の保険はばっちりだよ。",
+    "src": "tatoeba",
+    "tid": "9276217",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "まさかの時のために彼は保険に加入した。",
+    "src": "tatoeba",
+    "tid": "195669",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "旅行保険 = 旅遊保險。"
  }
 ]
