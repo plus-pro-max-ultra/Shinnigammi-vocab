@@ -86678,9 +86678,17 @@
   "contentType": "word",
   "themeId": "daily",
   "sourceUrl": "https://jisho.org/search/搭乗",
-  "examples": [],
+  "examples": [
+   {
+    "text": "日本航空１２４便の搭乗ゲートはどこですか。",
+    "src": "tatoeba",
+    "tid": "122322",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
   "usageNote": "加 する：搭乗する。搭機口是 搭乗口。",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
  },
  {
   "id": "jpl28-29",
