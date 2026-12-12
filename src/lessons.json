@@ -4446,5 +4446,91 @@
     "a": "Model: 旅行の前に、荷物を確認しなければならない。/ 傘は持ってこなくてもいいです。 (Send yours for correction.)"
    }
   ]
+ },
+ {
+  "id": "2026-12-13-sun",
+  "num": 9,
+  "date": "2026-12-13",
+  "lang": "mixed",
+  "title": "Japanese + German - Quiz 9 (weekly checkpoint)",
+  "sections": [
+   {
+    "h": "Japanese part",
+    "en": "(1) [word] 紅葉（こうよう）- what does it mean?\n(2) [word] How do you say \"commuter pass\" in Japanese?\n(3) [grammar] Fill in: この薬を飲め___、元気になりますか。(If I take this medicine, will I get better?)\n(4) [grammar] Fill in: この本は読め___読むほど面白いです。(The more you read this book, the more interesting it gets.)\n(5) [grammar] Choose: 明日の朝、早く起き___。(I must get up early tomorrow morning.) (a) なければなりません (b) なくてもいいです\n(6) [phrase] Translate to English: 旅行の前に、切符を買わなければなりません。",
+    "zh": "(1)【單字】紅葉（こうよう）是什麼意思?\n(2)【單字】「定期票、月票」日文怎麼說?(請寫日文)\n(3)【文法】填空:この薬を飲め___、元気になりますか。(吃了這個藥,就會好起來嗎?)\n(4)【文法】填空:この本は読め___読むほど面白いです。(這本書越讀越有趣。)\n(5)【文法】選擇:明日の朝、早く起き___。(明天早上必須早起。)(a) なければなりません (b) なくてもいいです\n(6)【句子】翻譯成英文:旅行の前に、切符を買わなければなりません。"
+   },
+   {
+    "h": "German part",
+    "en": "(7) [word] duschen - what does it mean? (answer in English)\n(8) [word] das Frühstück - what does it mean? (answer in English)\n(9) [grammar] als or wenn? ___ ich ein Kind war, wohnten wir in Taipeh. (When I was a child, we lived in Taipei.)\n(10) [grammar] Fill in (bevor / nachdem / während): ___ ich gegessen habe, trinke ich Kaffee. (After I have eaten, I drink coffee.)\n(11) [grammar] Word order: Bevor ich zur Arbeit ___ , trinke ich Kaffee. (gehen)\n(12) [phrase] Translate to English: Während ich koche, höre ich Musik.",
+    "zh": "(7)【單字】duschen 是什麼意思?(英文回答)\n(8)【單字】das Frühstück 是什麼意思?(英文回答)\n(9)【文法】als 還是 wenn?___ ich ein Kind war, wohnten wir in Taipeh.(我小時候,我們住在台北。)\n(10)【文法】填空(bevor / nachdem / während):___ ich gegessen habe, trinke ich Kaffee.(我吃完飯後,喝咖啡。)\n(11)【文法】語序:Bevor ich zur Arbeit ___ , trinke ich Kaffee.(gehen)\n(12)【句子】翻譯成英文:Während ich koche, höre ich Musik."
+   },
+   {
+    "h": "Answers 答案",
+    "en": "Answers\n\n(1) autumn leaves; leaves turning red\n(2) 定期券（ていきけん）\n(3) ば (飲めば - if I take it; Group 1, う段→え段+ば)\n(4) ば (読めば読むほど - the more you read; ～ば～ほど from Lesson 27)\n(5) (a) - \"must\", so なければなりません. なくてもいいです means \"don't have to\".\n(6) You must buy a ticket before the trip.\n(7) to shower\n(8) breakfast\n(9) als - one finished period in the past; wenn is for now, the future, or repeated past events.\n(10) nachdem - eating comes first and is already complete (note the Perfekt gegessen habe).\n(11) gehe (the verb goes to the end of the bevor-clause)\n(12) While I cook, I listen to music.",
+    "zh": "答案\n\n(1) 紅葉、楓紅\n(2) 定期券（ていきけん）\n(3) ば(飲めば - 如果吃了;五段動詞,う段→え段+ば)\n(4) ば(読めば読むほど - 越讀越～;第 27 課的 ～ば～ほど)\n(5) (a) - 「必須」,所以用 なければなりません。なくてもいいです 是「不必」。\n(6) You must buy a ticket before the trip.(旅行前必須買車票。)\n(7) to shower(淋浴、洗澡)\n(8) breakfast(早餐)\n(9) als - 過去一次、已結束的時期;wenn 用於現在、未來或過去重複的事。\n(10) nachdem - 吃飯先發生且已經完成(注意完成式 gegessen habe)。\n(11) gehe(bevor 子句的動詞放到句尾)\n(12) While I cook, I listen to music.(我煮飯時聽音樂。)"
+   }
+  ],
+  "words": [
+   "jpl26-24",
+   "jpl28-02",
+   "de-612",
+   "de-526"
+  ],
+  "grammar": [
+   {
+    "point": "Week's coverage",
+    "note": "JP: ～ば (L26), ～ば～ほど (L27), ～なければならない/～なくてはいけない and ～なくてもいい (L28). DE: als vs wenn (L26), bevor/nachdem/während (L27)."
+   }
+  ],
+  "practice": [
+   {
+    "q": "[word] 紅葉（こうよう）- what does it mean?",
+    "a": "autumn leaves; leaves turning red 紅葉、楓紅"
+   },
+   {
+    "q": "[word] How do you say \"commuter pass\" in Japanese?",
+    "a": "定期券（ていきけん）"
+   },
+   {
+    "q": "[grammar] Fill in: この薬を飲め___、元気になりますか。(if I take this medicine)",
+    "a": "ば"
+   },
+   {
+    "q": "[grammar] Fill in: この本は読め___読むほど面白いです。(the more you read)",
+    "a": "ば"
+   },
+   {
+    "q": "[grammar] Choose: 明日の朝、早く起き___。(a) なければなりません (b) なくてもいいです",
+    "a": "(a) - \"must\""
+   },
+   {
+    "q": "[phrase] Translate to English: 旅行の前に、切符を買わなければなりません。",
+    "a": "You must buy a ticket before the trip. 旅行前必須買車票。"
+   },
+   {
+    "q": "[word] duschen - what does it mean?",
+    "a": "to shower"
+   },
+   {
+    "q": "[word] das Frühstück - what does it mean?",
+    "a": "breakfast"
+   },
+   {
+    "q": "[grammar] als or wenn? ___ ich ein Kind war, wohnten wir in Taipeh.",
+    "a": "als - one finished past period"
+   },
+   {
+    "q": "[grammar] Fill in (bevor / nachdem / während): ___ ich gegessen habe, trinke ich Kaffee.",
+    "a": "nachdem"
+   },
+   {
+    "q": "[grammar] Word order: Bevor ich zur Arbeit ___ , trinke ich Kaffee. (gehen)",
+    "a": "gehe"
+   },
+   {
+    "q": "[phrase] Translate to English: Während ich koche, höre ich Musik.",
+    "a": "While I cook, I listen to music. 我煮飯時聽音樂。"
+   }
+  ]
  }
 ]
