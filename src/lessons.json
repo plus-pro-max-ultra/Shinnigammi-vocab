@@ -4532,5 +4532,79 @@
     "a": "While I cook, I listen to music. 我煮飯時聽音樂。"
    }
   ]
+ },
+ {
+  "id": "2026-12-14-de",
+  "num": 28,
+  "date": "2026-12-14",
+  "lang": "de",
+  "title": "German Lesson 28: seit / seitdem and bis",
+  "sections": [
+   {
+    "h": "Grammar: seit / seitdem and bis",
+    "en": "Last time we put two actions in order with bevor and nachdem. Today we mark the start or end of a stretch of time.\n\nStart: seit or seitdem = since. The subordinate clause says when an ongoing action or state began. Seitdem ich ein Fahrrad habe, fahre ich seltener mit dem Auto. (Since I got a bike, I drive less often.) Here the main clause describes a habit that still holds. With a completed starting event you can use the Perfekt in the since-clause: Seit ich den Schlüssel verloren habe, nehme ich den Hintereingang. (Since I lost the key, I use the back entrance.)\n\nEnd: bis = until. The subordinate clause names the endpoint of the main-clause action. Ich lese weiter, bis der Film anfängt. (I’ll keep reading until the film starts.) The reading continues up to the film’s start.\n\nWord order: put a comma between the clauses. In these patterns the conjugated verb sits at the end of the subordinate clause. If the subordinate clause comes first, the main clause begins with its conjugated verb: Bis der Film anfängt, lese ich weiter.\n\nClause or time expression? seit Montag = since Monday; bis Montag = until Monday. Those phrases have no verb. In seit der Laden wieder offen ist and bis der Laden wieder offen ist, the word after seit/bis begins a clause with its own subject and verb.",
+    "zh": "上一課用 bevor 和 nachdem 排出兩件事的先後順序。這一課標出一段時間的起點或終點。\n\n起點：seit 或 seitdem＝自從。從屬子句說明一個持續中的動作或狀態從何時開始。Seitdem ich ein Fahrrad habe, fahre ich seltener mit dem Auto.（自從有了腳踏車，我就比較少開車。）主句描述現在仍然如此的習慣。若起點是一件已完成的事，seit 子句可以用完成式：Seit ich den Schlüssel verloren habe, nehme ich den Hintereingang.（自從弄丟鑰匙，我就走後門。）\n\n終點：bis＝直到。從屬子句指出主句動作持續到何時。Ich lese weiter, bis der Film anfängt.（我會繼續看書，直到電影開始。）看書持續到電影開演為止。\n\n語序：兩個子句之間加逗號。在本課的句型裡，從屬子句的變位動詞放句尾。若從屬子句放前面，接著就放主句的變位動詞：Bis der Film anfängt, lese ich weiter.\n\n怎麼分辨子句和時間片語？seit Montag＝從週一開始；bis Montag＝到週一為止。這兩個片語沒有動詞。seit der Laden wieder offen ist 和 bis der Laden wieder offen ist 則都有自己的主詞和動詞。"
+   },
+   {
+    "h": "Review words 複習單字",
+    "en": "- wohnen (de-110): to live; to reside / 居住\n  Seit ich näher am Bahnhof wohne, fahre ich öfter mit dem Zug. (Since I moved closer to the station, I take the train more often.)\n- lernen (de-128): to learn / 學習\n  Seitdem ich mit meiner Nachbarin lerne, traue ich mich öfter zu sprechen. (Since I started studying with my neighbor, I dare to speak more often.)\n- der Kurs (de-238): course / 課程\n  Seit der Kurs am Abend stattfindet, kann ich regelmäßig teilnehmen. (Since the course started taking place in the evening, I can attend regularly.)\n- der Termin (de-263): appointment / 約定時間；預約\n  Ich arbeite weiter, bis mein Termin beginnt. (I’ll keep working until my appointment starts.)\n- warten (de-297): to wait / 等待\n  Warte hier, bis ich mit den Schlüsseln zurückkomme. (Wait here until I come back with the keys.)\n- der Bahnhof (de-323): train station / 火車站\n  Seit der Bahnhof wieder geöffnet ist, nehme ich morgens den Zug. (Since the station reopened, I take the train in the morning.)\n- der Bus (de-345): bus / 公車\n  Wir sitzen im Café, bis der letzte Bus abfährt. (We’ll sit in the café until the last bus leaves.)\n- aufhören (de-715): to stop; to quit / 停止\n  Wir bleiben unter dem Vordach, bis der Schneefall aufhört. (We’ll stay under the awning until it stops snowing.)",
+    "zh": "- wohnen (de-110): to live; to reside / 居住\n  Seit ich näher am Bahnhof wohne, fahre ich öfter mit dem Zug.（自從我住得離火車站比較近，就更常搭火車。）\n- lernen (de-128): to learn / 學習\n  Seitdem ich mit meiner Nachbarin lerne, traue ich mich öfter zu sprechen.（自從我開始和鄰居一起學習，就更常敢開口。）\n- der Kurs (de-238): course / 課程\n  Seit der Kurs am Abend stattfindet, kann ich regelmäßig teilnehmen.（自從課程改在晚上，我就可以固定出席。）\n- der Termin (de-263): appointment / 約定時間；預約\n  Ich arbeite weiter, bis mein Termin beginnt.（我會繼續工作，直到約定的時間到了。）\n- warten (de-297): to wait / 等待\n  Warte hier, bis ich mit den Schlüsseln zurückkomme.（在這裡等我拿著鑰匙回來。）\n- der Bahnhof (de-323): train station / 火車站\n  Seit der Bahnhof wieder geöffnet ist, nehme ich morgens den Zug.（自從火車站重新開放，我早上就搭火車。）\n- der Bus (de-345): bus / 公車\n  Wir sitzen im Café, bis der letzte Bus abfährt.（我們會坐在咖啡館裡，直到末班公車出發。）\n- aufhören (de-715): to stop; to quit / 停止\n  Wir bleiben unter dem Vordach, bis der Schneefall aufhört.（我們會待在屋簷下，直到雪停。）"
+   },
+   {
+    "h": "Learn more 參考資料",
+    "en": "Deutsche Welle: subordinate clauses with seit / seitdem\nhttps://learngerman.dw.com/de/nebens%C3%A4tze-seit/l-38507284/gr-39133511\nDeutsche Grammatik 2.0: temporal clauses with bis\nhttps://deutschegrammatik20.de/komplexer-satz/satzverbindung-temporal-bis-bis-dahin-bis-zu/",
+    "zh": "Deutsche Welle：seit／seitdem 時間子句\nhttps://learngerman.dw.com/de/nebens%C3%A4tze-seit/l-38507284/gr-39133511\nDeutsche Grammatik 2.0：bis 時間子句\nhttps://deutschegrammatik20.de/komplexer-satz/satzverbindung-temporal-bis-bis-dahin-bis-zu/"
+   }
+  ],
+  "words": [
+   "de-110",
+   "de-128",
+   "de-238",
+   "de-263",
+   "de-297",
+   "de-323",
+   "de-345",
+   "de-715"
+  ],
+  "grammar": [
+   {
+    "point": "seit / seitdem vs bis",
+    "note": "seit / seitdem marks the start of an ongoing action or state; bis marks its endpoint. / seit、seitdem 標起點；bis 標終點。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "Fill in (seitdem / bis): ___ Lina einen Hund hat, geht sie jeden Morgen spazieren. (Since Lina got a dog, she takes a walk every morning.)",
+    "a": "seitdem. The dog marks the starting point.／養狗是這個習慣的起點。"
+   },
+   {
+    "q": "Fill in (seitdem / bis): Wir spielen Karten, ___ der Regen aufhört. (We’ll play cards until the rain stops.)",
+    "a": "bis. The rain stopping marks the endpoint.／雨停是打牌的終點。"
+   },
+   {
+    "q": "Word order: Seit ich in dieser Straße ___, kenne ich viele Nachbarn. (wohnen)",
+    "a": "wohne. Seit ich in dieser Straße wohne, kenne ich viele Nachbarn.／自從住在這條街，我就認識了許多鄰居。"
+   },
+   {
+    "q": "Put the main clause in order: Bis die Bibliothek öffnet, [wir / warten / draußen].",
+    "a": "Bis die Bibliothek öffnet, warten wir draußen. After the comma, put warten before wir.／逗號後先放 warten，再放 wir。"
+   },
+   {
+    "q": "Translate into German using bis: I’ll stay here until the door opens.",
+    "a": "Ich bleibe hier, bis die Tür aufgeht.／aufgehen 在子句尾合寫成 aufgeht。"
+   },
+   {
+    "q": "Translate using seitdem: Since I bought the lamp, I read in the evening. (die Lampe; abends)",
+    "a": "Seitdem ich die Lampe gekauft habe, lese ich abends.／買燈是已完成的起點，助動詞 habe 放在子句尾。"
+   },
+   {
+    "q": "Which has a full subordinate clause? (a) seit letzter Woche; (b) seit der Unterricht wieder stattfindet",
+    "a": "(b). der Unterricht is its subject and stattfindet is its verb.／(a) 只有時間片語，沒有動詞。"
+   },
+   {
+    "q": "Write one sentence about a habit using seit or seitdem, and one about when something ends using bis.／用 seit 或 seitdem 寫一個持續中的習慣，再用 bis 寫一個動作的終點。",
+    "a": "Models／參考：Seit ich einen Wecker habe, stehe ich früher auf. / Ich übe, bis die Pause beginnt."
+   }
+  ]
  }
 ]
