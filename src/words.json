@@ -86749,5 +86749,875 @@
    }
   ],
   "usageNote": "旅行保険 = 旅遊保險。"
+ },
+ {
+  "id": "jpl29-01",
+  "lang": "jp",
+  "word": "ゲーム",
+  "reading": "ゲーム",
+  "romaji": "geemu",
+  "pos": "名詞",
+  "zh": "遊戲；電玩",
+  "en": "game; video game",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/ゲーム",
+  "examples": [
+   {
+    "text": "ゲームしようよ。",
+    "src": "tatoeba",
+    "tid": "9001470",
+    "zhtid": "8894411",
+    "zh": "讓我們玩一款遊戲吧。"
+   },
+   {
+    "text": "このゲームで遊ぼう。",
+    "src": "tatoeba",
+    "tid": "10905962",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-02",
+  "lang": "jp",
+  "word": "ダンス",
+  "reading": "ダンス",
+  "romaji": "dansu",
+  "pos": "名詞",
+  "zh": "舞蹈；跳舞",
+  "en": "dance",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/ダンス",
+  "examples": [
+   {
+    "text": "ダンスを学びたい。",
+    "src": "tatoeba",
+    "tid": "8967776",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼女はダンスがうまい。",
+    "src": "tatoeba",
+    "tid": "92131",
+    "zhtid": "919708",
+    "zh": "她是一個很好的舞者。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-03",
+  "lang": "jp",
+  "word": "登山",
+  "reading": "とざん",
+  "romaji": "tozan",
+  "pos": "名詞",
+  "zh": "登山",
+  "en": "mountain climbing",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/登山",
+  "examples": [
+   {
+    "text": "登山って、したことある？",
+    "src": "tatoeba",
+    "tid": "11571053",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "トムは登山に興味がある。",
+    "src": "tatoeba",
+    "tid": "199851",
+    "zhtid": "836149",
+    "zh": "湯姆對登山感興趣。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-04",
+  "lang": "jp",
+  "word": "祭り",
+  "reading": "まつり",
+  "romaji": "matsuri",
+  "pos": "名詞",
+  "zh": "祭典；節慶",
+  "en": "festival",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/祭り",
+  "examples": [
+   {
+    "text": "村で祭りがあるんだ。",
+    "src": "tatoeba",
+    "tid": "12957085",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "３月３日はひな祭りです。",
+    "src": "tatoeba",
+    "tid": "235333",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-05",
+  "lang": "jp",
+  "word": "遊園地",
+  "reading": "ゆうえんち",
+  "romaji": "yuuenchi",
+  "pos": "名詞",
+  "zh": "遊樂園",
+  "en": "amusement park",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/遊園地",
+  "examples": [
+   {
+    "text": "昨日遊園地でばったり先生に会ったよ。",
+    "src": "tatoeba",
+    "tid": "900988",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "友達と一緒に遊園地に行こうと思っているんですが、天気が悪くならないか少し心配です。",
+    "src": "tatoeba",
+    "tid": "13060706",
+    "zhtid": "13990371",
+    "zh": "我原本打算和朋友一起去遊樂園，但有點擔心天氣會變差。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-06",
+  "lang": "jp",
+  "word": "俳優",
+  "reading": "はいゆう",
+  "romaji": "haiyuu",
+  "pos": "名詞",
+  "zh": "演員",
+  "en": "actor",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/俳優",
+  "examples": [
+   {
+    "text": "私の父は俳優でした。",
+    "src": "tatoeba",
+    "tid": "4808855",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "好きな俳優は誰ですか。",
+    "src": "tatoeba",
+    "tid": "173777",
+    "zhtid": "6120154",
+    "zh": "你最喜歡的演員是誰？"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-07",
+  "lang": "jp",
+  "word": "歌手",
+  "reading": "かしゅ",
+  "romaji": "kashu",
+  "pos": "名詞",
+  "zh": "歌手",
+  "en": "singer",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/歌手",
+  "examples": [
+   {
+    "text": "私は歌手になりたい。",
+    "src": "tatoeba",
+    "tid": "157994",
+    "zhtid": "6080211",
+    "zh": "我想當歌手。"
+   },
+   {
+    "text": "彼女は有名な歌手だ。",
+    "src": "tatoeba",
+    "tid": "86415",
+    "zhtid": "1358430",
+    "zh": "她是一個著名的歌手。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-08",
+  "lang": "jp",
+  "word": "野球",
+  "reading": "やきゅう",
+  "romaji": "yakyuu",
+  "pos": "名詞",
+  "zh": "棒球",
+  "en": "baseball",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/野球",
+  "examples": [
+   {
+    "text": "彼は野球選手だ。",
+    "src": "tatoeba",
+    "tid": "99428",
+    "zhtid": "335624",
+    "zh": "他是個棒球手。"
+   },
+   {
+    "text": "彼は野球に夢中だ。",
+    "src": "tatoeba",
+    "tid": "13545923",
+    "zhtid": "389440",
+    "zh": "他對棒球著了迷。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-09",
+  "lang": "jp",
+  "word": "卓球",
+  "reading": "たっきゅう",
+  "romaji": "takkyuu",
+  "pos": "名詞",
+  "zh": "桌球",
+  "en": "table tennis; ping-pong",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/卓球",
+  "examples": [
+   {
+    "text": "トムはテニスも卓球もうまい。",
+    "src": "tatoeba",
+    "tid": "2624160",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "たとえばバスケットボールや卓球のような球技は普通室内で行われる。",
+    "src": "tatoeba",
+    "tid": "203533",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-10",
+  "lang": "jp",
+  "word": "相撲",
+  "reading": "すもう",
+  "romaji": "sumou",
+  "pos": "名詞",
+  "zh": "相撲",
+  "en": "sumo",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/相撲",
+  "examples": [
+   {
+    "text": "相撲を観戦したことある？",
+    "src": "tatoeba",
+    "tid": "12393541",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼らは日本のお相撲さんだよ。",
+    "src": "tatoeba",
+    "tid": "122682",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-11",
+  "lang": "jp",
+  "word": "花火",
+  "reading": "はなび",
+  "romaji": "hanabi",
+  "pos": "名詞",
+  "zh": "煙火",
+  "en": "fireworks",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/花火",
+  "examples": [
+   {
+    "text": "私たちは花火大会に行きました。",
+    "src": "tatoeba",
+    "tid": "4881215",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "すごい花火だ！",
+    "src": "tatoeba",
+    "tid": "214724",
+    "zhtid": "335170",
+    "zh": "這些焰火真壯觀！"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-12",
+  "lang": "jp",
+  "word": "水族館",
+  "reading": "すいぞくかん",
+  "romaji": "suizokukan",
+  "pos": "名詞",
+  "zh": "水族館",
+  "en": "aquarium",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/水族館",
+  "examples": [
+   {
+    "text": "トムとメアリーは一緒に水族館へ行った。",
+    "src": "tatoeba",
+    "tid": "8625199",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私、水族館初めてなんだ〜。",
+    "src": "tatoeba",
+    "tid": "10551241",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-13",
+  "lang": "jp",
+  "word": "書道",
+  "reading": "しょどう",
+  "romaji": "shodou",
+  "pos": "名詞",
+  "zh": "書法",
+  "en": "calligraphy",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/書道",
+  "examples": [
+   {
+    "text": "趣味は空手と書道です。",
+    "src": "tatoeba",
+    "tid": "3400726",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "書道って、得意？",
+    "src": "tatoeba",
+    "tid": "11621736",
+    "zhtid": "9989886",
+    "zh": "你擅長書法嗎？"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-14",
+  "lang": "jp",
+  "word": "展覧会",
+  "reading": "てんらんかい",
+  "romaji": "tenrankai",
+  "pos": "名詞",
+  "zh": "展覽會",
+  "en": "exhibition",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/展覧会",
+  "examples": [
+   {
+    "text": "展覧会は現在開催中です。",
+    "src": "tatoeba",
+    "tid": "9547366",
+    "zhtid": "1361952",
+    "zh": "展覽現在已經開放。"
+   },
+   {
+    "text": "12月23日から28日まで、私たちの町でヒスイの彫刻の展覧会が開催されます。",
+    "src": "tatoeba",
+    "tid": "2113362",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-15",
+  "lang": "jp",
+  "word": "字幕",
+  "reading": "じまく",
+  "romaji": "jimaku",
+  "pos": "名詞",
+  "zh": "字幕",
+  "en": "subtitles",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/字幕",
+  "examples": [
+   {
+    "text": "この映画にはフランス語の字幕があります。",
+    "src": "tatoeba",
+    "tid": "11144482",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "日本語の勉強を始めて、ドラマが字幕なしで分かるようになりました。",
+    "src": "tatoeba",
+    "tid": "8869437",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-16",
+  "lang": "jp",
+  "word": "マラソン",
+  "reading": "マラソン",
+  "romaji": "marason",
+  "pos": "名詞",
+  "zh": "馬拉松",
+  "en": "marathon",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/マラソン",
+  "examples": [
+   {
+    "text": "マラソン大会は雨天決行です。",
+    "src": "tatoeba",
+    "tid": "11559822",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "そのマラソンレースに１５０人の参加申し込みがあった。",
+    "src": "tatoeba",
+    "tid": "212578",
+    "zhtid": "1426564",
+    "zh": "150個人參加了馬拉松比賽。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-17",
+  "lang": "jp",
+  "word": "ピクニック",
+  "reading": "ピクニック",
+  "romaji": "pikunikku",
+  "pos": "名詞",
+  "zh": "野餐",
+  "en": "picnic",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/ピクニック",
+  "examples": [
+   {
+    "text": "ピクニックに行きたい。",
+    "src": "tatoeba",
+    "tid": "11545978",
+    "zhtid": "9987051",
+    "zh": "我想去郊遊。"
+   },
+   {
+    "text": "今日はピクニックにもってこいだ。",
+    "src": "tatoeba",
+    "tid": "12164889",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-18",
+  "lang": "jp",
+  "word": "観覧車",
+  "reading": "かんらんしゃ",
+  "romaji": "kanransha",
+  "pos": "名詞",
+  "zh": "摩天輪",
+  "en": "Ferris wheel",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/観覧車",
+  "examples": [
+   {
+    "text": "観覧車が一番好きです。",
+    "src": "tatoeba",
+    "tid": "183786",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "観覧車のてっぺんから街全体が見れます。",
+    "src": "tatoeba",
+    "tid": "9961059",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-19",
+  "lang": "jp",
+  "word": "パズル",
+  "reading": "パズル",
+  "romaji": "pazuru",
+  "pos": "名詞",
+  "zh": "拼圖；益智遊戲",
+  "en": "puzzle",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/パズル",
+  "examples": [
+   {
+    "text": "このパズルは５００ピースあるんだ。",
+    "src": "tatoeba",
+    "tid": "9240020",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼女はそのパズルを簡単に解いた。",
+    "src": "tatoeba",
+    "tid": "92572",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-20",
+  "lang": "jp",
+  "word": "ジョギング",
+  "reading": "ジョギング",
+  "romaji": "jogingu",
+  "pos": "名詞",
+  "zh": "慢跑",
+  "en": "jogging",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/ジョギング",
+  "examples": [
+   {
+    "text": "父は毎朝ジョギングする。",
+    "src": "tatoeba",
+    "tid": "84358",
+    "zhtid": "5964270",
+    "zh": "我父親每天早上都跑步。"
+   },
+   {
+    "text": "毎朝ジョギングすることにした。",
+    "src": "tatoeba",
+    "tid": "81346",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-21",
+  "lang": "jp",
+  "word": "動画",
+  "reading": "どうが",
+  "romaji": "douga",
+  "pos": "名詞",
+  "zh": "影片",
+  "en": "video",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/動画",
+  "examples": [
+   {
+    "text": "この動画を見てほしいんだ。",
+    "src": "tatoeba",
+    "tid": "11426971",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "その動画は、まだ見てないよ。",
+    "src": "tatoeba",
+    "tid": "11240599",
+    "zhtid": "8514549",
+    "zh": "我還沒看過那段影片。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-22",
+  "lang": "jp",
+  "word": "作家",
+  "reading": "さっか",
+  "romaji": "sakka",
+  "pos": "名詞",
+  "zh": "作家",
+  "en": "writer; author",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/作家",
+  "examples": [
+   {
+    "text": "好きな作家は誰ですか？",
+    "src": "tatoeba",
+    "tid": "233311",
+    "zhtid": "389430",
+    "zh": "你最喜歡的作家是誰？"
+   },
+   {
+    "text": "私は彼を大作家だと思う。",
+    "src": "tatoeba",
+    "tid": "153580",
+    "zhtid": "510720",
+    "zh": "我覺得他是一個優秀的作家。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-23",
+  "lang": "jp",
+  "word": "主人公",
+  "reading": "しゅじんこう",
+  "romaji": "shujinkou",
+  "pos": "名詞",
+  "zh": "主角",
+  "en": "protagonist; main character",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/主人公",
+  "examples": [
+   {
+    "text": "その劇は主人公の死で終わる。",
+    "src": "tatoeba",
+    "tid": "211158",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "主人公って、本の最後で死んじゃうのよ。",
+    "src": "tatoeba",
+    "tid": "11285637",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl29-24",
+  "lang": "jp",
+  "word": "入場券",
+  "reading": "にゅうじょうけん",
+  "romaji": "nyuujouken",
+  "pos": "名詞",
+  "zh": "入場券；門票",
+  "en": "admission ticket",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/入場券",
+  "examples": [
+   {
+    "text": "私はコンサートの入場券を２枚買った。",
+    "src": "tatoeba",
+    "tid": "160696",
+    "zhtid": "791439",
+    "zh": "我買了兩張音樂會的票。"
+   },
+   {
+    "text": "入場券はいくらですか？",
+    "src": "tatoeba",
+    "tid": "3110746",
+    "zhtid": "457644",
+    "zh": "門票多少錢？"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-25",
+  "lang": "jp",
+  "word": "作品",
+  "reading": "さくひん",
+  "romaji": "sakuhin",
+  "pos": "名詞",
+  "zh": "作品",
+  "en": "work (of art, literature)",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/作品",
+  "examples": [
+   {
+    "text": "彼の作品を一つ読んだ。",
+    "src": "tatoeba",
+    "tid": "10837034",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼女の庭は芸術作品です。",
+    "src": "tatoeba",
+    "tid": "916412",
+    "zhtid": "1778261",
+    "zh": "她的花園是一件藝術作品。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-26",
+  "lang": "jp",
+  "word": "観客",
+  "reading": "かんきゃく",
+  "romaji": "kankyaku",
+  "pos": "名詞",
+  "zh": "觀眾",
+  "en": "audience; spectators",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/観客",
+  "examples": [
+   {
+    "text": "観客はすごく多かったよ。",
+    "src": "tatoeba",
+    "tid": "10663434",
+    "zhtid": "332653",
+    "zh": "觀眾人數龐大。"
+   },
+   {
+    "text": "観客は深い感銘を受けた。",
+    "src": "tatoeba",
+    "tid": "1171978",
+    "zhtid": "336430",
+    "zh": "觀眾深受感動。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-27",
+  "lang": "jp",
+  "word": "演奏",
+  "reading": "えんそう",
+  "romaji": "ensou",
+  "pos": "名詞",
+  "zh": "演奏",
+  "en": "musical performance",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/演奏",
+  "examples": [
+   {
+    "text": "何か楽器を演奏するの？",
+    "src": "tatoeba",
+    "tid": "4211988",
+    "zhtid": "842247",
+    "zh": "你演奏樂器嗎？"
+   },
+   {
+    "text": "俺はバンドで演奏してるんだ。",
+    "src": "tatoeba",
+    "tid": "188370",
+    "zhtid": "836125",
+    "zh": "我在一個樂團裡演奏。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-28",
+  "lang": "jp",
+  "word": "城",
+  "reading": "しろ",
+  "romaji": "shiro",
+  "pos": "名詞",
+  "zh": "城堡",
+  "en": "castle",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/城",
+  "examples": [
+   {
+    "text": "この城は美しい。",
+    "src": "tatoeba",
+    "tid": "395570",
+    "zhtid": "395571",
+    "zh": "這個城堡好美。"
+   },
+   {
+    "text": "王は城に住んでいます。",
+    "src": "tatoeba",
+    "tid": "10854499",
+    "zhtid": "10854501",
+    "zh": "國王住在城堡裡。"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-29",
+  "lang": "jp",
+  "word": "庭園",
+  "reading": "ていえん",
+  "romaji": "teien",
+  "pos": "名詞",
+  "zh": "庭園",
+  "en": "garden",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/庭園",
+  "examples": [
+   {
+    "text": "その庭園は菖蒲の名所です。",
+    "src": "tatoeba",
+    "tid": "207705",
+    "zhtid": "14008377",
+    "zh": "那座庭園是賞菖蒲勝地。"
+   },
+   {
+    "text": "この庭園はお気に召しましたか？",
+    "src": "tatoeba",
+    "tid": "10138059",
+    "zhtid": "4504249",
+    "zh": "你喜歡這個花園嗎？"
+   }
+  ]
+ },
+ {
+  "id": "jpl29-30",
+  "lang": "jp",
+  "word": "優勝",
+  "reading": "ゆうしょう",
+  "romaji": "yuushou",
+  "pos": "名詞",
+  "zh": "冠軍；獲勝",
+  "en": "championship; victory",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/優勝",
+  "examples": [
+   {
+    "text": "優勝おめでとう。",
+    "src": "tatoeba",
+    "tid": "79420",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私は彼と優勝を争った。",
+    "src": "tatoeba",
+    "tid": "154306",
+    "zhtid": "842489",
+    "zh": "我和他競爭冠軍。"
+   }
+  ]
  }
 ]
