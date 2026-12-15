@@ -72704,7 +72704,16 @@
   "contentType": "phrase",
   "themeId": "debook-L6",
   "topic": "Freizeitaktivitäten",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Ich gehe ins Fitnessstudio.",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "en": "I'm going to the gym.",
+    "src": "tatoeba",
+    "tid": "8088438",
+    "zhPending": true
+   }
+  ],
   "grammar": "phrase",
   "reading": "ɪns ˈfɪtnɛsˌʃtuːdi̯o ˈɡeːən",
   "ipa": "/ɪns ˈfɪtnɛsˌʃtuːdi̯o ˈɡeːən/",
@@ -72720,7 +72729,7 @@
     "m": "to go"
    }
   ],
-  "note": "雙語例句待補（來源不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  "note": "例句／中文待補：缺 1 句來源例句、1 句已收例句中文；不編造，後續查核回補。"
  },
  {
   "id": "de-736",
