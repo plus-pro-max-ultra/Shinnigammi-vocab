@@ -87628,5 +87628,875 @@
     "zh": "我和他競爭冠軍。"
    }
   ]
+ },
+ {
+  "id": "jpl30-01",
+  "lang": "jp",
+  "word": "象",
+  "reading": "ぞう",
+  "romaji": "zou",
+  "pos": "名詞",
+  "zh": "大象",
+  "en": "elephant",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/象",
+  "examples": [
+   {
+    "text": "象は鼻が長い。",
+    "src": "tatoeba",
+    "tid": "146304",
+    "zhtid": "13537962",
+    "zh": "大象鼻子長。"
+   },
+   {
+    "text": "象は草を食べる。",
+    "src": "tatoeba",
+    "tid": "8579807",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-02",
+  "lang": "jp",
+  "word": "猿",
+  "reading": "さる",
+  "romaji": "saru",
+  "pos": "名詞",
+  "zh": "猴子",
+  "en": "monkey",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/猿",
+  "examples": [
+   {
+    "text": "猿は木に登る。",
+    "src": "tatoeba",
+    "tid": "188723",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "僕の猿が逃げちゃった！",
+    "src": "tatoeba",
+    "tid": "537048",
+    "zhtid": "537046",
+    "zh": "我的猴子逃跑了！"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-03",
+  "lang": "jp",
+  "word": "虎",
+  "reading": "とら",
+  "romaji": "tora",
+  "pos": "名詞",
+  "zh": "老虎",
+  "en": "tiger",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/虎",
+  "examples": [
+   {
+    "text": "彼は虎が好き。",
+    "src": "tatoeba",
+    "tid": "115541",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "虎は肉食動物です。",
+    "src": "tatoeba",
+    "tid": "174461",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-04",
+  "lang": "jp",
+  "word": "熊",
+  "reading": "くま",
+  "romaji": "kuma",
+  "pos": "名詞",
+  "zh": "熊",
+  "en": "bear",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/熊",
+  "examples": [
+   {
+    "text": "熊は冬眠します。",
+    "src": "tatoeba",
+    "tid": "11556416",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "熊は木に登れる。",
+    "src": "tatoeba",
+    "tid": "8933556",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-05",
+  "lang": "jp",
+  "word": "鹿",
+  "reading": "しか",
+  "romaji": "shika",
+  "pos": "名詞",
+  "zh": "鹿",
+  "en": "deer",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/鹿",
+  "examples": [
+   {
+    "text": "奈良に鹿がたくさんいるよ！",
+    "src": "tatoeba",
+    "tid": "342136",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "射手は鹿を射た。",
+    "src": "tatoeba",
+    "tid": "4942",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-06",
+  "lang": "jp",
+  "word": "狐",
+  "reading": "きつね",
+  "romaji": "kitsune",
+  "pos": "名詞",
+  "zh": "狐狸",
+  "en": "fox",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/狐",
+  "examples": [
+   {
+    "text": "狐がわなにかかった。",
+    "src": "tatoeba",
+    "tid": "174468",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "彼らは鹿や狐を狩った。",
+    "src": "tatoeba",
+    "tid": "98059",
+    "zhtid": "464779",
+    "zh": "他們捕獵鹿和狐狸。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-07",
+  "lang": "jp",
+  "word": "狼",
+  "reading": "おおかみ",
+  "romaji": "ookami",
+  "pos": "名詞",
+  "zh": "狼",
+  "en": "wolf",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/狼",
+  "examples": [
+   {
+    "text": "狼が遠吠えをしだした。",
+    "src": "tatoeba",
+    "tid": "11853818",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "子羊は狼に殺された。",
+    "src": "tatoeba",
+    "tid": "168388",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-08",
+  "lang": "jp",
+  "word": "ライオン",
+  "reading": "ライオン",
+  "romaji": "raion",
+  "pos": "名詞",
+  "zh": "獅子",
+  "en": "lion",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/ライオン",
+  "examples": [
+   {
+    "text": "ライオンは檻の中です。",
+    "src": "tatoeba",
+    "tid": "11570973",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "ライオンは百獣の王です。",
+    "src": "tatoeba",
+    "tid": "192675",
+    "zhtid": "710752",
+    "zh": "獅子是百獸之王。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-09",
+  "lang": "jp",
+  "word": "パンダ",
+  "reading": "パンダ",
+  "romaji": "panda",
+  "pos": "名詞",
+  "zh": "熊貓",
+  "en": "panda",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/パンダ",
+  "examples": [
+   {
+    "text": "パンダは竹が大好きです。",
+    "src": "tatoeba",
+    "tid": "11505820",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "パンダは中国にしかいません。",
+    "src": "tatoeba",
+    "tid": "197762",
+    "zhtid": "8903275",
+    "zh": "大熊貓只住在中國裡。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-10",
+  "lang": "jp",
+  "word": "コアラ",
+  "reading": "コアラ",
+  "romaji": "koara",
+  "pos": "名詞",
+  "zh": "無尾熊",
+  "en": "koala",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/コアラ",
+  "examples": [
+   {
+    "text": "コアラ、かわいい。",
+    "src": "tatoeba",
+    "tid": "9740674",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "コアラは熊じゃないよ。",
+    "src": "tatoeba",
+    "tid": "10016785",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-11",
+  "lang": "jp",
+  "word": "馬",
+  "reading": "うま",
+  "romaji": "uma",
+  "pos": "名詞",
+  "zh": "馬",
+  "en": "horse",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/馬",
+  "examples": [
+   {
+    "text": "私の馬だ。",
+    "src": "tatoeba",
+    "tid": "1587854",
+    "zhtid": "9932515",
+    "zh": "這是我的馬。"
+   },
+   {
+    "text": "馬に乗れるの？",
+    "src": "tatoeba",
+    "tid": "10246225",
+    "zhtid": "472381",
+    "zh": "您會騎馬嗎？"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-12",
+  "lang": "jp",
+  "word": "牛",
+  "reading": "うし",
+  "romaji": "ushi",
+  "pos": "名詞",
+  "zh": "牛；母牛",
+  "en": "cow; cattle",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/牛",
+  "examples": [
+   {
+    "text": "牛が草を食べている。",
+    "src": "tatoeba",
+    "tid": "182333",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "うちには十頭の牛がいる。",
+    "src": "tatoeba",
+    "tid": "228246",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-13",
+  "lang": "jp",
+  "word": "豚",
+  "reading": "ぶた",
+  "romaji": "buta",
+  "pos": "名詞",
+  "zh": "豬",
+  "en": "pig",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/豚",
+  "examples": [
+   {
+    "text": "豚は小屋にいない。",
+    "src": "tatoeba",
+    "tid": "4659094",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "豚はまるまるとしてきた。",
+    "src": "tatoeba",
+    "tid": "10697457",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-14",
+  "lang": "jp",
+  "word": "羊",
+  "reading": "ひつじ",
+  "romaji": "hitsuji",
+  "pos": "名詞",
+  "zh": "羊；綿羊",
+  "en": "sheep",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/羊",
+  "examples": [
+   {
+    "text": "羊は何て鳴くの？",
+    "src": "tatoeba",
+    "tid": "78846",
+    "zhtid": "5372277",
+    "zh": "羊的叫聲是什麼？"
+   },
+   {
+    "text": "羊は草を食べる。",
+    "src": "tatoeba",
+    "tid": "78845",
+    "zhtid": "8854251",
+    "zh": "羊吃草。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-15",
+  "lang": "jp",
+  "word": "鶏",
+  "reading": "にわとり",
+  "romaji": "niwatori",
+  "pos": "名詞",
+  "zh": "雞",
+  "en": "chicken",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/鶏",
+  "examples": [
+   {
+    "text": "鶏は曙に鳴く。",
+    "src": "tatoeba",
+    "tid": "2137334",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "鶏が先か、卵が先か。",
+    "src": "tatoeba",
+    "tid": "532462",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-16",
+  "lang": "jp",
+  "word": "鼠",
+  "reading": "ねずみ",
+  "romaji": "nezumi",
+  "pos": "名詞",
+  "zh": "老鼠",
+  "en": "mouse; rat",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/鼠",
+  "examples": [
+   {
+    "text": "猫は鼠を食べる。",
+    "src": "tatoeba",
+    "tid": "10458205",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "最近の猫は鼠を食べない。",
+    "src": "tatoeba",
+    "tid": "1009932",
+    "zhtid": "8765187",
+    "zh": "現在的貓都不吃老鼠了。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-17",
+  "lang": "jp",
+  "word": "兎",
+  "reading": "うさぎ",
+  "romaji": "usagi",
+  "pos": "名詞",
+  "zh": "兔子",
+  "en": "rabbit",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/兎",
+  "examples": [
+   {
+    "text": "兎は耳が良いんだ。",
+    "src": "tatoeba",
+    "tid": "9641476",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "狼と狐と兎、見ちゃった。",
+    "src": "tatoeba",
+    "tid": "9796360",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-18",
+  "lang": "jp",
+  "word": "栗鼠",
+  "reading": "りす",
+  "romaji": "risu",
+  "pos": "名詞",
+  "zh": "松鼠",
+  "en": "squirrel",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/栗鼠",
+  "examples": [
+   {
+    "text": "栗鼠が池で水浴びをしています。",
+    "src": "tatoeba",
+    "tid": "122053",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "栗鼠が激しい風に逆らって進んでいた。",
+    "src": "tatoeba",
+    "tid": "84023",
+    "zhtid": "727955",
+    "zh": "松鼠在前面頂著強風。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-19",
+  "lang": "jp",
+  "word": "鳩",
+  "reading": "はと",
+  "romaji": "hato",
+  "pos": "名詞",
+  "zh": "鴿子",
+  "en": "pigeon; dove",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/鳩",
+  "examples": [
+   {
+    "text": "鳩は飛んでいった。",
+    "src": "tatoeba",
+    "tid": "121274",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "屋根に白い鳩がとまってるよ。",
+    "src": "tatoeba",
+    "tid": "11619901",
+    "zhtid": "389833",
+    "zh": "屋頂上有隻白鴿。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-20",
+  "lang": "jp",
+  "word": "鷹",
+  "reading": "たか",
+  "romaji": "taka",
+  "pos": "名詞",
+  "zh": "鷹；隼",
+  "en": "hawk; falcon",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/鷹",
+  "examples": [
+   {
+    "text": "その鳥は鷹の半分の大きさしかなかった。",
+    "src": "tatoeba",
+    "tid": "207756",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "能ある鷹は爪を隠す。",
+    "src": "tatoeba",
+    "tid": "1801549",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-21",
+  "lang": "jp",
+  "word": "蝶",
+  "reading": "ちょう",
+  "romaji": "chou",
+  "pos": "名詞",
+  "zh": "蝴蝶",
+  "en": "butterfly",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蝶",
+  "examples": [
+   {
+    "text": "見て、蝶々！",
+    "src": "tatoeba",
+    "tid": "9848202",
+    "zhtid": "8932480",
+    "zh": "你看看，一隻蝴蝶！"
+   },
+   {
+    "text": "あ！蝶々がいる！",
+    "src": "tatoeba",
+    "tid": "4753",
+    "zhtid": "45",
+    "zh": "哦！有一隻蝴蝶！"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-22",
+  "lang": "jp",
+  "word": "蜂",
+  "reading": "はち",
+  "romaji": "hachi",
+  "pos": "名詞",
+  "zh": "蜜蜂",
+  "en": "bee",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蜂",
+  "examples": [
+   {
+    "text": "蜂が飛び回る。",
+    "src": "tatoeba",
+    "tid": "12056083",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "蜂に刺されました。",
+    "src": "tatoeba",
+    "tid": "82638",
+    "zhtid": "334139",
+    "zh": "我被蜜蜂蜇了一下。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-23",
+  "lang": "jp",
+  "word": "蚊",
+  "reading": "か",
+  "romaji": "ka",
+  "pos": "名詞",
+  "zh": "蚊子",
+  "en": "mosquito",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蚊",
+  "examples": [
+   {
+    "text": "蚊が刺した。",
+    "src": "tatoeba",
+    "tid": "186461",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "蚊に刺された。",
+    "src": "tatoeba",
+    "tid": "157976",
+    "zhtid": "1102424",
+    "zh": "我被蚊子咬的。"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-24",
+  "lang": "jp",
+  "word": "蛍",
+  "reading": "ほたる",
+  "romaji": "hotaru",
+  "pos": "名詞",
+  "zh": "螢火蟲",
+  "en": "firefly",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蛍",
+  "examples": [
+   {
+    "text": "蛍だね。",
+    "src": "tatoeba",
+    "tid": "8823603",
+    "zhtid": "12872713",
+    "zh": "是隻螢火蟲。"
+   },
+   {
+    "text": "あなたの庭に蛍がいるの？",
+    "src": "tatoeba",
+    "tid": "8823607",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-25",
+  "lang": "jp",
+  "word": "蛙",
+  "reading": "かえる",
+  "romaji": "kaeru",
+  "pos": "名詞",
+  "zh": "青蛙",
+  "en": "frog",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蛙",
+  "examples": [
+   {
+    "text": "蛙はぬめっとしてる。",
+    "src": "tatoeba",
+    "tid": "12703140",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "蛇が蛙を飲み込んだ。",
+    "src": "tatoeba",
+    "tid": "148909",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-26",
+  "lang": "jp",
+  "word": "蛇",
+  "reading": "へび",
+  "romaji": "hebi",
+  "pos": "名詞",
+  "zh": "蛇",
+  "en": "snake",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/蛇",
+  "examples": [
+   {
+    "text": "私は蛇が怖い。",
+    "src": "tatoeba",
+    "tid": "13476179",
+    "zhtid": "13476176",
+    "zh": "我怕蛇。"
+   },
+   {
+    "text": "蛇は脱皮した。",
+    "src": "tatoeba",
+    "tid": "148907",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-27",
+  "lang": "jp",
+  "word": "鯨",
+  "reading": "くじら",
+  "romaji": "kujira",
+  "pos": "名詞",
+  "zh": "鯨魚",
+  "en": "whale",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/鯨",
+  "examples": [
+   {
+    "text": "鯨は哺乳類である。",
+    "src": "tatoeba",
+    "tid": "176004",
+    "zhtid": "782150",
+    "zh": "鯨魚是哺乳動物。"
+   },
+   {
+    "text": "鯨を見たことがありますか。",
+    "src": "tatoeba",
+    "tid": "176002",
+    "zhtid": "471037",
+    "zh": "你見過鯨魚嗎？"
+   }
+  ]
+ },
+ {
+  "id": "jpl30-28",
+  "lang": "jp",
+  "word": "イルカ",
+  "reading": "イルカ",
+  "romaji": "iruka",
+  "pos": "名詞",
+  "zh": "海豚",
+  "en": "dolphin",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/イルカ",
+  "examples": [
+   {
+    "text": "イルカは哺乳類である。",
+    "src": "tatoeba",
+    "tid": "228453",
+    "zhtid": "834381",
+    "zh": "海豚是哺乳動物。"
+   },
+   {
+    "text": "イルカは好奇心旺盛である。",
+    "src": "tatoeba",
+    "tid": "1656223",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-29",
+  "lang": "jp",
+  "word": "亀",
+  "reading": "かめ",
+  "romaji": "kame",
+  "pos": "名詞",
+  "zh": "烏龜",
+  "en": "turtle; tortoise",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/亀",
+  "examples": [
+   {
+    "text": "亀には歯が無いです。",
+    "src": "tatoeba",
+    "tid": "5401561",
+    "zhtid": "5444617",
+    "zh": "烏龜沒有牙齒。"
+   },
+   {
+    "text": "海岸にはたくさん亀がいます。",
+    "src": "tatoeba",
+    "tid": "11047989",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl30-30",
+  "lang": "jp",
+  "word": "ペンギン",
+  "reading": "ペンギン",
+  "romaji": "pengin",
+  "pos": "名詞",
+  "zh": "企鵝",
+  "en": "penguin",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://jisho.org/search/ペンギン",
+  "examples": [
+   {
+    "text": "ペンギンが好きよ。",
+    "src": "tatoeba",
+    "tid": "12957022",
+    "zhtid": "13138807",
+    "zh": "我喜歡企鵝。"
+   },
+   {
+    "text": "この赤ちゃんペンギンとっても可愛い！",
+    "src": "tatoeba",
+    "tid": "5201",
+    "zhtid": "502796",
+    "zh": "這隻企鵝寶寶太可愛了！"
+   }
+  ]
  }
 ]

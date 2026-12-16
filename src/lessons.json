@@ -4792,5 +4792,117 @@
     "a": "Models／參考：Ich spare Geld, damit meine Familie verreisen kann. / Ich spare Geld, um ein Fahrrad zu kaufen."
    }
   ]
+ },
+ {
+  "id": "2026-12-17-jp",
+  "num": 30,
+  "date": "2026-12-17",
+  "lang": "jp",
+  "title": "Japanese - Lesson 30: Animals and ～つもり (intend to)",
+  "sections": [
+   {
+    "h": "Intro 簡介",
+    "en": "Today: 30 animal words, and one pattern, ～つもり (intend to; plan to). About 5 minutes.",
+    "zh": "今天：30 個動物單字，一個句型 ～つもり（打算～）。約 5 分鐘。"
+   },
+   {
+    "h": "Point: ～つもり",
+    "en": "～つもり (intend to; plan to)\n\nPoint: verb dictionary form + つもり = \"I intend to ~; I plan to ~\". Use it for a decision you have already made about the future. 来週、動物園に行くつもりです。I plan to go to the zoo next week.\n- Polite: ～つもりです / plain: ～つもりだ\n- Negative: ～ないつもりです or ～つもりはありません: 切符を買うつもりはありません。I don't intend to buy a ticket.\n- Past: ～つもりでした (I had intended to ~, and it may not have happened): 東京で働くつもりでした。I had planned to work in Tokyo.\n\nOnly for your own (or your group's) plans, not for things nobody controls: 明日、出かけるつもりです (fine) but not 明日、雨が降るつもりです — rain has no intention.\n\n～つもり vs ～ようと思う: both say \"intend to\". つもり sounds more decided; ～(よ)うと思う is softer, more like \"I'm thinking of ~\".",
+    "zh": "～つもり（打算～；計畫～）\n\n重點：動詞辭書形＋つもり＝「打算～」，表示已經決定好的未來計畫。来週、動物園に行くつもりです。（我打算下週去動物園。）\n- 禮貌體：～つもりです／常體：～つもりだ\n- 否定：～ないつもりです 或 ～つもりはありません：切符を買うつもりはありません。（我不打算買票。）\n- 過去：～つもりでした（原本打算～，可能沒做成）：東京で働くつもりでした。（我原本打算在東京工作。）\n\n只能用於自己（或自己這邊）的計畫，不能用於沒人控制的事：明日、出かけるつもりです（可以）；不能說 明日、雨が降るつもりです——雨沒有「打算」。\n\n～つもり 和 ～ようと思う：都是「打算」。つもり 語氣更確定；～(よ)うと思う 比較像「在想著要～」，語氣較軟。"
+   },
+   {
+    "h": "New words 新單字",
+    "en": "Wild animals 野生動物\njpl30-01. 象 (ぞう) [zou] - elephant\njpl30-02. 猿 (さる) [saru] - monkey\njpl30-03. 虎 (とら) [tora] - tiger\njpl30-04. 熊 (くま) [kuma] - bear\njpl30-05. 鹿 (しか) [shika] - deer\njpl30-06. 狐 (きつね) [kitsune] - fox\njpl30-07. 狼 (おおかみ) [ookami] - wolf\njpl30-08. ライオン (ライオン) [raion] - lion\njpl30-09. パンダ (パンダ) [panda] - panda\njpl30-10. コアラ (コアラ) [koara] - koala\n\nFarm animals 農場動物\njpl30-11. 馬 (うま) [uma] - horse\njpl30-12. 牛 (うし) [ushi] - cow; cattle\njpl30-13. 豚 (ぶた) [buta] - pig\njpl30-14. 羊 (ひつじ) [hitsuji] - sheep\njpl30-15. 鶏 (にわとり) [niwatori] - chicken\njpl30-16. 鼠 (ねずみ) [nezumi] - mouse; rat\njpl30-17. 兎 (うさぎ) [usagi] - rabbit\njpl30-18. 栗鼠 (りす) [risu] - squirrel\n\nBirds and small creatures 鳥與小生物\njpl30-19. 鳩 (はと) [hato] - pigeon; dove\njpl30-20. 鷹 (たか) [taka] - hawk; falcon\njpl30-21. 蝶 (ちょう) [chou] - butterfly\njpl30-22. 蜂 (はち) [hachi] - bee\njpl30-23. 蚊 (か) [ka] - mosquito\njpl30-24. 蛍 (ほたる) [hotaru] - firefly\njpl30-25. 蛙 (かえる) [kaeru] - frog\njpl30-26. 蛇 (へび) [hebi] - snake\n\nSea and water animals 水生動物\njpl30-27. 鯨 (くじら) [kujira] - whale\njpl30-28. イルカ (イルカ) [iruka] - dolphin\njpl30-29. 亀 (かめ) [kame] - turtle; tortoise\njpl30-30. ペンギン (ペンギン) [pengin] - penguin",
+    "zh": "Wild animals 野生動物\njpl30-01. 象（ぞう）- 大象\njpl30-02. 猿（さる）- 猴子\njpl30-03. 虎（とら）- 老虎\njpl30-04. 熊（くま）- 熊\njpl30-05. 鹿（しか）- 鹿\njpl30-06. 狐（きつね）- 狐狸\njpl30-07. 狼（おおかみ）- 狼\njpl30-08. ライオン（ライオン）- 獅子\njpl30-09. パンダ（パンダ）- 熊貓\njpl30-10. コアラ（コアラ）- 無尾熊\n\nFarm animals 農場動物\njpl30-11. 馬（うま）- 馬\njpl30-12. 牛（うし）- 牛；母牛\njpl30-13. 豚（ぶた）- 豬\njpl30-14. 羊（ひつじ）- 羊；綿羊\njpl30-15. 鶏（にわとり）- 雞\njpl30-16. 鼠（ねずみ）- 老鼠\njpl30-17. 兎（うさぎ）- 兔子\njpl30-18. 栗鼠（りす）- 松鼠\n\nBirds and small creatures 鳥與小生物\njpl30-19. 鳩（はと）- 鴿子\njpl30-20. 鷹（たか）- 鷹；隼\njpl30-21. 蝶（ちょう）- 蝴蝶\njpl30-22. 蜂（はち）- 蜜蜂\njpl30-23. 蚊（か）- 蚊子\njpl30-24. 蛍（ほたる）- 螢火蟲\njpl30-25. 蛙（かえる）- 青蛙\njpl30-26. 蛇（へび）- 蛇\n\nSea and water animals 水生動物\njpl30-27. 鯨（くじら）- 鯨魚\njpl30-28. イルカ（イルカ）- 海豚\njpl30-29. 亀（かめ）- 烏龜\njpl30-30. ペンギン（ペンギン）- 企鵝"
+   },
+   {
+    "h": "Review words 複習單字",
+    "en": "- 動物園（どうぶつえん）- zoo; zoological gardens\n  動物園に行くつもりです。 (I plan to go to the zoo.)\n- 写真（しゃしん）- photograph; photo; picture\n  パンダの写真を撮るつもりだ。 (I intend to take photos of the pandas.)\n- 予約（よやく）- reservation; appointment; booking\n  ホテルを予約するつもりです。 (I plan to book the hotel.)\n- 旅行（りょこう）- travel; trip; journey\n  来年、日本へ旅行するつもりです。 (I plan to travel to Japan next year.)\n- 温泉（おんせん）- hot spring\n  冬に温泉へ行くつもりだ。 (I intend to go to a hot spring in winter.)\n- 切符（きっぷ）- ticket\n  切符を買うつもりはありません。 (I don't intend to buy a ticket.)",
+    "zh": "- 動物園（どうぶつえん）- 動物園\n  動物園に行くつもりです。（我打算去動物園。）\n- 写真（しゃしん）- 照片\n  パンダの写真を撮るつもりだ。（我打算拍熊貓的照片。）\n- 予約（よやく）- 預約\n  ホテルを予約するつもりです。（我打算訂旅館。）\n- 旅行（りょこう）- 旅行\n  来年、日本へ旅行するつもりです。（我打算明年去日本旅行。）\n- 温泉（おんせん）- 溫泉\n  冬に温泉へ行くつもりだ。（我打算冬天去溫泉。）\n- 切符（きっぷ）- 車票;票\n  切符を買うつもりはありません。（我不打算買票。）"
+   },
+   {
+    "h": "Learn more 參考資料",
+    "en": "Tofugu: ～つもり\nhttps://www.tofugu.com/japanese-grammar/tsumori/\nJLPT Sensei: ～つもり\nhttps://jlptsensei.com/learn-japanese-grammar/%E3%81%A4%E3%82%82%E3%82%8A-tsumori-meaning/",
+    "zh": "Tofugu：～つもり\nhttps://www.tofugu.com/japanese-grammar/tsumori/\nJLPT Sensei：～つもり\nhttps://jlptsensei.com/learn-japanese-grammar/%E3%81%A4%E3%82%82%E3%82%8A-tsumori-meaning/"
+   }
+  ],
+  "words": [
+   "jpl30-01",
+   "jpl30-02",
+   "jpl30-03",
+   "jpl30-04",
+   "jpl30-05",
+   "jpl30-06",
+   "jpl30-07",
+   "jpl30-08",
+   "jpl30-09",
+   "jpl30-10",
+   "jpl30-11",
+   "jpl30-12",
+   "jpl30-13",
+   "jpl30-14",
+   "jpl30-15",
+   "jpl30-16",
+   "jpl30-17",
+   "jpl30-18",
+   "jpl30-19",
+   "jpl30-20",
+   "jpl30-21",
+   "jpl30-22",
+   "jpl30-23",
+   "jpl30-24",
+   "jpl30-25",
+   "jpl30-26",
+   "jpl30-27",
+   "jpl30-28",
+   "jpl30-29",
+   "jpl30-30",
+   "jp-691",
+   "jp-123",
+   "jp-894",
+   "jp-089",
+   "jpl16-24",
+   "jp-139"
+  ],
+  "grammar": [
+   {
+    "point": "～つもり",
+    "note": "dictionary form + つもり = intend to (decided plan); negative ～ないつもり／～つもりはない; past ～つもりだった; own plans only; つもり firmer than ～ようと思う. / 辭書形＋つもり＝打算；只用於自己的計畫。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "Fill in: 行く → 来年、日本へ＿＿＿つもりです。",
+    "a": "行く（dictionary form + つもり: I plan to go to Japan next year.）"
+   },
+   {
+    "q": "Fill in the negative: 買う → 高いから、＿＿＿つもりはありません。",
+    "a": "買わない（～ないつもり: I don't intend to buy it because it's expensive.）"
+   },
+   {
+    "q": "Change to the つもり pattern: 日曜日に動物園へ行きます。",
+    "a": "日曜日に動物園へ行くつもりです。"
+   },
+   {
+    "q": "Which is natural? (a) 明日、雨が降るつもりです。 (b) 明日、出かけるつもりです。",
+    "a": "(b). つもり is for your own plans; nobody intends the rain.／つもり 只用於自己的計畫。"
+   },
+   {
+    "q": "Translate into Japanese: I plan to see the pandas on Sunday. (見る)",
+    "a": "日曜日にパンダを見るつもりです。"
+   },
+   {
+    "q": "Translate into Japanese: I don't intend to buy a car. (車を買う)",
+    "a": "車を買うつもりはありません。／車を買わないつもりです。"
+   },
+   {
+    "q": "What does this mean? 東京で働くつもりでした。",
+    "a": "I had planned to work in Tokyo. (Past intention; it may not have happened.)／我原本打算在東京工作。"
+   },
+   {
+    "q": "Write one plan for tomorrow with ～つもりです, and one thing you don't intend to do with ～つもりはありません.／用 ～つもりです 寫一個明天的計畫，再用 ～つもりはありません 寫一件不打算做的事。",
+    "a": "Models／參考：明日、早く起きるつもりです。/ テレビを見るつもりはありません。"
+   }
+  ]
  }
 ]
