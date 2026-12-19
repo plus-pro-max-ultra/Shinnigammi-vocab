@@ -5050,5 +5050,82 @@
     "a": "例：明日は弁当を持って行くことにしました。／来週から、電車で通うことになりました。"
    }
   ]
+ },
+ {
+  "id": "2026-12-20-sun",
+  "num": 10,
+  "date": "2026-12-20",
+  "lang": "mixed",
+  "title": "Japanese + German - Quiz 10 (review)",
+  "sections": [
+   {
+    "h": "Japanese part 日文",
+    "en": "(1) What does ライオン mean? (loanword)\n(2) Fill in the た-form of 見る: 相撲を＿＿＿ことがありますか。\n(3) Use つもり to say: I intend not to buy anything today. (買う)\n(4) Choose しました or なりました: 自分で考えて、明日は弁当を持って行くことに＿＿＿。\n(5) Choose しました or なりました: 会社の予定で、来週大阪へ出張することに＿＿＿。",
+    "zh": "(1) ライオン（外來語）是什麼意思？\n(2) 用 見る 的た形填空：相撲を＿＿＿ことがありますか。\n(3) 用 ～つもり 改寫：我打算今天什麼都不買。（買う）\n(4) 選 しました 或 なりました：自分で考えて、明日は弁当を持って行くことに＿＿＿。（強調是自己作的決定。）\n(5) 選 しました 或 なりました：会社の予定で、来週大阪へ出張することに＿＿＿。（重點是排定的行程。）"
+   },
+   {
+    "h": "German part 德文",
+    "en": "(6) What does der Bahnhof mean? Answer in English.\n(7) Choose seitdem or bis: ___ der Bus kommt, warte ich hier. (The bus’s arrival is the endpoint.)\n(8) Choose damit or um...zu: Ich spreche langsam, ___ du mich verstehst. (The two subjects are ich and du.)\n(9) Fill in the missing word: Ich lerne viel, ___ die Prüfung zu bestehen. (I study hard to pass the exam.)\n(10) Rewrite with trotzdem at the start of the second sentence: Obwohl es regnet, fahre ich mit dem Fahrrad.",
+    "zh": ""
+   },
+   {
+    "h": "Answers 答案",
+    "en": "Answers:\n\n(6) train station\n(7) Bis der Bus kommt, warte ich hier. Bis marks the endpoint: I’ll wait here until the bus comes.\n(8) Ich spreche langsam, damit du mich verstehst. Damit introduces the purpose clause, with its own subject du and the verb verstehst at the end.\n(9) Ich lerne viel, um die Prüfung zu bestehen. The person studying and the person aiming to pass are both ich, so um...zu fits.\n(10) Es regnet. Trotzdem fahre ich mit dem Fahrrad. Obwohl introduced the obstacle; trotzdem points to the unexpected result. Fahre goes straight after trotzdem.",
+    "zh": "答案：\n\n(1) 獅子。外來語，來自英語 lion。\n(2) 見た。相撲を見たことがありますか。（你看過相撲嗎？）～たことがある 問以前有沒有這個經驗。\n(3) 今日は何も買わないつもりです。買わない 是 買う 的ない形，放在 つもり 前面。\n(4) しました。明日は弁当を持って行くことにしました。（我決定明天帶便當去。）～ことにしました 把行動說成自己作出的選擇。\n(5) なりました。来週大阪へ出張することになりました。（下週已安排我要去大阪出差。）～ことになりました 把焦點放在已定的安排。"
+   }
+  ],
+  "words": [
+   "jpl30-08",
+   "jpl10-02",
+   "jpl17-22"
+  ],
+  "grammar": [
+   {
+    "point": "Review scope 複習範圍",
+    "note": "JP 29–31: ～たことがある、～つもり、～ことにする／～ことになる。DE 28–30: seitdem / bis, damit / um...zu, obwohl / trotzdem."
+   }
+  ],
+  "practice": [
+   {
+    "q": "(1) ライオン（外來語）是什麼意思？",
+    "a": "獅子。外來語，來自英語 lion。"
+   },
+   {
+    "q": "(2) 用 見る 的た形填空：相撲を＿＿＿ことがありますか。",
+    "a": "見た。相撲を見たことがありますか。（你看過相撲嗎？）～たことがある 問以前有沒有這個經驗。"
+   },
+   {
+    "q": "(3) 用 ～つもり 改寫：我打算今天什麼都不買。（買う）",
+    "a": "今日は何も買わないつもりです。買わない 是 買う 的ない形，放在 つもり 前面。"
+   },
+   {
+    "q": "(4) 選 しました 或 なりました：自分で考えて、明日は弁当を持って行くことに＿＿＿。（強調是自己作的決定。）",
+    "a": "しました。明日は弁当を持って行くことにしました。（我決定明天帶便當去。）～ことにしました 把行動說成自己作出的選擇。"
+   },
+   {
+    "q": "(5) 選 しました 或 なりました：会社の予定で、来週大阪へ出張することに＿＿＿。（重點是排定的行程。）",
+    "a": "なりました。来週大阪へ出張することになりました。（下週已安排我要去大阪出差。）～ことになりました 把焦點放在已定的安排。"
+   },
+   {
+    "q": "(6) What does der Bahnhof mean? Answer in English.",
+    "a": "train station"
+   },
+   {
+    "q": "(7) Choose seitdem or bis: ___ der Bus kommt, warte ich hier. (The bus’s arrival is the endpoint.)",
+    "a": "Bis der Bus kommt, warte ich hier. Bis marks the endpoint: I’ll wait here until the bus comes."
+   },
+   {
+    "q": "(8) Choose damit or um...zu: Ich spreche langsam, ___ du mich verstehst. (The two subjects are ich and du.)",
+    "a": "Ich spreche langsam, damit du mich verstehst. Damit introduces the purpose clause, with its own subject du and the verb verstehst at the end."
+   },
+   {
+    "q": "(9) Fill in the missing word: Ich lerne viel, ___ die Prüfung zu bestehen. (I study hard to pass the exam.)",
+    "a": "Ich lerne viel, um die Prüfung zu bestehen. The person studying and the person aiming to pass are both ich, so um...zu fits."
+   },
+   {
+    "q": "(10) Rewrite with trotzdem at the start of the second sentence: Obwohl es regnet, fahre ich mit dem Fahrrad.",
+    "a": "Es regnet. Trotzdem fahre ich mit dem Fahrrad. Obwohl introduced the obstacle; trotzdem points to the unexpected result. Fahre goes straight after trotzdem."
+   }
+  ]
  }
 ]
