@@ -72712,6 +72712,19 @@
     "src": "tatoeba",
     "tid": "8088438",
     "zhPending": true
+   },
+   {
+    "text": "Ich möchte ins Fitnessstudio gehen.",
+    "src": "tatoeba",
+    "tid": "13662418",
+    "author": "Naina",
+    "license": "CC BY 2.0 FR",
+    "en": "I want to go to the gym.",
+    "entid": "10525001",
+    "enAuthor": "CK",
+    "enLicense": "CC BY 2.0 FR",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
    }
   ],
   "grammar": "phrase",
@@ -72729,7 +72742,7 @@
     "m": "to go"
    }
   ],
-  "note": "例句／中文待補：缺 1 句來源例句、1 句已收例句中文；不編造，後續查核回補。"
+  "note": "中文待補：2 句來源例句均無已核對直接中文譯文。"
  },
  {
   "id": "de-736",
@@ -86694,10 +86707,22 @@
     "tid": "122322",
     "zh": "待補（來源無已核對直接中文譯文）",
     "zhPending": true
+   },
+   {
+    "text": "ご搭乗ありがとうございます。",
+    "src": "tatoeba",
+    "tid": "217042",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "54349",
+    "enAuthor": "Dejo",
+    "enLicense": "CC BY 2.0 FR",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
    }
   ],
   "usageNote": "加 する：搭乗する。搭機口是 搭乗口。",
-  "note": "例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "note": "中文待補：2 句來源例句均無已核對直接中文譯文。"
  },
  {
   "id": "jpl28-29",
