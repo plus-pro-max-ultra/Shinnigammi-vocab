@@ -5202,5 +5202,112 @@
    }
   ],
   "wordGloss": "en"
+ },
+ {
+  "id": "2026-12-22-jp",
+  "num": 32,
+  "lang": "jp",
+  "date": "2026-12-22",
+  "title": "Japanese Lesson 32: ～ように for a result you aim for",
+  "sections": [
+   {
+    "h": "Grammar: ～ように and ～ために",
+    "en": "Today, use ～ように to say what result you are trying to make possible or prevent. The action you take comes in the second clause.\n\nAbility: 日本語が話せるように、毎日練習します。 (I practice every day so that I can speak Japanese.) 話せる is the potential form of 話す. The practice is deliberate; being able to speak is the result you aim for.\n\nPrevention: 忘れないように、手帳に書きます。 (I write it in my planner so I don't forget.) Put the plain negative before ように. This says why you write it and does not promise you won't forget.\n\nA state: みんなに聞こえるように、大きな声で話します。 (I speak loudly so that everyone can hear.) 聞こえる means 'to be audible'; the people who hear are not the person doing the speaking.\n\nCompare 買うために and 買えるように. 車を買うために貯金します gives buying a car as the deliberate goal. 車が買えるように貯金します gives being able to buy it as the desired result. Read the whole sentence rather than translating both patterns as a fixed English phrase.\n\nUnlike ～ようになる from Lesson 25, today's ～ように gives the aim of the following action. It does not say that the change has happened.",
+    "zh": "今天用 ～ように 表達想促成或避免的結果。後半句說你採取的行動。\n\n能力：日本語が話せるように、毎日練習します。（我每天練習，好讓自己能說日文。）話せる 是 話す 的可能形。每天練習是採取的行動，能說日文是想達到的結果。\n\n預防：忘れないように、手帳に書きます。（我寫在記事本上，免得忘記。）ように 前面用ない形。這是寫下來的用意，不保證一定不會忘。\n\n狀態：みんなに聞こえるように、大きな声で話します。（我大聲說，讓大家都聽得到。）聞こえる 是「聽得到」；說話的人和聽得見的人可以不同。\n\n比較 車を買うために貯金します（為了買車而存錢）和 車が買えるように貯金します（為了讓自己買得起車而存錢）。前者把「買車」當作要做的事，後者把「能買車」當作想達到的結果。別只看中文都能翻成「為了」。\n\n和第 25 課的 ～ようになる 不同，今天的 ～ように 說明後面行動的目的，沒有表示變化已經發生。"
+   },
+   {
+    "h": "Review words 複習單字",
+    "en": "Review the six words below before practicing. Use the context to choose between an action and the result you want.",
+    "zh": "先複習下方六個舊詞。做題時先分清楚：哪一段是你採取的行動，哪一段是想達到或避免的結果。"
+   },
+   {
+    "h": "30 new words · 行前準備與活動安排",
+    "en": "Use the words below to plan an event, work out what to bring, and confirm the schedule. The six familiar words appear first in the list, followed by the thirty new words.\n\nBefore the day: 持参、事前、当日、前日、翌日、直前、余裕、予備、念のため、手順、段取り、対策.\nCheck details: 備える、整える、確かめる、見直す、見落とす、配布、出欠、担当者、主催、期限.\nSchedules and arrival: 延期、中止、調整、記入、申込書、名簿、道順、混雑.",
+    "zh": "下方先列六個複習詞，再列三十個新詞。用這些詞做行前準備、確認細節，再處理行程的變動。點詞可開啟單字卡。\n\n行前準備：持参、事前、当日、前日、翌日、直前、余裕、予備、念のため、手順、段取り、対策。\n確認細節：備える、整える、確かめる、見直す、見落とす、配布、出欠、担当者、主催、期限。\n行程與抵達：延期、中止、調整、記入、申込書、名簿、道順、混雑。\n\n已核對 56 句來源例句。仍有 4 句來源例句與 55 句中文譯文待補，不另編。"
+   },
+   {
+    "h": "Learn more 參考資料",
+    "en": "Japan Foundation and J-Compass: how ように and ために express purpose.\nhttps://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/pdf/tushin48_p22-23.pdf\nhttps://j-compass.com/docs/japanese-learning/grammar/sentence-patterns/you-ni-purpose\nVocabulary: JMdict, via jmdict-simplified (CC BY-SA 4.0). Examples: Tatoeba.\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755\nhttps://tatoeba.org/en/downloads",
+    "zh": "日本國際交流基金會與 J-Compass：ように 和 ために 表達目的時的差異。\nhttps://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/pdf/tushin48_p22-23.pdf\nhttps://j-compass.com/docs/japanese-learning/grammar/sentence-patterns/you-ni-purpose\n新詞依 JMdict（CC BY-SA 4.0），例句來源為 Tatoeba：\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755\nhttps://tatoeba.org/en/downloads"
+   }
+  ],
+  "words": [
+   "jp-351",
+   "jp-673",
+   "jp-861",
+   "jp-1038",
+   "jpl11-05",
+   "jpl21-20",
+   "jpl32-01",
+   "jpl32-02",
+   "jpl32-03",
+   "jpl32-04",
+   "jpl32-05",
+   "jpl32-06",
+   "jpl32-07",
+   "jpl32-08",
+   "jpl32-09",
+   "jpl32-10",
+   "jpl32-11",
+   "jpl32-12",
+   "jpl32-13",
+   "jpl32-14",
+   "jpl32-15",
+   "jpl32-16",
+   "jpl32-17",
+   "jpl32-18",
+   "jpl32-19",
+   "jpl32-20",
+   "jpl32-21",
+   "jpl32-22",
+   "jpl32-23",
+   "jpl32-24",
+   "jpl32-25",
+   "jpl32-26",
+   "jpl32-27",
+   "jpl32-28",
+   "jpl32-29",
+   "jpl32-30"
+  ],
+  "grammar": [
+   {
+    "point": "～ように / ～ために",
+    "note": "常見用法：可能形、ない形或表示狀態的動詞＋ように；要執行的動作＋ために。先看語意，不要只套中文的「為了」。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "把 話す 改為可能形：日本語が＿＿ように、毎日練習します。",
+    "a": "話せる。日本語が話せるように、毎日練習します。想達到的是「能說日文」。"
+   },
+   {
+    "q": "用 忘れる 的ない形填空：＿＿ように、予定を手帳に書きます。",
+    "a": "忘れない。忘れないように、予定を手帳に書きます。目的在於避免忘記。"
+   },
+   {
+    "q": "選 聞きます 或 聞こえる：後ろの人にも＿＿ように、大きな声で話します。",
+    "a": "聞こえる。後ろの人にも聞こえるように、大きな声で話します。想讓後面的人也聽得到。"
+   },
+   {
+    "q": "填 ために 或 ように：車を買う＿＿、毎月貯金します。題意：買車是我打算做的事。",
+    "a": "ために。車を買うために、毎月貯金します。這裡把「買車」當作要做的事。"
+   },
+   {
+    "q": "填 ために 或 ように：車が買える＿＿、毎月貯金します。題意：希望將來買得起車。",
+    "a": "ように。車が買えるように、毎月貯金します。買える 指想達到的能力或條件。"
+   },
+   {
+    "q": "修正句型：遅れませんように、目覚まし時計をセットします。題意：我為了不遲到而設鬧鐘。",
+    "a": "遅れないように、目覚まし時計をセットします。這裡是說明後面行動的目的；ように 前用普通形 遅れない。セット 是外來語。"
+   },
+   {
+    "q": "哪句談的是已發生的變化？(a) 泳げるように、毎週練習しています。 (b) 泳げるようになりました。",
+    "a": "(b)。ようになりました 表示現在已經能游泳；(a) 說每週練習的用意，不表示已經學會。"
+   },
+   {
+    "q": "造一句：為了趕上電車，你會做什麼？用「間に合うように」。",
+    "a": "例：電車に間に合うように、早めに家を出ます。（我提早出門，好趕上電車。）"
+   }
+  ]
  }
 ]

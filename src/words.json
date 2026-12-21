@@ -88523,5 +88523,1169 @@
     "zh": "這隻企鵝寶寶太可愛了！"
    }
   ]
+ },
+ {
+  "id": "jpl32-01",
+  "lang": "jp",
+  "word": "持参",
+  "reading": "じさん",
+  "romaji": "jisan",
+  "pos": "名詞（可接する）",
+  "zh": "自備；隨身帶來",
+  "en": "bringing something along",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1315790",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "白い背景で撮影したパスポートサイズの写真2枚を持参する必要があります。",
+    "src": "tatoeba",
+    "tid": "875420",
+    "author": "thyc244",
+    "license": "CC BY 2.0 FR",
+    "entid": "694078",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "包丁とか鍋とか、台所用品を持参すること。",
+    "src": "tatoeba",
+    "tid": "82758",
+    "author": "KK_kaku_",
+    "license": "CC BY 2.0 FR",
+    "entid": "320958",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：持参する／持参します／持参して／持参しない（サ變）。"
+ },
+ {
+  "id": "jpl32-02",
+  "lang": "jp",
+  "word": "事前",
+  "reading": "じぜん",
+  "romaji": "jizen",
+  "pos": "名詞性／連體修飾",
+  "zh": "事前；預先",
+  "en": "in advance",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1314050",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "事前に準備しておこうよ。",
+    "src": "tatoeba",
+    "tid": "9134073",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "67435",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "事前の申し込みは必要ありません。",
+    "src": "tatoeba",
+    "tid": "7298771",
+    "author": "Mari_Taguchi",
+    "license": "CC BY 2.0 FR",
+    "entid": "7910564",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "修飾名詞用「事前の」；說「預先做」常用「事前に」。"
+ },
+ {
+  "id": "jpl32-03",
+  "lang": "jp",
+  "word": "当日",
+  "reading": "とうじつ",
+  "romaji": "toujitsu",
+  "pos": "名詞／副詞用法",
+  "zh": "當天",
+  "en": "on the day itself",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1449210",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "チケットは、当日でも買えますか？",
+    "src": "tatoeba",
+    "tid": "202998",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "40233",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "試合当日は緊張で一睡もできないまま朝を迎えた。",
+    "src": "tatoeba",
+    "tid": "3064178",
+    "author": "tommy_san",
+    "license": "CC BY 2.0 FR",
+    "entid": "3064566",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-04",
+  "lang": "jp",
+  "word": "前日",
+  "reading": "ぜんじつ",
+  "romaji": "zenjitsu",
+  "pos": "名詞／副詞用法",
+  "zh": "前一天",
+  "en": "the previous day",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1393790",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "それはその前日に借りたものです。",
+    "src": "tatoeba",
+    "tid": "205481",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "42725",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "献血の前日は十分な睡眠をとってください。",
+    "src": "tatoeba",
+    "tid": "2759336",
+    "author": "tommy_san",
+    "license": "CC BY 2.0 FR",
+    "entid": "2812118",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-05",
+  "lang": "jp",
+  "word": "翌日",
+  "reading": "よくじつ",
+  "romaji": "yokujitsu",
+  "pos": "名詞／副詞用法",
+  "zh": "隔天",
+  "en": "the following day",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1547510",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "トムは月曜日に来て翌日帰った。",
+    "src": "tatoeba",
+    "tid": "199954",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "37155",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "帰宅途中の車のなかで、彼は翌日の計画を立てた。",
+    "src": "tatoeba",
+    "tid": "183296",
+    "author": "mookeee",
+    "license": "CC BY 2.0 FR",
+    "entid": "20419",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-06",
+  "lang": "jp",
+  "word": "直前",
+  "reading": "ちょくぜん",
+  "romaji": "chokuzen",
+  "pos": "名詞／副詞用法",
+  "zh": "緊接在前；就在⋯之前",
+  "en": "just before",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1431330",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "試合の直前はいつも緊張する。",
+    "src": "tatoeba",
+    "tid": "1181120",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "263519",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私が家を出る直前に、小雨が降り始めた。",
+    "src": "tatoeba",
+    "tid": "1139063",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "255015",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-07",
+  "lang": "jp",
+  "word": "余裕",
+  "reading": "よゆう",
+  "romaji": "yoyuu",
+  "pos": "名詞",
+  "zh": "餘裕；時間或資源的寬裕",
+  "en": "margin; leeway",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1544590",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "時間に余裕がないんです。",
+    "src": "tatoeba",
+    "tid": "164687",
+    "author": "KK_kaku_",
+    "license": "CC BY 2.0 FR",
+    "entid": "249820",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "今月はお金に余裕がない。",
+    "src": "tatoeba",
+    "tid": "11609884",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "4436922",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-08",
+  "lang": "jp",
+  "word": "予備",
+  "reading": "よび",
+  "romaji": "yobi",
+  "pos": "名詞／可加「の」修飾名詞",
+  "zh": "備用；預備",
+  "en": "spare; reserve",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1543320",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "ところで、予備の電池はあるの？",
+    "src": "tatoeba",
+    "tid": "200849",
+    "author": "mookeee",
+    "license": "CC BY 2.0 FR",
+    "entid": "38051",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "予備の枕をください。",
+    "src": "tatoeba",
+    "tid": "79001",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "324715",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-09",
+  "lang": "jp",
+  "word": "念のため",
+  "reading": "ねんのため",
+  "romaji": "nennotame",
+  "pos": "慣用語／副詞性",
+  "zh": "以防萬一",
+  "en": "just in case",
+  "contentType": "phrase",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1469350",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "念のため傘持って行ったら？",
+    "src": "tatoeba",
+    "tid": "3384972",
+    "author": "tommy_san",
+    "license": "CC BY 2.0 FR",
+    "entid": "3856481",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "念のため、お金もちょっとだけ持ってます。",
+    "src": "tatoeba",
+    "tid": "11998694",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "9855482",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "parts": [
+   {
+    "w": "念",
+    "m": "心思、顧慮"
+   },
+   {
+    "w": "の",
+    "m": "連接修飾成分"
+   },
+   {
+    "w": "ため",
+    "m": "為了；用意"
+   }
+  ]
+ },
+ {
+  "id": "jpl32-10",
+  "lang": "jp",
+  "word": "手順",
+  "reading": "てじゅん",
+  "romaji": "tejun",
+  "pos": "名詞",
+  "zh": "程序；操作順序",
+  "en": "procedure; sequence of steps",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1327810",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "安全手順を守らないとけがしますよ。",
+    "src": "tatoeba",
+    "tid": "237036",
+    "author": "e4zh1nmcz",
+    "license": "CC BY 2.0 FR",
+    "entid": "28478",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "Windows XPにはＣＤを焼く機能があるそうですが、その手順を解説しているページを教えてください。",
+    "src": "tatoeba",
+    "tid": "74913",
+    "author": "fcbond",
+    "license": "CC BY 2.0 FR",
+    "entid": "328806",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-11",
+  "lang": "jp",
+  "word": "段取り",
+  "reading": "だんどり",
+  "romaji": "dandori",
+  "pos": "名詞（可接する）",
+  "zh": "安排；籌備步驟",
+  "en": "arrangements; planning",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1419970",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "リンダの先学期の成績が非常に良かったので、私は彼女がヨーロッパに行けるよう段取りをした。",
+    "src": "tatoeba",
+    "tid": "192441",
+    "author": "arnab",
+    "license": "CC BY 2.0 FR",
+    "entid": "29606",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：段取りする／段取りします／段取りして／段取りしない（サ變）。",
+  "examplesPending": 1,
+  "note": "例句待補：缺 1 句來源例句；列入日常檢查回補。"
+ },
+ {
+  "id": "jpl32-12",
+  "lang": "jp",
+  "word": "対策",
+  "reading": "たいさく",
+  "romaji": "taisaku",
+  "pos": "名詞",
+  "zh": "因應措施",
+  "en": "measures to address a problem",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1410050",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "これらの対策は、その疫病の感染拡大を防止することができます。",
+    "src": "tatoeba",
+    "tid": "1766782",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "742938",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "古い雰囲気の本屋だが、万引き対策は年々ハイテク化している。",
+    "src": "tatoeba",
+    "tid": "10992023",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "11237860",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-13",
+  "lang": "jp",
+  "word": "備える",
+  "reading": "そなえる",
+  "romaji": "sonaeru",
+  "pos": "動詞",
+  "zh": "為⋯做準備；配備",
+  "en": "to prepare for; to equip",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1244960",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "私達は将来に備えなければならない。",
+    "src": "tatoeba",
+    "tid": "151469",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "22907",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私たちは老後に備えなければならない。",
+    "src": "tatoeba",
+    "tid": "165004",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "249501",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "masu": "備えます",
+  "masuReading": "そなえます",
+  "vclass": "2",
+  "vkind": "一段",
+  "vsrc": "JMdict",
+  "usageNote": "辭書形：備える；ます形：備えます；て形：備えて；ない形：備えない。"
+ },
+ {
+  "id": "jpl32-14",
+  "lang": "jp",
+  "word": "整える",
+  "reading": "ととのえる",
+  "romaji": "totonoeru",
+  "pos": "動詞",
+  "zh": "整理；使就緒",
+  "en": "to put in order; to get ready",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1376140",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "身なりを整えなさい。",
+    "src": "tatoeba",
+    "tid": "144751",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "484979",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "毎日ベッドを整えなきゃいけない？",
+    "src": "tatoeba",
+    "tid": "10386705",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "10336905",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "masu": "整えます",
+  "masuReading": "ととのえます",
+  "vclass": "2",
+  "vkind": "一段",
+  "vsrc": "JMdict",
+  "usageNote": "辭書形：整える；ます形：整えます；て形：整えて；ない形：整えない。"
+ },
+ {
+  "id": "jpl32-15",
+  "lang": "jp",
+  "word": "確かめる",
+  "reading": "たしかめる",
+  "romaji": "tashikameru",
+  "pos": "動詞",
+  "zh": "確認；查明",
+  "en": "to make sure; to check",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1205780",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "彼は念入りに書類を確かめた。",
+    "src": "tatoeba",
+    "tid": "2426913",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "302294",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私は時計で時刻を確かめた。",
+    "src": "tatoeba",
+    "tid": "156412",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "258122",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "masu": "確かめます",
+  "masuReading": "たしかめます",
+  "vclass": "2",
+  "vkind": "一段",
+  "vsrc": "JMdict",
+  "usageNote": "辭書形：確かめる；ます形：確かめます；て形：確かめて；ない形：確かめない。"
+ },
+ {
+  "id": "jpl32-16",
+  "lang": "jp",
+  "word": "見直す",
+  "reading": "みなおす",
+  "romaji": "minaosu",
+  "pos": "動詞",
+  "zh": "重新檢視",
+  "en": "to review; to look over again",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1259900",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "レポートを見直す時間がなかった。",
+    "src": "tatoeba",
+    "tid": "11313428",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "2940677",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "テストでのうっかりミスが多すぎるぞ。きちんと見直せばもっといい点が取れるはずだ。",
+    "src": "tatoeba",
+    "tid": "901112",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "9990513",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "masu": "見直します",
+  "masuReading": "みなおします",
+  "vclass": "1",
+  "vkind": "五段",
+  "vsrc": "JMdict",
+  "usageNote": "辭書形：見直す；ます形：見直します；て形：見直して；ない形：見直さない。"
+ },
+ {
+  "id": "jpl32-17",
+  "lang": "jp",
+  "word": "見落とす",
+  "reading": "みおとす",
+  "romaji": "miotosu",
+  "pos": "動詞",
+  "zh": "漏看；忽略",
+  "en": "to overlook; to miss",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1260140",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "何か見落としていますか？",
+    "src": "tatoeba",
+    "tid": "8960487",
+    "author": "Ninja",
+    "license": "CC BY 2.0 FR",
+    "entid": "2064638",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "私たちの先生は、たびたび名簿にある名前を見落とした。",
+    "src": "tatoeba",
+    "tid": "1010606",
+    "author": "e4zh1nmcz",
+    "license": "CC BY 2.0 FR",
+    "entid": "247596",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "masu": "見落とします",
+  "masuReading": "みおとします",
+  "vclass": "1",
+  "vkind": "五段",
+  "vsrc": "JMdict",
+  "usageNote": "辭書形：見落とす；ます形：見落とします；て形：見落として；ない形：見落とさない。"
+ },
+ {
+  "id": "jpl32-18",
+  "lang": "jp",
+  "word": "配布",
+  "reading": "はいふ",
+  "romaji": "haifu",
+  "pos": "名詞（可接する）",
+  "zh": "發放；分送",
+  "en": "distribution",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1473190",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "試験官は答案用紙・試験問題の配布および回収時には、ゴム手袋を着用してください。",
+    "src": "tatoeba",
+    "tid": "8660424",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "11752431",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "妹の趣味はウェブ用のアイコンのデザインで、暇を見つけて作っては自分のサイトで無料で配布している。",
+    "src": "tatoeba",
+    "tid": "1106452",
+    "author": "mookeee",
+    "license": "CC BY 2.0 FR",
+    "entid": "1527904",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：配布する／配布します／配布して／配布しない（サ變）。"
+ },
+ {
+  "id": "jpl32-19",
+  "lang": "jp",
+  "word": "出欠",
+  "reading": "しゅっけつ",
+  "romaji": "shukketsu",
+  "pos": "名詞",
+  "zh": "出席與缺席",
+  "en": "attendance and absence",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1338740",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "先生は出欠を取った。",
+    "src": "tatoeba",
+    "tid": "141564",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "273006",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "examplesPending": 1,
+  "note": "例句待補：缺 1 句來源例句；列入日常檢查回補。"
+ },
+ {
+  "id": "jpl32-20",
+  "lang": "jp",
+  "word": "担当者",
+  "reading": "たんとうしゃ",
+  "romaji": "tantousha",
+  "pos": "名詞",
+  "zh": "負責人",
+  "en": "person in charge",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1418180",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "担当者と代わります。",
+    "src": "tatoeba",
+    "tid": "127418",
+    "author": "KK_kaku_",
+    "license": "CC BY 2.0 FR",
+    "entid": "276698",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "examplesPending": 1,
+  "note": "例句待補：缺 1 句來源例句；列入日常檢查回補。"
+ },
+ {
+  "id": "jpl32-21",
+  "lang": "jp",
+  "word": "主催",
+  "reading": "しゅさい",
+  "romaji": "shusai",
+  "pos": "名詞（可接する）",
+  "zh": "主辦",
+  "en": "organizing; hosting",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1325450",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "トムが主催するパーティーに招かれた。",
+    "src": "tatoeba",
+    "tid": "12771430",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "3821594",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：主催する／主催します／主催して／主催しない（サ變）。",
+  "examplesPending": 1,
+  "note": "例句待補：缺 1 句來源例句；列入日常檢查回補。"
+ },
+ {
+  "id": "jpl32-22",
+  "lang": "jp",
+  "word": "期限",
+  "reading": "きげん",
+  "romaji": "kigen",
+  "pos": "名詞",
+  "zh": "期限",
+  "en": "deadline; time limit",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1220560",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "期限までに仕事は仕上がりますか？",
+    "src": "tatoeba",
+    "tid": "10185477",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "245430",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "宿題の提出期限は来週の月曜日です。",
+    "src": "tatoeba",
+    "tid": "147888",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "266672",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-23",
+  "lang": "jp",
+  "word": "延期",
+  "reading": "えんき",
+  "romaji": "enki",
+  "pos": "名詞（可接する）",
+  "zh": "延期",
+  "en": "postponement",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1176430",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "試合は雨のため延期された。",
+    "src": "tatoeba",
+    "tid": "151026",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "263530",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "運動会は来週まで延期された。",
+    "src": "tatoeba",
+    "tid": "189394",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "26544",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：延期する／延期します／延期して／延期しない（サ變）。"
+ },
+ {
+  "id": "jpl32-24",
+  "lang": "jp",
+  "word": "中止",
+  "reading": "ちゅうし",
+  "romaji": "chuushi",
+  "pos": "名詞（可接する）",
+  "zh": "取消；中止",
+  "en": "cancellation; suspension",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1424410",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "試合は雨の為中止になった。",
+    "src": "tatoeba",
+    "tid": "151024",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "26750",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "今日予定の会合は中止になりました。",
+    "src": "tatoeba",
+    "tid": "171414",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "243061",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：中止する／中止します／中止して／中止しない（サ變）。"
+ },
+ {
+  "id": "jpl32-25",
+  "lang": "jp",
+  "word": "調整",
+  "reading": "ちょうせい",
+  "romaji": "chousei",
+  "pos": "名詞（可接する）",
+  "zh": "調整",
+  "en": "adjustment; coordination",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1429200",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "彼は望遠鏡を自分に合うように調整した。",
+    "src": "tatoeba",
+    "tid": "115382",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "288290",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "この季節、日が陰ると一気に冷え込むので、調整しやすい服装でお越しください。",
+    "src": "tatoeba",
+    "tid": "9457452",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "10182437",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：調整する／調整します／調整して／調整しない（サ變）。"
+ },
+ {
+  "id": "jpl32-26",
+  "lang": "jp",
+  "word": "記入",
+  "reading": "きにゅう",
+  "romaji": "kinyuu",
+  "pos": "名詞（可接する）",
+  "zh": "填寫",
+  "en": "filling in a form",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1223330",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "この申請書にご記入ください。",
+    "src": "tatoeba",
+    "tid": "9054948",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "58338",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "生年月日をご記入ください。",
+    "src": "tatoeba",
+    "tid": "10704935",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "7839450",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：記入する／記入します／記入して／記入しない（サ變）。"
+ },
+ {
+  "id": "jpl32-27",
+  "lang": "jp",
+  "word": "申込書",
+  "reading": "もうしこみしょ",
+  "romaji": "moushikomisho",
+  "pos": "名詞",
+  "zh": "申請表；報名表",
+  "en": "application form",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1605150",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "この申込書に記入してください。",
+    "src": "tatoeba",
+    "tid": "221016",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "58338",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "トムは申込書に必要事項を書き込んだ。",
+    "src": "tatoeba",
+    "tid": "9440684",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "37253",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-28",
+  "lang": "jp",
+  "word": "名簿",
+  "reading": "めいぼ",
+  "romaji": "meibo",
+  "pos": "名詞",
+  "zh": "名冊",
+  "en": "roster; list of names",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1531830",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "名簿に私の名前も追加してください。",
+    "src": "tatoeba",
+    "tid": "80761",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "322954",
+    "zh": "請在名單上加上我的名字。",
+    "zhtid": "893048",
+    "zhAuthor": "Martha",
+    "zhLicense": "CC BY 2.0 FR"
+   },
+   {
+    "text": "名簿に私も加えといて。",
+    "src": "tatoeba",
+    "tid": "12074968",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "2645556",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-29",
+  "lang": "jp",
+  "word": "道順",
+  "reading": "みちじゅん",
+  "romaji": "michijun",
+  "pos": "名詞",
+  "zh": "路線；走法",
+  "en": "directions; route",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1611770",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "道順はご存知ですか。",
+    "src": "tatoeba",
+    "tid": "123549",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "280448",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "地図がありさえすれば、道順を教えてさし上げられるのですが。",
+    "src": "tatoeba",
+    "tid": "3467098",
+    "author": "arnab",
+    "license": "CC BY 2.0 FR",
+    "entid": "277224",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ]
+ },
+ {
+  "id": "jpl32-30",
+  "lang": "jp",
+  "word": "混雑",
+  "reading": "こんざつ",
+  "romaji": "konzatsu",
+  "pos": "名詞（可接する）",
+  "zh": "擁擠",
+  "en": "crowding; congestion",
+  "contentType": "word",
+  "themeId": "daily",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1290390",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "食堂は混雑していた。",
+    "src": "tatoeba",
+    "tid": "9387711",
+    "author": "small_snow",
+    "license": "CC BY 2.0 FR",
+    "entid": "5769032",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   },
+   {
+    "text": "この時間帯は道路が混雑するんだ。",
+    "src": "tatoeba",
+    "tid": "221625",
+    "author": "bunbuku",
+    "license": "CC BY 2.0 FR",
+    "entid": "58951",
+    "zh": "待補（來源無已核對直接中文譯文）",
+    "zhPending": true
+   }
+  ],
+  "usageNote": "動詞用法：混雑する／混雑します／混雑して／混雑しない（サ變）。"
  }
 ]
