@@ -5384,5 +5384,112 @@
    }
   ],
   "wordGloss": "en"
+ },
+ {
+  "id": "2026-12-24-jp",
+  "num": 33,
+  "lang": "jp",
+  "date": "2026-12-24",
+  "title": "Japanese Lesson 33: ～間 and ～間に",
+  "sections": [
+   {
+    "h": "Grammar: ～間 and ～間に",
+    "en": "Both patterns name a period of time. What changes is how the second action fits inside that period.\n\n～間: the action or state continues during the period. 友だちを待っている間、ずっと外にいました。 (While I was waiting for my friend, I stayed outside the whole time.) The waiting and being outside continue together.\n\n～間に: an event happens or an action is completed within the period. 友だちを待っている間に、雪が降り始めました。 (While I was waiting for my friend, it started snowing.) The start of the snowfall is inside the waiting period. The action need not be instant: 冬休みの間に、本を一冊読み終えました。 (I finished one book during winter break.)\n\nStart with a plain verb such as 待っている or a noun followed by の, as in 冬休みの間. ～間は can highlight the whole period as the topic. Unlike ～ながら, ～間 lets you name a time period even when the two actions have different people doing them.",
+    "zh": "先找出一段時間，再看後半句是「在這段時間持續」，還是「在這段時間內發生或完成」。\n\n～間：後半句的動作或狀態在這段時間持續。友だちを待っている間、ずっと外にいました。（等朋友的這段時間，我一直待在外面。）「等朋友」和「待在外面」同時持續。\n\n～間に：後半句的事在這段期間內發生或完成。友だちを待っている間に、雪が降り始めました。（等朋友時，開始下雪了。）「開始下雪」發生在等人的期間。它不一定是瞬間的動作：冬休みの間に、本を一冊読み終えました。（寒假期間，我讀完了一本書。）\n\n前面可用動詞普通形，如 待っている；用名詞時加 の，如 冬休みの間。加上 は（～間は）可以特別拿這段時間來說。第 22 課的 ～ながら 通常是同一個人一邊做一邊做；～間 的前後則可以是不同的人。"
+   },
+   {
+    "h": "Review words 複習單字",
+    "en": "Review six familiar words for walking, waiting and taking pictures.",
+    "zh": "先複習六個舊詞。做題時找出時間範圍，再看後半句是持續，還是在期間內發生。"
+   },
+   {
+    "h": "30 new words · 冬日散步與街景",
+    "en": "Weather and keeping warm: 初雪、積雪、凍結、寒波、冬休み、厚着、毛布、暖炉、湯気、路面\n\nSky and street lights: 夕暮れ、夕焼け、日の出、夜景、照明、消灯、街灯、明かり、並木、人通り\n\nGoing out and meeting up: 散策、見渡す、見上げる、眺める、足元、歩道、屋外、年末、一休み、待ち合わせ\n\nEach new word card has two original Japanese examples with Traditional Chinese translations.",
+    "zh": "點按下方單字卡學新詞。每詞有 2 句原創日文例句，附繁體中文譯文。\n\n天氣與保暖：初雪、積雪、凍結、寒波、冬休み、厚着、毛布、暖炉、湯気、路面。\n天色與街景：夕暮れ、夕焼け、日の出、夜景、照明、消灯、街灯、明かり、並木、人通り。\n散步與碰面：散策、見渡す、見上げる、眺める、足元、歩道、屋外、年末、一休み、待ち合わせ。"
+   },
+   {
+    "h": "Learn more 參考資料",
+    "en": "ARC Academy: events inside a period and actions lasting through it.\nhttps://arc.ac.jp/Tokyo/mimi-bunpou036/\nVocabulary reference: JMdict (CC BY-SA 4.0).\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+    "zh": "ARC 日本語學校：在一段時間內發生，或在那段時間持續。\nhttps://arc.ac.jp/Tokyo/mimi-bunpou036/\n新詞參考：JMdict（CC BY-SA 4.0）。\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755"
+   }
+  ],
+  "words": [
+   "jp-101",
+   "jp-113",
+   "jp-123",
+   "jp-245",
+   "jp-432",
+   "jp-442",
+   "jpl33-01",
+   "jpl33-02",
+   "jpl33-03",
+   "jpl33-04",
+   "jpl33-05",
+   "jpl33-06",
+   "jpl33-07",
+   "jpl33-08",
+   "jpl33-09",
+   "jpl33-10",
+   "jpl33-11",
+   "jpl33-12",
+   "jpl33-13",
+   "jpl33-14",
+   "jpl33-15",
+   "jpl33-16",
+   "jpl33-17",
+   "jpl33-18",
+   "jpl33-19",
+   "jpl33-20",
+   "jpl33-21",
+   "jpl33-22",
+   "jpl33-23",
+   "jpl33-24",
+   "jpl33-25",
+   "jpl33-26",
+   "jpl33-27",
+   "jpl33-28",
+   "jpl33-29",
+   "jpl33-30"
+  ],
+  "grammar": [
+   {
+    "point": "～間 / ～間に",
+    "note": "期間內持續的動作或狀態用 ～間；在期間內發生或完成用 ～間に。名詞後面接 の。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "填 間 或 間に：友だちを待っている＿＿、ずっと外にいました。",
+    "a": "間。友だちを待っている間、ずっと外にいました。「一直待在外面」涵蓋等候的時間。"
+   },
+   {
+    "q": "填 間 或 間に：友だちを待っている＿＿、雪が降り始めました。",
+    "a": "間に。友だちを待っている間に、雪が降り始めました。開始下雪發生在等候期間。"
+   },
+   {
+    "q": "補上助詞：冬休み＿＿間に、本を一冊読み終えました。",
+    "a": "の。冬休みの間に、本を一冊読み終えました。冬休み 是名詞，後面用 の；一本書在期間內讀完。"
+   },
+   {
+    "q": "修正句子：妹が寝ています間、私は静かにしていました。",
+    "a": "妹が寝ている間、私は静かにしていました。間 前面用普通形 寝ている。"
+   },
+   {
+    "q": "哪句是說「散步途中曾拍一張夜景照」？ (a) 散策している間、ずっと夜景を眺めていました。 (b) 散策している間に、夜景の写真を一枚撮りました。",
+    "a": "(b)。間に 標出拍照這件事發生在散步期間；(a) 說的是散步時一路看著夜景。"
+   },
+   {
+    "q": "合成一句：外を歩いていました。その間に、街灯がつきました。",
+    "a": "外を歩いている間に、街灯がつきました。亮燈是走路途中發生的事。"
+   },
+   {
+    "q": "用 間 或 間に 補齊：友だちが写真を撮っている＿＿、私はずっとそばで待っていました。",
+    "a": "間。友だちが写真を撮っている間、私はずっとそばで待っていました。拍照和等待的人可以不同。"
+   },
+   {
+    "q": "造兩句：用「冬休みの間」寫這段期間持續的事，再用「冬休みの間に」寫這段期間完成的事。",
+    "a": "範例：冬休みの間、毎日散歩しました。冬休みの間に、本を一冊読み終えました。第一句說期間內維持的習慣，第二句說一件事在這段期間內完成。"
+   }
+  ]
  }
 ]
