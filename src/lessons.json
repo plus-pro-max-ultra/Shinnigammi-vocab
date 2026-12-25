@@ -5566,5 +5566,112 @@
    }
   ],
   "wordGloss": "en"
+ },
+ {
+  "id": "2026-12-26-jp",
+  "num": 34,
+  "lang": "jp",
+  "date": "2026-12-26",
+  "title": "Japanese Lesson 34: ～うちに and ～ないうちに",
+  "sections": [
+   {
+    "h": "Grammar: ～うちに and ～ないうちに",
+    "en": "Use ～うちに when you want to do something while a condition still holds, before it changes. ベランダに日が当たっているうちに、マットを裏返そう。 (Let's turn the mat over while the sun is still on the balcony.) The sunlight is a chance to act.\n\nWith a negative verb, ～ないうちに means 'before it happens'. 家族が帰ってこないうちに、廊下の荷物を片付けよう。 (Let's clear the things in the hallway before the family gets home.) The first part describes the time when they have not come home yet.\n\nCommon forms: verb in plain form (日が当たっているうちに), i-adjective (暖かいうちに), na-adjective + な (静かなうちに), noun + の (朝のうちに), and verb in the ない form (乾かないうちに).\n\nJP33's ～間に tells you that something happens within a period. 洗濯物を干している間に、電話が鳴った。 (The phone rang while I was hanging out the laundry.) ～うちに, in today's use, brings out the chance to act before a condition changes. Some contexts allow both; notice what the speaker wants to stress.",
+    "zh": "～うちに：趁某個狀態還在、還沒改變時做某件事。ベランダに日が当たっているうちに、マットを裏返そう。（趁陽台還曬得到太陽，把地墊翻個面吧。）現在有日照，正好可以動手。\n\n～ないうちに：趁某件事還沒發生，也就是「在……之前」。家族が帰ってこないうちに、廊下の荷物を片付けよう。（趁家人還沒回來，把走廊上的東西收好吧。）前半句描述的是家人還沒回來的這段時間。\n\n常見接法：動詞普通形（日が当たっているうちに）、い形容詞（暖かいうちに）、な形容詞＋な（静かなうちに）、名詞＋の（朝のうちに）、動詞ない形（乾かないうちに）。\n\n和第 33 課比較：洗濯物を干している間に、電話が鳴った。（晾衣服時，電話響了。）～間に 交代事情發生在哪段時間；本課的 ～うちに 則著重「趁狀況還沒變，把握時機」。有些語境兩種都可以，但重點不同。"
+   },
+   {
+    "h": "Review words 複習單字",
+    "en": "Review six familiar words for chores and rooms before opening the new cards.",
+    "zh": "先複習六個家事常用詞，再點開新的單字卡。"
+   },
+   {
+    "h": "30 new words · 年末清掃、洗衣與收納",
+    "en": "30 new words for cleaning tools, home care, laundry, and sorting. Each card has two original Japanese examples with Traditional Chinese translations.",
+    "zh": "清掃工具與髒污：雜巾、畚箕、灰塵等。居家清潔與洗衣：水龍頭、換氣、浴缸、晾曬等。整理與回收：收納、垃圾分類、紙箱等。下方新詞卡每詞有兩句原創日文例句，附繁體中文譯文。"
+   },
+   {
+    "h": "Learn more 參考資料",
+    "en": "Tofugu: how ～うちに expresses a chance to act and how it differs from ～間に.\nhttps://www.tofugu.com/japanese-grammar/uchi/\nVocabulary data: JMdict (CC BY-SA 4.0).\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+    "zh": "Tofugu：～うちに 的時機、接法，以及與 ～間に 的比較（英文）。\nhttps://www.tofugu.com/japanese-grammar/uchi/\n單字資料：JMdict（CC BY-SA 4.0）。\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755"
+   }
+  ],
+  "words": [
+   "jp-103",
+   "jp-135",
+   "jp-153",
+   "jp-167",
+   "jp-1071",
+   "jpl16-16",
+   "jpl34-01",
+   "jpl34-02",
+   "jpl34-03",
+   "jpl34-04",
+   "jpl34-05",
+   "jpl34-06",
+   "jpl34-07",
+   "jpl34-08",
+   "jpl34-09",
+   "jpl34-10",
+   "jpl34-11",
+   "jpl34-12",
+   "jpl34-13",
+   "jpl34-14",
+   "jpl34-15",
+   "jpl34-16",
+   "jpl34-17",
+   "jpl34-18",
+   "jpl34-19",
+   "jpl34-20",
+   "jpl34-21",
+   "jpl34-22",
+   "jpl34-23",
+   "jpl34-24",
+   "jpl34-25",
+   "jpl34-26",
+   "jpl34-27",
+   "jpl34-28",
+   "jpl34-29",
+   "jpl34-30"
+  ],
+  "grammar": [
+   {
+    "point": "～うちに / ～ないうちに",
+    "note": "趁狀態還在做某事，或在某件事發生之前先做；比較 ～間に 只是交代期間。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "填助詞：朝＿＿うちに、回収に出す紙箱をまとめよう。",
+    "a": "の。朝のうちに、回収に出す紙箱をまとめよう。朝 是名詞，接 のうちに。"
+   },
+   {
+    "q": "填助詞：台所が静か＿＿うちに、食器の数を数えよう。",
+    "a": "な。台所が静かなうちに、食器の数を数えよう。静か 是な形容詞，接 なうちに。"
+   },
+   {
+    "q": "把「消える」改成合適形式，表達「趁燈還沒熄」：明かりが＿＿うちに、棚の奥も拭こう。",
+    "a": "消えない。明かりが消えないうちに、棚の奥も拭こう。用 ない形，意思是趁還有光時也把架子深處擦乾淨。"
+   },
+   {
+    "q": "翻成日文：趁房間還暖和，把壁櫥裡的東西收拾好吧。用 暖かい、押し入れの中 和 片付ける。",
+    "a": "部屋が暖かいうちに、押し入れの中を片付けよう。い形容詞 暖かい 直接接 うちに。"
+   },
+   {
+    "q": "只交代電話在掃除這段期間響了，不特別說要把握時機。填 間に 或 うちに：掃除をしている＿＿、電話が鳴りました。",
+    "a": "間に。掃除をしている間に、電話が鳴りました。這裡只說電話響在掃除的期間內。"
+   },
+   {
+    "q": "合成一句，表達「趁陽光還照得到院子，把毯子拿出去晾」：庭に日が当たっています。毛布を外に干しましょう。",
+    "a": "庭に日が当たっているうちに、毛布を外に干しましょう。用普通形 当たっている＋うちに，把握還有日照的時間。"
+   },
+   {
+    "q": "「通路が混まないうちに、段ボールを運ぼう」是要在人多前還是在人多後搬紙箱？",
+    "a": "在人多前。通路が混まないうちに 是趁通道還沒變擁擠；否定形放在表示尚未發生的變化上。"
+   },
+   {
+    "q": "造兩句：先用 ～うちに 說趁某個狀態還在要做的家事，再用 ～ないうちに 說要在另一件事發生前先做什麼。",
+    "a": "範例：洗面所が空いているうちに、鏡を拭こう。（趁盥洗區沒人用，把鏡子擦一擦吧。）子どもが起きないうちに、廊下の箱を物置に移そう。（趁孩子還沒起床，把走廊的箱子搬進儲藏室吧。）"
+   }
+  ]
  }
 ]
