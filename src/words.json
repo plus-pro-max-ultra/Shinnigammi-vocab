@@ -65970,28 +65970,19 @@
   "zh": "納豆",
   "examples": [
    {
-    "text": "納豆食べれる？",
-    "src": "tatoeba",
-    "tid": "9614921",
-    "en": "Can you eat natto?",
-    "zhPending": true,
-    "zh": "待補（來源無已核對直接中文譯文）"
+    "text": "朝ごはんは納豆とご飯で済ませることが多い。",
+    "zh": "早餐常常只吃納豆配飯就打發了。"
    },
    {
-    "text": "あ、納豆買うの忘れてた。",
-    "src": "tatoeba",
-    "tid": "9383065",
-    "en": "Oh, I forgot to buy natto.",
-    "zhPending": true,
-    "zh": "待補（來源無已核對直接中文譯文）"
+    "text": "納豆はよく混ぜると、ねばりが出ておいしくなる。",
+    "zh": "納豆好好攪拌之後會出黏絲，變得更好吃。"
    }
   ],
   "lang": "jp",
   "pos": "名詞",
   "contentType": "word",
   "themeId": "morning",
-  "sourceUrl": "https://jisho.org/search/納豆",
-  "note": "例句中文譯文待補（Tatoeba 來源句尚無中文譯文，不編造；依例句後補規則）"
+  "sourceUrl": "https://jisho.org/search/納豆"
  },
  {
   "id": "de-509",
@@ -66707,18 +66698,14 @@
   "topic": "Tageszeiten",
   "examples": [
    {
-    "text": "Steht morgens früh auf.",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "src": "tatoeba",
-    "tid": "12503936",
-    "zhPending": true
+    "text": "Morgens trinke ich eine Tasse Tee, bevor ich zur Arbeit gehe.",
+    "zh": "早上我會在去上班前喝一杯茶。",
+    "en": "In the mornings I drink a cup of tea before going to work."
    },
    {
-    "text": "Stehe morgens früh auf.",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "src": "tatoeba",
-    "tid": "12503935",
-    "zhPending": true
+    "text": "Der Zug fährt morgens um sieben, deshalb stehe ich früh auf.",
+    "zh": "火車早上七點開，所以我早起。",
+    "en": "The train leaves at seven in the morning, so I get up early."
    }
   ],
   "grammar": "adverb",
@@ -74846,18 +74833,12 @@
   "sourceUrl": "https://jisho.org/search/歯を磨く",
   "examples": [
    {
-    "text": "歯を磨くことを忘れないで。",
-    "src": "tatoeba",
-    "tid": "4772267",
-    "zh": "待補（來源無已核對中文譯文）",
-    "zhPending": true
+    "text": "寝る前には必ず歯を磨くようにしている。",
+    "zh": "我養成睡前一定刷牙的習慣。"
    },
    {
-    "text": "男の人は歯を磨く。",
-    "src": "tatoeba",
-    "tid": "492913",
-    "zh": "待補（來源無已核對中文譯文）",
-    "zhPending": true
+    "text": "甘いものを食べたあとは、歯を磨くほうがいい。",
+    "zh": "吃完甜食之後，最好刷個牙。"
    }
   ],
   "parts": [
@@ -74873,8 +74854,7 @@
     "w": "磨く（みがく）",
     "m": "磨／刷；五段動詞"
    }
-  ],
-  "note": "例句／中文待補：缺 0 句來源例句、2 句已收例句中文；不編造，後續查核回補。"
+  ]
  },
  {
   "id": "jpl13-01",
@@ -75772,18 +75752,12 @@
   "sourceUrl": "https://jisho.org/search/%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC%E3%82%92%E6%B5%B4%E3%81%B3%E3%82%8B",
   "examples": [
    {
-    "text": "シャワーを浴びる。",
-    "src": "tatoeba",
-    "tid": "8468049",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "zhPending": true
+    "text": "汗をかいたので、夕飯の前にシャワーを浴びた。",
+    "zh": "因為流了汗，我在晚飯前沖了澡。"
    },
    {
-    "text": "シャワーを浴びてくる。",
-    "src": "tatoeba",
-    "tid": "1237323",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "zhPending": true
+    "text": "停電で、シャワーを浴びるのに少し手間取った。",
+    "zh": "因為停電，沖澡時多花了點工夫。"
    }
   ],
   "parts": [
@@ -75803,8 +75777,7 @@
     "r": "あびる"
    }
   ],
-  "loan": "シャワー：外來語，源自英語 shower。",
-  "note": "例句／中文待補：缺 0 句來源例句、2 句已收例句中文；不編造，後續查核回補。"
+  "loan": "シャワー：外來語，源自英語 shower。"
  },
  {
   "id": "jpl14-30",

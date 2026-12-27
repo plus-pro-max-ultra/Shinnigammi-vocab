@@ -12218,18 +12218,14 @@
   "topic": "Tageszeiten",
   "examples": [
    {
-    "text": "Steht morgens früh auf.",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "src": "tatoeba",
-    "tid": "12503936",
-    "zhPending": true
+    "text": "Morgens trinke ich eine Tasse Tee, bevor ich zur Arbeit gehe.",
+    "zh": "早上我會在去上班前喝一杯茶。",
+    "en": "In the mornings I drink a cup of tea before going to work."
    },
    {
-    "text": "Stehe morgens früh auf.",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "src": "tatoeba",
-    "tid": "12503935",
-    "zhPending": true
+    "text": "Der Zug fährt morgens um sieben, deshalb stehe ich früh auf.",
+    "zh": "火車早上七點開，所以我早起。",
+    "en": "The train leaves at seven in the morning, so I get up early."
    }
   ],
   "grammar": "adverb",
@@ -18215,7 +18211,18 @@
   "contentType": "phrase",
   "themeId": "debook-L6",
   "topic": "Freizeitaktivitäten",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Nach der Arbeit gehe ich erst ins Fitness-Studio und kaufe danach etwas fürs Abendessen.",
+    "zh": "下班後我先去健身房，再去買點東西準備晚餐。",
+    "en": "After work, I’ll go to the gym first and then pick up something for dinner."
+   },
+   {
+    "text": "Gehst du morgen mit mir ins Fitness-Studio, oder trainierst du lieber zu Hause?",
+    "zh": "你明天要跟我一起去健身房，還是比較想在家運動？",
+    "en": "Are you coming to the gym with me tomorrow, or would you rather work out at home?"
+   }
+  ],
   "grammar": "phrase",
   "reading": "ɪns ˈfɪtnɛsˌʃtuːdi̯o ˈɡeːən",
   "ipa": "/ɪns ˈfɪtnɛsˌʃtuːdi̯o ˈɡeːən/",
@@ -18230,8 +18237,7 @@
     "w": "gehen",
     "m": "to go"
    }
-  ],
-  "note": "雙語例句待補（來源不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  ]
  },
  {
   "id": "de-736",
