@@ -10,6 +10,10 @@ const ok=(n,c)=>console.log(c?'PASS':'FAIL',n);
 await pg.goto(u+'#/more');await pg.evaluate(()=>localStorage.clear());await go('#/more');
 ok('more grid',await click('新增單字'));
 await type('單字','眺める');await type('中文意思','眺望');await click('儲存單字');
+// 眺める is now a built-in entry (jpl33-24, added with JP33), so the form shows its
+// duplicate guard instead of saving. Confirm the deliberate "add anyway" path so the
+// check still exercises the real save and verb-class inference.
+if(await pg.evaluate(()=>document.body.innerText.includes('已有相同的單字'))) await click('仍要新增');
 const uw=await pg.evaluate(()=>JSON.parse(localStorage['mmv:vocabulary.userwords.v1']||'[]'));
 ok('add word + verb class',uw.length==1&&uw[0].vclass=='2'&&uw[0].masu=='眺めます');
 await go('#/more');await click('暫存區');await type('單字','Fernweh');await click('加入暫存區');
