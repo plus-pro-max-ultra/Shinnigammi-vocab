@@ -91292,5 +91292,833 @@
     "zh": "抽屜裡的橡皮筋已經鬆了，我就換了新的。"
    }
   ]
+ },
+ {
+  "id": "jpl35-01",
+  "lang": "jp",
+  "word": "大晦日",
+  "reading": "おおみそか",
+  "romaji": "oomisoka",
+  "pos": "名詞",
+  "zh": "除夕；一年的最後一天",
+  "en": "New Year's Eve",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1413190",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指十二月三十一日，也就是一年的最後一天；「大みそか」也常見。",
+  "examples": [
+   {
+    "text": "大晦日の夜は、家族そろって年越しの支度をした。",
+    "zh": "除夕夜，全家人一起準備跨年。"
+   },
+   {
+    "text": "大晦日はどこも混むので、買い物は昼までに済ませた。",
+    "zh": "除夕到處都很擠，所以我把採買在中午前就辦完了。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-02",
+  "lang": "jp",
+  "word": "元日",
+  "reading": "がんじつ",
+  "romaji": "ganjitsu",
+  "pos": "名詞",
+  "zh": "元旦；一月一日",
+  "en": "New Year's Day",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1261010",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指一月一日這一天；「元旦」指一月一日的早晨。",
+  "examples": [
+   {
+    "text": "元日の朝は、近所の神社まで歩いて行った。",
+    "zh": "元旦早上，我走到附近的神社。"
+   },
+   {
+    "text": "元日は店が閉まっているので、前日に買いだめした。",
+    "zh": "元旦店家都休息，所以我前一天先買好。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-03",
+  "lang": "jp",
+  "word": "元旦",
+  "reading": "がんたん",
+  "romaji": "gantan",
+  "pos": "名詞",
+  "zh": "元旦；一月一日的早晨",
+  "en": "New Year's Day",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1260950",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指一月一日的早晨，現代也常和「元日」混用。",
+  "examples": [
+   {
+    "text": "元旦の空はよく晴れて、遠くの山まで見えた。",
+    "zh": "元旦的天空很晴朗，連遠方的山都看得見。"
+   },
+   {
+    "text": "元旦に届くように、年賀状を早めに出した。",
+    "zh": "為了能在元旦送到，我提早寄了賀年卡。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-04",
+  "lang": "jp",
+  "word": "正月",
+  "reading": "しょうがつ",
+  "romaji": "shougatsu",
+  "pos": "名詞",
+  "zh": "新年；正月（新年頭幾天）",
+  "en": "New Year (esp. first three days)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1377030",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指新年頭幾天，也泛指新年期間；不是農曆一月的正式名稱。",
+  "examples": [
+   {
+    "text": "正月は実家でゆっくり過ごすつもりだ。",
+    "zh": "我打算新年期間在老家好好休息。"
+   },
+   {
+    "text": "正月の間は、商店街の多くが休みになる。",
+    "zh": "新年期間，商店街大多休息。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-05",
+  "lang": "jp",
+  "word": "新年",
+  "reading": "しんねん",
+  "romaji": "shinnen",
+  "pos": "名詞",
+  "zh": "新年",
+  "en": "New Year",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1362290",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "新年のあいさつを書いた手紙を、祖父に送った。",
+    "zh": "我寄了一封寫著新年問候的信給祖父。"
+   },
+   {
+    "text": "新年になって、机の上を全部片づけた。",
+    "zh": "新年到了，我把桌上的東西全部整理了一遍。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-06",
+  "lang": "jp",
+  "word": "年始",
+  "reading": "ねんし",
+  "romaji": "nenshi",
+  "pos": "名詞",
+  "zh": "年初；新年期間",
+  "en": "beginning of the year",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1468730",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指一年的開始，常用於「年始の挨拶」。",
+  "examples": [
+   {
+    "text": "年始のあいさつ回りで、久しぶりにいとこに会った。",
+    "zh": "年初拜訪親戚時，我見到了好久不見的表兄弟。"
+   },
+   {
+    "text": "年始は銀行が休みなので、振り込みは年明けにした。",
+    "zh": "年初銀行休息，所以匯款改到年後。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-07",
+  "lang": "jp",
+  "word": "歳末",
+  "reading": "さいまつ",
+  "romaji": "saimatsu",
+  "pos": "名詞",
+  "zh": "歲末",
+  "en": "year end",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1295010",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指一年將盡的時候；「年末」意思相近。",
+  "examples": [
+   {
+    "text": "歳末の町は、どこも人でいっぱいだった。",
+    "zh": "歲末的街上到處都是人。"
+   },
+   {
+    "text": "歳末の忙しさで、すっかり返事が遅くなった。",
+    "zh": "因為歲末很忙，回覆就拖晚了。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-08",
+  "lang": "jp",
+  "word": "師走",
+  "reading": "しわす",
+  "romaji": "shiwasu",
+  "pos": "名詞",
+  "zh": "十二月；臘月",
+  "en": "twelfth month (esp. of the lunar calendar)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1579500",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "十二月（舊曆）的別稱，現代也常用來指忙碌的十二月。",
+  "examples": [
+   {
+    "text": "師走に入ると、郵便局は年賀状で混み合う。",
+    "zh": "一進入十二月，郵局就因為賀年卡而擁擠。"
+   },
+   {
+    "text": "師走は仕事が立て込んで、休みがほとんどない。",
+    "zh": "十二月工作堆積，幾乎沒有休假。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-09",
+  "lang": "jp",
+  "word": "冬至",
+  "reading": "とうじ",
+  "romaji": "touji",
+  "pos": "名詞",
+  "zh": "冬至",
+  "en": "winter solstice",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1446130",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "一年中白天最短的一天；日本有泡柚子澡的習慣。",
+  "examples": [
+   {
+    "text": "冬至の日は、柚子を入れたお風呂に入る家が多い。",
+    "zh": "冬至那天，很多家庭會泡加了柚子的澡。"
+   },
+   {
+    "text": "冬至を過ぎると、少しずつ昼が長くなる。",
+    "zh": "過了冬至，白天就會慢慢變長。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-10",
+  "lang": "jp",
+  "word": "初詣",
+  "reading": "はつもうで",
+  "romaji": "hatsumoude",
+  "pos": "名詞",
+  "zh": "新年第一次參拜",
+  "en": "first shrine visit of the New Year",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1342720",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "新年第一次到神社或寺院參拜；讀音是 はつもうで。",
+  "examples": [
+   {
+    "text": "初詣は毎年、家族と近くの神社に行く。",
+    "zh": "每年新年參拜，我都和家人去附近的神社。"
+   },
+   {
+    "text": "初詣の帰りに、屋台で甘いものを買った。",
+    "zh": "新年參拜回程，我在攤子買了甜食。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-11",
+  "lang": "jp",
+  "word": "参拝",
+  "reading": "さんぱい",
+  "romaji": "sanpai",
+  "pos": "名詞・可接する",
+  "zh": "參拜（神社、寺院）",
+  "en": "going and worshipping (at a shrine or temple)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1302570",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "到神社或寺院參拜；「参拝する」是サ變動詞。 動詞用法：参拝する／参拝します／参拝して／参拝しない（サ變）。",
+  "examples": [
+   {
+    "text": "本殿の前で、静かに手を合わせて参拝した。",
+    "zh": "我在正殿前靜靜合掌參拜。"
+   },
+   {
+    "text": "参拝の前に、手を洗って口をすすぐ。",
+    "zh": "參拜前要先洗手漱口。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-12",
+  "lang": "jp",
+  "word": "鳥居",
+  "reading": "とりい",
+  "romaji": "torii",
+  "pos": "名詞",
+  "zh": "鳥居",
+  "en": "torii (Shinto shrine archway)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1430280",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "鳥居をくぐると、急に空気が冷たくなった。",
+    "zh": "穿過鳥居之後，空氣突然變冷了。"
+   },
+   {
+    "text": "古い鳥居の柱には、奉納した人の名前が刻まれている。",
+    "zh": "古老鳥居的柱子上刻著奉納者的名字。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-13",
+  "lang": "jp",
+  "word": "境内",
+  "reading": "けいだい",
+  "romaji": "keidai",
+  "pos": "名詞",
+  "zh": "（神社、寺院的）境內",
+  "en": "grounds (esp. of shrines and temples)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1236020",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指神社或寺院範圍內的土地；讀音是 けいだい。",
+  "examples": [
+   {
+    "text": "境内には、屋台がいくつも並んでいた。",
+    "zh": "境內排了好幾個攤子。"
+   },
+   {
+    "text": "境内を掃き清めてから、門を開ける。",
+    "zh": "先把境內打掃乾淨，再開門。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-14",
+  "lang": "jp",
+  "word": "参道",
+  "reading": "さんどう",
+  "romaji": "sandou",
+  "pos": "名詞",
+  "zh": "參道（通往神社的道路）",
+  "en": "road approaching a shrine",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1302540",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "通往神社或寺院的路；讀音是 さんどう。",
+  "examples": [
+   {
+    "text": "参道の両側には、古いお店が並んでいる。",
+    "zh": "參道兩側排著老店。"
+   },
+   {
+    "text": "雪の積もった参道を、ゆっくり歩いてのぼった。",
+    "zh": "我慢慢走在積雪的參道上。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-15",
+  "lang": "jp",
+  "word": "神主",
+  "reading": "かんぬし",
+  "romaji": "kannushi",
+  "pos": "名詞",
+  "zh": "神主（神社的神職）",
+  "en": "Shinto priest",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1364690",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "神社裡主持祭儀的神職；讀音是 かんぬし。",
+  "examples": [
+   {
+    "text": "神主さんが祝詞を読み上げると、境内が静かになった。",
+    "zh": "神主開始誦讀祝詞時，境內安靜下來。"
+   },
+   {
+    "text": "この神社の神主は、代々同じ家の人が務めている。",
+    "zh": "這間神社的神主歷代都由同一家族擔任。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-16",
+  "lang": "jp",
+  "word": "巫女",
+  "reading": "みこ",
+  "romaji": "miko",
+  "pos": "名詞",
+  "zh": "巫女",
+  "en": "miko",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1604450",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "在神社協助祭儀、販售護身符的女性；讀音是 みこ。",
+  "examples": [
+   {
+    "text": "巫女がお守りを丁寧に包んでくれた。",
+    "zh": "巫女仔細地把護身符包好。"
+   },
+   {
+    "text": "正月だけ、巫女の手伝いをする学生もいる。",
+    "zh": "只有新年期間，也有學生來幫忙巫女的工作。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-17",
+  "lang": "jp",
+  "word": "年賀状",
+  "reading": "ねんがじょう",
+  "romaji": "nengajou",
+  "pos": "名詞",
+  "zh": "賀年卡",
+  "en": "New Year's card",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1468250",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "新年寄出的賀卡；日本郵局有「年賀状」的特別投遞。",
+  "examples": [
+   {
+    "text": "年賀状は、印刷してから一言ずつ書き添えた。",
+    "zh": "賀年卡印好之後，我每張都補上一句話。"
+   },
+   {
+    "text": "今年は年賀状を出す人を、少し減らすことにした。",
+    "zh": "今年我決定少寄一些賀年卡。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-18",
+  "lang": "jp",
+  "word": "門松",
+  "reading": "かどまつ",
+  "romaji": "kadomatsu",
+  "pos": "名詞",
+  "zh": "門松（新年的松竹裝飾）",
+  "en": "New Year's pine decoration",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1536210",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "過年時擺在門口的松竹裝飾。",
+  "examples": [
+   {
+    "text": "玄関の前に門松を立てると、正月らしくなる。",
+    "zh": "在玄關前擺上門松，就有過年的樣子了。"
+   },
+   {
+    "text": "門松は、松や竹を組んで作る飾りだ。",
+    "zh": "門松是用松和竹組合成的裝飾。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-19",
+  "lang": "jp",
+  "word": "雑煮",
+  "reading": "ぞうに",
+  "romaji": "zouni",
+  "pos": "名詞",
+  "zh": "雜煮（年糕湯）",
+  "en": "soup containing rice cakes and vegetables (New Year's dish)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1299420",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "新年吃的年糕湯；不同地區的湯底與配料差別很大。",
+  "examples": [
+   {
+    "text": "元旦の朝は、家族で雑煮を食べる。",
+    "zh": "元旦早上，全家人一起吃雜煮。"
+   },
+   {
+    "text": "地方によって、雑煮の味付けはまったく違う。",
+    "zh": "依地區不同，雜煮的調味完全不一樣。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-20",
+  "lang": "jp",
+  "word": "餅",
+  "reading": "もち",
+  "romaji": "mochi",
+  "pos": "名詞",
+  "zh": "麻糬",
+  "en": "mochi",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1535790",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "麻糬；「餅をつく」是搗麻糬。",
+  "examples": [
+   {
+    "text": "焼いた餅に、醤油をつけて食べた。",
+    "zh": "我把烤好的麻糬沾醬油吃。"
+   },
+   {
+    "text": "餅は伸びるので、小さく切ってから皿に盛る。",
+    "zh": "麻糬會拉長，所以先切成小塊再盛盤。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-21",
+  "lang": "jp",
+  "word": "お守り",
+  "reading": "おまもり",
+  "romaji": "omamori",
+  "pos": "名詞",
+  "zh": "護身符",
+  "en": "charm",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1002060",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "神社或寺院授予的護身符；「お守りする」則是「保護」的意思，兩者不同。",
+  "examples": [
+   {
+    "text": "友だちに、交通安全のお守りを渡した。",
+    "zh": "我把交通安全的護身符交給朋友。"
+   },
+   {
+    "text": "お守りは、汚れないように袋に入れて持つ。",
+    "zh": "護身符要裝在袋子裡帶著，免得弄髒。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-22",
+  "lang": "jp",
+  "word": "お年玉",
+  "reading": "おとしだま",
+  "romaji": "otoshidama",
+  "pos": "名詞",
+  "zh": "壓歲錢",
+  "en": "New Year's gift (usu. money given to a child by relatives and visitors)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1270580",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "過年時長輩給孩子的紅包。",
+  "examples": [
+   {
+    "text": "お年玉をもらった子どもは、すぐに数え始めた。",
+    "zh": "拿到壓歲錢的孩子馬上開始數。"
+   },
+   {
+    "text": "お年玉の袋は、毎年同じ店で買っている。",
+    "zh": "壓歲錢的紅包袋，我每年都在同一家店買。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-23",
+  "lang": "jp",
+  "word": "初夢",
+  "reading": "はつゆめ",
+  "romaji": "hatsuyume",
+  "pos": "名詞",
+  "zh": "初夢（新年第一次夢）",
+  "en": "first dream of the New year (believed to foretell one's luck)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1343060",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "新年第一次作的夢，常被用來占卜那一年的運氣。",
+  "examples": [
+   {
+    "text": "初夢に見た山の景色を、妙によく覚えている。",
+    "zh": "初夢裡看到的山景，我記得出奇清楚。"
+   },
+   {
+    "text": "初夢は、その年の運を占うものと言われている。",
+    "zh": "據說初夢可以占卜那一年的運氣。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-24",
+  "lang": "jp",
+  "word": "初売り",
+  "reading": "はつうり",
+  "romaji": "hatsuuri",
+  "pos": "名詞",
+  "zh": "新年首次開賣",
+  "en": "first business conducted by retailers in the New Year",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "2131210",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "店家在新年的第一次開賣，常有福袋與特價。",
+  "examples": [
+   {
+    "text": "デパートの初売りには、朝から長い列ができる。",
+    "zh": "百貨公司新年首賣，一早就排起長長的隊伍。"
+   },
+   {
+    "text": "初売りで、ずっと欲しかった鍋を買った。",
+    "zh": "新年首賣時，我買了一直想要的鍋。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-25",
+  "lang": "jp",
+  "word": "願う",
+  "reading": "ねがう",
+  "romaji": "negau",
+  "pos": "動詞・五段・他動詞",
+  "zh": "祈願；希望",
+  "en": "to desire",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1217950",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "masu": "願います",
+  "masuReading": "ねがいます",
+  "vclass": "1",
+  "vkind": "五段",
+  "vsrc": "JMdict",
+  "usageNote": "祈求、希望；「～をお願いします」是請求的表達。 辭書形：願う；ます形：願います；て形：願って；ない形：願わない。",
+  "examples": [
+   {
+    "text": "正月に、家族の無事を願った。",
+    "zh": "新年時，我祈求家人平安。"
+   },
+   {
+    "text": "どうか無理をしませんようにと、心から願っている。",
+    "zh": "我打從心裡希望你不要太勉強。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-26",
+  "lang": "jp",
+  "word": "過ごす",
+  "reading": "すごす",
+  "romaji": "sugosu",
+  "pos": "動詞・五段・他動詞",
+  "zh": "度過",
+  "en": "to spend (time)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1196000",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "masu": "過ごします",
+  "masuReading": "すごします",
+  "vclass": "1",
+  "vkind": "五段",
+  "vsrc": "JMdict",
+  "usageNote": "度過（時間）；常接「～で過ごす」「～を過ごす」。 辭書形：過ごす；ます形：過ごします；て形：過ごして；ない形：過ごさない。",
+  "examples": [
+   {
+    "text": "年末は、家で静かに過ごすことが多い。",
+    "zh": "年末我大多在家安靜地度過。"
+   },
+   {
+    "text": "初詣のあとは、親戚の家で夕方まで過ごした。",
+    "zh": "新年參拜後，我在親戚家待到傍晚。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-27",
+  "lang": "jp",
+  "word": "訪れる",
+  "reading": "おとずれる",
+  "romaji": "otozureru",
+  "pos": "動詞・一段・他動詞",
+  "zh": "造訪；來臨",
+  "en": "to visit",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1518080",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "masu": "訪れます",
+  "masuReading": "おとずれます",
+  "vclass": "1",
+  "vkind": "一段",
+  "vsrc": "JMdict",
+  "usageNote": "造訪；也可指季節或時刻「來臨」。 辭書形：訪れる；ます形：訪れます；て形：訪れて；ない形：訪れない。",
+  "examples": [
+   {
+    "text": "年末になると、故郷を訪れる人が増える。",
+    "zh": "一到年末，返鄉造訪的人就變多。"
+   },
+   {
+    "text": "静かな夜が訪れて、町の音が消えた。",
+    "zh": "安靜的夜晚來臨，街上的聲音消失了。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-28",
+  "lang": "jp",
+  "word": "鐘",
+  "reading": "かね",
+  "romaji": "kane",
+  "pos": "名詞",
+  "zh": "鐘",
+  "en": "bell (often a large hanging bell)",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1352030",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "指寺廟的大鐘；「鐘をつく」是敲鐘，除夕夜日本寺院會敲一百零八下。",
+  "examples": [
+   {
+    "text": "大晦日の夜、寺の鐘の音が町に響いた。",
+    "zh": "除夕夜，寺廟的鐘聲響遍整個城鎮。"
+   },
+   {
+    "text": "鐘をつく順番を、家族で待っている。",
+    "zh": "我們一家人等著輪流敲鐘。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-29",
+  "lang": "jp",
+  "word": "売り切れる",
+  "reading": "うりきれる",
+  "romaji": "urikireru",
+  "pos": "動詞・一段・自動詞",
+  "zh": "賣完",
+  "en": "to be sold out",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1473880",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "masu": "売り切れます",
+  "masuReading": "うりきれます",
+  "vclass": "1",
+  "vkind": "一段",
+  "vsrc": "JMdict",
+  "usageNote": "賣完；他動詞形是「売り切る」。 辭書形：売り切れる；ます形：売り切れます；て形：売り切れて；ない形：売り切れない。",
+  "examples": [
+   {
+    "text": "人気のお守りは、昼前に売り切れた。",
+    "zh": "人氣護身符在中午前就賣完了。"
+   },
+   {
+    "text": "初売りの目当ての品は、あっという間に売り切れる。",
+    "zh": "新年首賣的目標商品一下子就賣完了。"
+   }
+  ]
+ },
+ {
+  "id": "jpl35-30",
+  "lang": "jp",
+  "word": "挨拶",
+  "reading": "あいさつ",
+  "romaji": "aisatsu",
+  "pos": "名詞・可接する",
+  "zh": "問候；打招呼",
+  "en": "greeting",
+  "contentType": "word",
+  "themeId": "newyear",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1151120",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "問候、打招呼；「挨拶する」是サ變動詞。 動詞用法：挨拶する／挨拶します／挨拶して／挨拶しない（サ變）。",
+  "examples": [
+   {
+    "text": "近所の人に、新年の挨拶をして回った。",
+    "zh": "我到附近鄰居家拜年問候。"
+   },
+   {
+    "text": "挨拶をしてから席に座るのが、この店の習慣だ。",
+    "zh": "先打招呼再入座，是這家店的習慣。"
+   }
+  ]
  }
 ]

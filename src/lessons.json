@@ -5825,5 +5825,116 @@
    }
   ],
   "wordGloss": "en"
+ },
+ {
+  "id": "2026-12-29-jp",
+  "num": 35,
+  "date": "2026-12-29",
+  "lang": "jp",
+  "title": "Japanese Lesson 35: ～ながら",
+  "sections": [
+   {
+    "h": "Grammar: ～ながら",
+    "en": "～ながら joins two actions that the same person does at the same time. Take the ます form, drop ます, and add ながら: 飲みます → 飲みながら, 書きます → 書きながら, します → しながら, 来ます → 来ながら. The ながら clause is the background action; the main clause carries the action you want to emphasize. 音楽を聞きながら勉強します means the studying is the point and the music is the setting.\n\nBoth actions need the same subject. 雨が降りながら、出かけた is wrong because the rain and the speaker are different subjects; say 雨が降っている間に出かけた instead. Lesson 33's ～間／～間に covers that kind of period, and Lesson 34's ～うちに covers acting before a state changes.\n\nながら is about two things happening at once, not one after another. For a sequence use the て form: 朝ごはんを食べて、歯を磨いた. If the second action interrupts or replaces the first, ながら does not fit either.\n\nBecause the main clause carries the emphasis, put the action you want to emphasize there: 音楽を聞きながら宿題をする makes the homework the point, and 宿題をしながら音楽を聞く makes the listening the point.",
+    "zh": "～ながら 表示同一個人同時做兩個動作。做法是把動詞ます形去掉ます，再加上ながら：飲みます→飲みながら、書きます→書きながら、します→しながら、来ます→来ながら。ながら 的子句是附帶的動作，主要動作放在後面；「音楽を聞きながら勉強します」的重點是讀書，聽音樂只是背景。\n\n兩個動作的主語必須相同。「雨が降りながら、出かけた」不通，因為下雨的主語是雨，出門的主語是我；這種情況要說「雨が降っている間に出かけた」。第 33 課的～間／～間に講的是這種期間，第 34 課的～うちに講的是趁狀態還沒改變之前行動。\n\nながら 是同時進行，不是先後順序。先後順序要用て形：「朝ごはんを食べて、歯を磨いた」。如果後面的動作是打斷或取代前面的動作，也不能用ながら。\n\n因為重點在主要子句，比較長或比較重要的動作放後面：「音楽を聞きながら宿題をする」很自然；反過來說成「宿題をしながら音楽を聞く」，聽起來就變成聽音樂才是重點。"
+   },
+   {
+    "h": "Review words 複習單字",
+    "en": "Six words from earlier lessons that fit this week's topic: 年末, 神社, 参る, 祈る, 飾る, 迎える. Tap a word to open its card and its examples.",
+    "zh": "六個配合本週主題的複習單字：年末、神社、参る、祈る、飾る、迎える。點單字可以打開卡片和例句。"
+   },
+   {
+    "h": "30 new words · 年末と新年の支度",
+    "en": "Thirty new words for the year end and New Year preparations, each with two original examples and a Traditional Chinese translation. Read the grammar first, then the words, then try the exercises.",
+    "zh": "年末與新年準備的 30 個新詞，每個詞附兩句原創例句與繁中譯文。建議先讀文法，再看單字，最後做練習。"
+   },
+   {
+    "h": "Learn more 參考資料",
+    "en": "Grammar: JLPTsensei on ながら (simultaneous actions) and Tofugu on ながら, which also covers the contrastive use that this lesson does not teach.\nhttps://jlptsensei.com/learn-japanese-grammar/ながら-nagara-meaning/\nhttps://www.tofugu.com/japanese-grammar/nagara/\nDictionary data: JMdict common-only pack (2026-12-21), CC BY-SA 4.0.\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755\nhttps://www.edrdg.org/edrdg/licence.html",
+    "zh": "文法參考：JLPTsensei 的ながら 說明（同時進行），以及 Tofugu 的ながら 頁面（該頁也講本課未教的讓步用法）。字典資料：JMdict（CC BY-SA 4.0）。"
+   }
+  ],
+  "words": [
+   "jpl33-28",
+   "jp-781",
+   "jp-1093",
+   "jp-1097",
+   "jp-983",
+   "jp-906",
+   "jpl35-01",
+   "jpl35-02",
+   "jpl35-03",
+   "jpl35-04",
+   "jpl35-05",
+   "jpl35-06",
+   "jpl35-07",
+   "jpl35-08",
+   "jpl35-09",
+   "jpl35-10",
+   "jpl35-11",
+   "jpl35-12",
+   "jpl35-13",
+   "jpl35-14",
+   "jpl35-15",
+   "jpl35-16",
+   "jpl35-17",
+   "jpl35-18",
+   "jpl35-19",
+   "jpl35-20",
+   "jpl35-21",
+   "jpl35-22",
+   "jpl35-23",
+   "jpl35-24",
+   "jpl35-25",
+   "jpl35-26",
+   "jpl35-27",
+   "jpl35-28",
+   "jpl35-29",
+   "jpl35-30"
+  ],
+  "grammar": [
+   {
+    "point": "～ながら：同一個人同時做兩個動作",
+    "note": "動詞ます形去ます＋ながら。ながら 的子句是背景動作，主要動作在後面。主語必須相同；先後順序要用て形，不能用ながら。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "選 ながら 或 て：音楽を聞き＿＿＿宿題をする。",
+    "a": "ながら。音楽を聞きながら宿題をする。（一邊聽音樂一邊寫作業。）兩個動作同時進行，所以用 ながら。"
+   },
+   {
+    "q": "選 ながら 或 て：朝ごはんを食べ＿＿＿、歯を磨いた。",
+    "a": "て。朝ごはんを食べて、歯を磨いた。（吃完早餐後刷了牙。）這是先後順序，不是同時，所以不能用 ながら。"
+   },
+   {
+    "q": "填入正確形式：彼は働き＿＿＿、大学に通っている。",
+    "a": "ながら。彼は働きながら大学に通っている。（他一邊工作一邊上大學。）"
+   },
+   {
+    "q": "合併成一句：コーヒーを飲む。／本を読む。",
+    "a": "コーヒーを飲みながら本を読む。（一邊喝咖啡一邊看書。）主要動作「看書」放後面。"
+   },
+   {
+    "q": "改寫：テレビを見ている。同時にストレッチをしている。",
+    "a": "テレビを見ながらストレッチをしている。（一邊看電視一邊做伸展。）"
+   },
+   {
+    "q": "為什麼「雨が降りながら、出かけた。」不自然？",
+    "a": "因為 ながら 要求前後兩個動作的主語相同；「雨が降る」的主語是雨，「出かけた」的主語是我。要說「雨が降っている間に出かけた」。"
+   },
+   {
+    "q": "翻譯：歩きながらスマホを見るのは危ない。",
+    "a": "一邊走路一邊看手機很危險。"
+   },
+   {
+    "q": "填空：母は電話で話し＿＿＿、夕飯を作っている。",
+    "a": "ながら（背景動作是講電話，主要動作是做晚飯；話します→話しながら）"
+   },
+   {
+    "q": "用 ながら 寫一句你自己同時做的兩件事。",
+    "a": "範例：私は音楽を聞きながら料理を作る。（我一邊聽音樂一邊做菜。）"
+   }
+  ]
  }
 ]
