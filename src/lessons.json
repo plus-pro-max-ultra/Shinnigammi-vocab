@@ -5936,5 +5936,80 @@
     "a": "範例：私は音楽を聞きながら料理を作る。（我一邊聽音樂一邊做菜。）"
    }
   ]
+ },
+ {
+  "id": "2026-12-30-de",
+  "lang": "de",
+  "num": 35,
+  "date": "2026-12-30",
+  "title": "German Lesson 35: Relative clauses with prepositions",
+  "sections": [
+   {
+    "h": "Grammar: Relative clauses with prepositions",
+    "en": "Lessons 33 and 34 used a relative pronoun on its own: der Kollege, der mich kennt, and der Kollege, den ich kenne. Many verbs, though, need a preposition: warten auf, sprechen von, arbeiten mit, wohnen in. When the relative clause needs that preposition, the preposition moves in front of the relative pronoun and the two stay together: Der Kollege, mit dem ich arbeite, kommt aus Hamburg.\n\nThe preposition decides the case of the pronoun, not the noun before it. The gender and number still come from the noun in the main clause, but the case follows the preposition. This lesson stays with prepositions that take the dative: mit, bei, nach, von, zu, aus, seit, gegenüber.\n\nMasculine: Der Kollege, mit dem ich jeden Tag arbeite, kommt aus Hamburg. (The colleague I work with every day comes from Hamburg.) Kollege is masculine singular and mit takes the dative, so dem.\n\nFeminine: Die Wohnung, in der wir seit drei Jahren wohnen, ist ziemlich klein. (The flat we have lived in for three years is rather small.) Wohnung is feminine and in, as a place, takes the dative, so der.\n\nNeuter: Das Café, von dem alle schwärmen, hat montags geschlossen. (The café everyone raves about is closed on Mondays.) Café is neuter, so von dem, which is usually shortened to vom.\n\nPlural: Die Freunde, bei denen wir übernachten, haben einen Hund. (The friends we are staying with have a dog.) The plural dative form is denen.\n\nA preposition that takes the accusative keeps the accusative, and that is the point of the rule: Das Buch, über das alle reden, habe ich nicht gelesen. (I have not read the book everyone is talking about.) Über takes the accusative, so das, not dem. Learn the preposition together with its case and the pronoun follows.\n\nWord order and commas do not change. The relative clause follows its noun, opens with the preposition plus pronoun, puts the conjugated verb last, and carries a comma on each side. If the relative clause is inside the main clause, both commas stay: Die Wohnung, in der wir wohnen, ist klein.",
+    "zh": "本課用英文講解，請點上方 EN 或中英。"
+   },
+   {
+    "h": "Textbook review",
+    "en": "Review eight words from Lektion 5: everyday student life, from the flat to the library. Tap a word to open its card.",
+    "zh": ""
+   },
+   {
+    "h": "Learn more",
+    "en": "Deutsche Welle explains how the preposition moves in front of the relative pronoun and decides its case. IDS grammis gives the comma rule for subordinate clauses (§73).\nhttps://learngerman.dw.com/en/relative-clauses-with-prepositions/l-60870546/gr-61465673\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203",
+    "zh": ""
+   }
+  ],
+  "words": [
+   "de-616",
+   "de-618",
+   "de-619",
+   "de-621",
+   "de-615",
+   "de-613",
+   "de-614",
+   "de-612"
+  ],
+  "grammar": [
+   {
+    "point": "Relative pronouns with a preposition: mit dem / in der / von dem / bei denen",
+    "note": "The preposition comes first and stays next to the pronoun. Gender and number come from the noun in the main clause; the case comes from the preposition. With dative prepositions: dem, der, dem, denen. Keep the verb at the end and a comma on each side."
+   }
+  ],
+  "practice": [
+   {
+    "q": "Choose the relative pronoun (dem, der or denen): Der Kollege, mit ___ ich das Projekt bespreche, ist heute krank.",
+    "a": "Der Kollege, mit dem ich das Projekt bespreche, ist heute krank. Kollege is masculine singular and mit takes the dative, so dem."
+   },
+   {
+    "q": "Choose the relative pronoun (dem, der or denen): Die Bibliothek, in ___ ich meistens lerne, schließt um acht.",
+    "a": "Die Bibliothek, in der ich meistens lerne, schließt um acht. Bibliothek is feminine, and in as a place takes the dative, so der."
+   },
+   {
+    "q": "Choose the relative pronoun (dem, der or denen): Das Café, von ___ Marie immer spricht, liegt am Markt.",
+    "a": "Das Café, von dem Marie immer spricht, liegt am Markt. Café is neuter, so von dem, usually shortened to vom."
+   },
+   {
+    "q": "Choose the relative pronoun (dem, der or denen): Die Nachbarn, bei ___ wir Kaffee trinken, sind verreist.",
+    "a": "Die Nachbarn, bei denen wir Kaffee trinken, sind verreist. Nachbarn is plural, and the plural dative form is denen."
+   },
+   {
+    "q": "Put the relative clause in order: Die Mensa, [wir / in / essen / der], ist heute voll.",
+    "a": "Die Mensa, in der wir essen, ist heute voll. Start with the preposition, then the pronoun, and put the conjugated verb last."
+   },
+   {
+    "q": "Add the two commas: Der Freund mit dem ich früher zur Uni gefahren bin wohnt jetzt in Berlin.",
+    "a": "Der Freund, mit dem ich früher zur Uni gefahren bin, wohnt jetzt in Berlin. One comma before the relative clause and one after it."
+   },
+   {
+    "q": "Choose the preposition with its pronoun: Das Buch, ___ alle reden, habe ich nicht gelesen.",
+    "a": "Das Buch, über das alle reden, habe ich nicht gelesen. Über takes the accusative, so das, not dem. The preposition decides the case."
+   },
+   {
+    "q": "Find and fix the mistake: Die Frau, mit dem ich gesprochen habe, arbeitet in der Bibliothek.",
+    "a": "Die Frau, mit der ich gesprochen habe, arbeitet in der Bibliothek. Frau is feminine, so the dative pronoun is der."
+   }
+  ],
+  "wordGloss": "en"
  }
 ]
