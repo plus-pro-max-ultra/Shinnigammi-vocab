@@ -92271,5 +92271,804 @@
     "zh": "先打招呼再入座，是這家店的習慣。"
    }
   ]
+ },
+ {
+  "id": "jpl36-01",
+  "lang": "jp",
+  "word": "寒さ",
+  "reading": "さむさ",
+  "romaji": "samusa",
+  "pos": "名詞",
+  "zh": "寒冷",
+  "en": "coldness",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1210390",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "今朝の寒さで、水道の水がとても冷たかった。",
+    "zh": "今早很冷，自來水冰得刺骨。"
+   },
+   {
+    "text": "寒さがゆるんだ日に、洗濯物をまとめて干した。",
+    "zh": "天氣回暖那天，我把衣服一次曬完。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-02",
+  "lang": "jp",
+  "word": "悪寒",
+  "reading": "おかん",
+  "romaji": "okan",
+  "pos": "名詞",
+  "zh": "發冷、寒顫",
+  "en": "chill; shakes",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1151510",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "熱はないのに悪寒がして、厚い毛布をかけた。",
+    "zh": "明明沒發燒卻一直發冷，我蓋上厚毛毯。"
+   },
+   {
+    "text": "悪寒が止まらないときは、早めに病院へ行ったほうがいい。",
+    "zh": "發冷停不下來時，最好早點去醫院。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-03",
+  "lang": "jp",
+  "word": "寒冷",
+  "reading": "かんれい",
+  "romaji": "kanrei",
+  "pos": "名詞",
+  "zh": "寒冷",
+  "en": "cold; coldness",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1210560",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "寒冷な地方では、窓が二重になっている家が多い。",
+    "zh": "寒冷地區很多房子的窗戶是雙層的。"
+   },
+   {
+    "text": "この工場は寒冷地でも動くように作られている。",
+    "zh": "這座工廠設計成在寒冷地區也能運轉。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-04",
+  "lang": "jp",
+  "word": "極寒",
+  "reading": "ごっかん",
+  "romaji": "gokkan",
+  "pos": "名詞",
+  "zh": "極寒",
+  "en": "extreme cold; intense cold",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1240280",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "極寒の朝は、車のエンジンがなかなかかからない。",
+    "zh": "極冷的早晨，車子引擎很難發動。"
+   },
+   {
+    "text": "極寒の土地で育った野菜は甘いと聞いた。",
+    "zh": "聽說在極寒土地生長的蔬菜比較甜。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-05",
+  "lang": "jp",
+  "word": "寒中",
+  "reading": "かんちゅう",
+  "romaji": "kanchuu",
+  "pos": "名詞",
+  "zh": "寒冬期間",
+  "en": "mid-winter; cold season",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1210500",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "寒中は、水仕事のあと手がかじかむ。",
+    "zh": "寒冬期間，碰過水之後手會凍僵。"
+   },
+   {
+    "text": "寒中見舞いを出す時期を、毎年カレンダーで確かめる。",
+    "zh": "我每年都看日曆確認寄寒冬問候卡的時機。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-06",
+  "lang": "jp",
+  "word": "温もり",
+  "reading": "ぬくもり",
+  "romaji": "nukumori",
+  "pos": "名詞",
+  "zh": "溫暖",
+  "en": "warmth",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1183330",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "湯飲みの温もりが、指先にゆっくり伝わってきた。",
+    "zh": "茶杯的溫度慢慢傳到指尖。"
+   },
+   {
+    "text": "家族の温もりを感じて、少し泣きそうになった。",
+    "zh": "感受到家人的溫暖，我差點哭出來。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-07",
+  "lang": "jp",
+  "word": "温暖",
+  "reading": "おんだん",
+  "romaji": "ondan",
+  "pos": "名詞",
+  "zh": "溫暖（氣候）",
+  "en": "warm; mild",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1183480",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "温暖な地域では、冬でも霜が降りない。",
+    "zh": "溫暖地區冬天也不會下霜。"
+   },
+   {
+    "text": "この辺りは温暖で、雪はほとんど積もらない。",
+    "zh": "這一帶氣候溫暖，雪幾乎積不起來。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-08",
+  "lang": "jp",
+  "word": "加熱",
+  "reading": "かねつ",
+  "romaji": "kanetsu",
+  "pos": "名詞",
+  "zh": "加熱",
+  "en": "heating; application of heat",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1190470",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：加熱する／加熱します／加熱して／加熱しない（サ變）。",
+  "examples": [
+   {
+    "text": "加熱が足りないと、中まで火が通らない。",
+    "zh": "加熱不夠的話，裡面不會熟透。"
+   },
+   {
+    "text": "残り物はよく加熱してから食べてください。",
+    "zh": "剩菜請充分加熱後再吃。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-09",
+  "lang": "jp",
+  "word": "こたつ",
+  "reading": "こたつ",
+  "romaji": "kotatsu",
+  "pos": "名詞",
+  "zh": "暖桌",
+  "en": "kotatsu; table over an electric heater, with a hanging quilt to retain heat (orig. over a charcoal brazier in a floor well)",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1194360",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "こたつに入ると、どうしても動きたくなくなる。",
+    "zh": "一鑽進暖桌，就完全不想動了。"
+   },
+   {
+    "text": "こたつの上にはみかんが山ほどあった。",
+    "zh": "暖桌上堆了滿山的橘子。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-10",
+  "lang": "jp",
+  "word": "保温",
+  "reading": "ほおん",
+  "romaji": "hoon",
+  "pos": "名詞",
+  "zh": "保溫",
+  "en": "retaining warmth; keeping heat in",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1513310",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：保温する／保温します／保温して／保温しない（サ變）。",
+  "examples": [
+   {
+    "text": "水筒の保温が効いて、昼でもお茶が温かい。",
+    "zh": "水壺保溫效果好，中午茶還是溫的。"
+   },
+   {
+    "text": "鍋にふたをして、しばらく保温しておいた。",
+    "zh": "蓋上鍋蓋，讓它保溫了一會兒。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-11",
+  "lang": "jp",
+  "word": "体温",
+  "reading": "たいおん",
+  "romaji": "taion",
+  "pos": "名詞",
+  "zh": "體溫",
+  "en": "body temperature",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1409250",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "毎朝、体温を測ってから出かける。",
+    "zh": "我每天早上量完體溫才出門。"
+   },
+   {
+    "text": "体温が平熱より一度高い。",
+    "zh": "體溫比正常高一度。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-12",
+  "lang": "jp",
+  "word": "うがい",
+  "reading": "うがい",
+  "romaji": "ugai",
+  "pos": "名詞",
+  "zh": "漱口",
+  "en": "gargling; rinsing one's mouth",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1577660",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：うがいする／うがいします／うがいして／うがいしない（サ變）。",
+  "examples": [
+   {
+    "text": "帰宅してすぐ、ぬるま湯でうがいをした。",
+    "zh": "一回到家，我就用溫水漱了口。"
+   },
+   {
+    "text": "うがい薬を薄めてから使う。",
+    "zh": "把漱口藥水稀釋後再使用。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-13",
+  "lang": "jp",
+  "word": "生姜",
+  "reading": "しょうが",
+  "romaji": "shouga",
+  "pos": "名詞",
+  "zh": "薑",
+  "en": "ginger (Zingiber officinale)",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1379620",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "生姜をすりおろして、スープに入れた。",
+    "zh": "我把薑磨碎加進湯裡。"
+   },
+   {
+    "text": "生姜は体を温めるので、冬によく使う。",
+    "zh": "薑能讓身體暖和，冬天常用。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-14",
+  "lang": "jp",
+  "word": "柚子",
+  "reading": "ゆず",
+  "romaji": "yuzu",
+  "pos": "名詞",
+  "zh": "柚子",
+  "en": "yuzu (Citrus ichangensis x C. reticulata)",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1605750",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "風呂に柚子を入れると、いい香りがする。",
+    "zh": "在浴缸裡放柚子，香氣很好。"
+   },
+   {
+    "text": "柚子の皮を薄く切って、料理に散らした。",
+    "zh": "我把柚子皮切薄撒在菜上。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-15",
+  "lang": "jp",
+  "word": "凍える",
+  "reading": "こごえる",
+  "romaji": "kogoeru",
+  "pos": "動詞",
+  "zh": "凍僵",
+  "en": "to freeze (of one's body); to be frozen",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1446180",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "masu": "凍えます",
+  "masuReading": "こごえます",
+  "vclass": "2",
+  "vkind": "一段",
+  "vsrc": "JMdict",
+  "examples": [
+   {
+    "text": "手が凍えて、ボタンが押せなかった。",
+    "zh": "手凍僵了，按不下按鈕。"
+   },
+   {
+    "text": "バスを待つ間、体が凍えるほど寒かった。",
+    "zh": "等公車的時候，冷到身體都凍僵了。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-16",
+  "lang": "jp",
+  "word": "寝冷え",
+  "reading": "ねびえ",
+  "romaji": "nebie",
+  "pos": "名詞",
+  "zh": "睡覺著涼",
+  "en": "indisposition (e.g. a cold) caused by getting chilled while sleeping",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1611120",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：寝冷えする／寝冷えします／寝冷えして／寝冷えしない（サ變）。",
+  "examples": [
+   {
+    "text": "薄い布団で寝て、寝冷えしてしまった。",
+    "zh": "蓋薄被子睡，結果著涼了。"
+   },
+   {
+    "text": "寝冷えをしないように、靴下をはいて寝る。",
+    "zh": "為了不著涼，我穿襪子睡。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-17",
+  "lang": "jp",
+  "word": "冷え性",
+  "reading": "ひえしょう",
+  "romaji": "hieshou",
+  "pos": "名詞",
+  "zh": "怕冷體質",
+  "en": "sensitivity to cold; poor circulation",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1556660",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "冷え性なので、夏でも靴下をはいている。",
+    "zh": "我是怕冷體質，夏天也穿襪子。"
+   },
+   {
+    "text": "冷え性がひどくて、冬は足元を温める工夫をしている。",
+    "zh": "我手腳冰冷很嚴重，冬天會想辦法讓腳保暖。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-18",
+  "lang": "jp",
+  "word": "潤う",
+  "reading": "うるおう",
+  "romaji": "uruou",
+  "pos": "動詞",
+  "zh": "滋潤",
+  "en": "to become moist; to be moistened",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1341790",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "masu": "潤います",
+  "masuReading": "うるおいます",
+  "vclass": "1",
+  "vkind": "五段",
+  "vsrc": "JMdict",
+  "examples": [
+   {
+    "text": "加湿器をつけると、肌が潤う。",
+    "zh": "開加濕器，皮膚就滋潤了。"
+   },
+   {
+    "text": "雨のあとは、庭の土が潤っている。",
+    "zh": "雨後庭院的土是濕潤的。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-19",
+  "lang": "jp",
+  "word": "温かい",
+  "reading": "あたたかい",
+  "romaji": "atatakai",
+  "pos": "形容詞",
+  "zh": "溫暖的",
+  "en": "warm; mild",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1586420",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "温かい部屋に入ると、ほっとする。",
+    "zh": "走進溫暖的房間，就鬆了一口氣。"
+   },
+   {
+    "text": "温かいお茶を一杯どうぞ。",
+    "zh": "請喝一杯溫茶。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-20",
+  "lang": "jp",
+  "word": "マスク",
+  "reading": "ますく",
+  "romaji": "masuku",
+  "pos": "名詞",
+  "zh": "口罩",
+  "en": "(face) mask",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1127870",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "人が多い場所では、マスクをしている。",
+    "zh": "人多的地方我會戴口罩。"
+   },
+   {
+    "text": "マスクをすると、めがねが曇る。",
+    "zh": "戴口罩眼鏡會起霧。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-21",
+  "lang": "jp",
+  "word": "安静",
+  "reading": "あんせい",
+  "romaji": "ansei",
+  "pos": "名詞",
+  "zh": "靜養",
+  "en": "rest; quiet",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1153910",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "医者に三日は安静にするように言われた。",
+    "zh": "醫生說要靜養三天。"
+   },
+   {
+    "text": "熱が下がっても、しばらくは安静にしていたほうがいい。",
+    "zh": "就算退燒了，最好還是靜養一陣子。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-22",
+  "lang": "jp",
+  "word": "安眠",
+  "reading": "あんみん",
+  "romaji": "anmin",
+  "pos": "名詞",
+  "zh": "安眠",
+  "en": "sound sleep; good sleep",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1154270",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：安眠する／安眠します／安眠して／安眠しない（サ變）。",
+  "examples": [
+   {
+    "text": "寝る前にスマホを見ないほうが、安眠できる。",
+    "zh": "睡前不看手機比較能安穩入睡。"
+   },
+   {
+    "text": "昨夜はよく眠れず、安眠できなかった。",
+    "zh": "昨晚睡不好，沒能安眠。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-23",
+  "lang": "jp",
+  "word": "休養",
+  "reading": "きゅうよう",
+  "romaji": "kyuuyou",
+  "pos": "名詞",
+  "zh": "休養",
+  "en": "rest; relaxation",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1228100",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：休養する／休養します／休養して／休養しない（サ變）。",
+  "examples": [
+   {
+    "text": "忙しい時期が終わるまで、休養を取る時間がない。",
+    "zh": "在忙碌期結束前，沒有休養的時間。"
+   },
+   {
+    "text": "医者は二週間の休養が必要だと言った。",
+    "zh": "醫生說需要休養兩週。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-24",
+  "lang": "jp",
+  "word": "休息",
+  "reading": "きゅうそく",
+  "romaji": "kyuusoku",
+  "pos": "名詞",
+  "zh": "休息",
+  "en": "rest; relief",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1227940",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：休息する／休息します／休息して／休息しない（サ變）。",
+  "examples": [
+   {
+    "text": "作業の合間に、十分ほど休息を取った。",
+    "zh": "工作中間休息了十分鐘左右。"
+   },
+   {
+    "text": "休息が足りないと、集中力が続かない。",
+    "zh": "休息不夠就無法維持專注。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-25",
+  "lang": "jp",
+  "word": "回復",
+  "reading": "かいふく",
+  "romaji": "kaifuku",
+  "pos": "名詞",
+  "zh": "恢復",
+  "en": "restoration; recovery",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1199720",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：回復する／回復します／回復して／回復しない（サ變）。",
+  "examples": [
+   {
+    "text": "ゆっくり寝たら、体調が回復した。",
+    "zh": "好好睡一覺之後，身體狀況恢復了。"
+   },
+   {
+    "text": "けがの回復には、思ったより時間がかかった。",
+    "zh": "傷勢恢復比想像中花了更久。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-26",
+  "lang": "jp",
+  "word": "解熱",
+  "reading": "げねつ",
+  "romaji": "genetsu",
+  "pos": "名詞",
+  "zh": "退燒",
+  "en": "lowering a fever; alleviation of fever",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1199220",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "usageNote": "動詞用法：解熱する／解熱します／解熱して／解熱しない（サ變）。",
+  "examples": [
+   {
+    "text": "解熱の薬を飲んで、しばらく横になった。",
+    "zh": "吃了退燒藥，躺了一會兒。"
+   },
+   {
+    "text": "解熱しても、半日は様子を見たほうがいい。",
+    "zh": "就算退燒了，最好還是觀察半天。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-27",
+  "lang": "jp",
+  "word": "急病",
+  "reading": "きゅうびょう",
+  "romaji": "kyuubyou",
+  "pos": "名詞",
+  "zh": "急病",
+  "en": "sudden illness",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1228950",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "急病で予定を全部取り消した。",
+    "zh": "因為急病，我把所有行程都取消了。"
+   },
+   {
+    "text": "急病のときは、一人で運転しないように。",
+    "zh": "急病時不要自己開車。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-28",
+  "lang": "jp",
+  "word": "急性",
+  "reading": "きゅうせい",
+  "romaji": "kyuusei",
+  "pos": "名詞",
+  "zh": "急性",
+  "en": "acute (illness)",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1228820",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "急性の胃腸炎で、一日入院した。",
+    "zh": "因為急性腸胃炎住院一天。"
+   },
+   {
+    "text": "急性の痛みは、がまんせずに病院へ。",
+    "zh": "急性的疼痛不要忍，去醫院。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-29",
+  "lang": "jp",
+  "word": "花粉症",
+  "reading": "かふんしょう",
+  "romaji": "kafunshou",
+  "pos": "名詞",
+  "zh": "花粉症",
+  "en": "hay fever; pollinosis (allergy to pollen)",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1194900",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "春になると花粉症がひどくなる。",
+    "zh": "一到春天花粉症就變嚴重。"
+   },
+   {
+    "text": "花粉症のせいで、外に出るのがつらい。",
+    "zh": "因為花粉症，外出很痛苦。"
+   }
+  ]
+ },
+ {
+  "id": "jpl36-30",
+  "lang": "jp",
+  "word": "漢方薬",
+  "reading": "かんぽうやく",
+  "romaji": "kanpouyaku",
+  "pos": "名詞",
+  "zh": "中藥",
+  "en": "Chinese herbal medicine",
+  "contentType": "word",
+  "themeId": "wintercare",
+  "sourceUrl": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+  "dictionary": "JMdict",
+  "dictionaryId": "1213240",
+  "dictionaryLicense": "CC BY-SA 4.0",
+  "examples": [
+   {
+    "text": "風邪には漢方薬が合うという人もいる。",
+    "zh": "也有人說中藥適合治感冒。"
+   },
+   {
+    "text": "漢方薬は味が苦手だが、よく効く。",
+    "zh": "我不太喜歡中藥的味道，但它很有效。"
+   }
+  ]
  }
 ]

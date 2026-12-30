@@ -6011,5 +6011,114 @@
    }
   ],
   "wordGloss": "en"
+ },
+ {
+  "id": "2026-12-31-jp",
+  "num": 36,
+  "date": "2026-12-31",
+  "lang": "jp",
+  "title": "Japanese Lesson 36: ～ておく and ～てしまう",
+  "sections": [
+   {
+    "h": "Grammar: ～ておく and ～てしまう",
+    "en": "Both forms take the て form of a verb, and both say something about how an action relates to time. They are easy to mix up because both can translate as a plain past tense in English.\n\n～ておく means doing something ahead of time, so that a later moment is easier: 明日の朝は忙しいので、今夜のうちに荷物をまとめておく。 (Tomorrow morning is busy, so I will pack tonight.) The action is done now for a future purpose. With おきます in the polite form: 先に予約しておきます。 (I will book it in advance.)\n\n～てしまう means doing something completely, to the end: ケーキを全部食べてしまった。 (I ate the whole cake.) It often adds a tone of regret or of something unintended: 電車の中で寝てしまって、駅を乗り過ごした。 (I fell asleep on the train and missed my stop.) In speech it shortens to ～ちゃう and ～じゃう: 忘れちゃった。 (I forgot.)\n\nThe contrast is the point of the lesson. 窓を開けておく is leaving the window open on purpose for later; 窓を開けてしまう is opening it completely, or opening it when you should not have. Time words help: ～ておく usually pairs with 前もって, あらかじめ, ～のうちに, and ～てしまう with もう, 全部, つい.\n\nBoth are regular て forms plus おく or しまう, so they follow the usual て form rules: 飲む → 飲んでおく, 書く → 書いておく, 食べる → 食べておく, する → しておく, 来る → 来ておく. Keep the tense on おく and しまう, not on the main verb: 準備しておいた, 忘れてしまった.",
+    "zh": "～ておく 和 ～てしまう 都接動詞的て形，兩者都在說明動作和時間的關係，所以容易混淆，因為在英文裡都可能翻成單純的過去式。\n\n～ておく 表示事先做好某件事，讓之後更方便：明日の朝は忙しいので、今夜のうちに荷物をまとめておく。（明天早上很忙，所以今晚先把行李整理好。）動作是現在做的，目的是為了之後。禮貌形用 おきます：先に予約しておきます。（我先預約好。）\n\n～てしまう 表示把動作做到完：ケーキを全部食べてしまった。（我把蛋糕全吃完了。）也常帶有後悔或不是故意的語氣：電車の中で寝てしまって、駅を乗り過ごした。（我在電車上睡著，坐過站了。）口語會縮成 ～ちゃう、～じゃう：忘れちゃった。（我忘了。）\n\n兩者的對比就是本課重點。窓を開けておく 是刻意先開著窗，為之後打算；窓を開けてしまう 是把窗戶打開了，或帶有「不該開卻開了」的語氣。時間詞可以幫忙判斷：～ておく 常和 前もって、あらかじめ、～のうちに 一起用；～てしまう 常和 もう、全部、つい 一起用。\n\n兩者都是「て形＋おく／しまう」，所以照一般て形的規則變化：飲む → 飲んでおく、書く → 書いておく、食べる → 食べておく、する → しておく、来る → 来ておく。時態放在 おく 和 しまう 上，不是放在主要動詞上：準備しておいた、忘れてしまった。"
+   },
+   {
+    "h": "Textbook review",
+    "en": "Review six words from earlier lessons: 冬, 湯, 湿度, 換気, 味噌汁 and 風呂. Tap a word to open its card.",
+    "zh": "複習先前課程的六個詞：冬、湯、湿度、換気、味噌汁、風呂。點單字可以開啟字卡。"
+   },
+   {
+    "h": "Learn more",
+    "en": "JLPTsensei explains ておく as doing something in advance and てしまう as doing something by accident or to the end, including the ちゃう contraction. Dictionary senses come from the JMdict common-only pack (2026-12-21, CC BY-SA 4.0).\nhttps://jlptsensei.com/learn-japanese-grammar/ておく-te-oku-meaning/\nhttps://jlptsensei.com/learn-japanese-grammar/てしまう-te-shimau-meaning/\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755\nhttps://www.edrdg.org/edrdg/licence.html",
+    "zh": "JLPTsensei 說明「～ておく」是事先做好某事，「～てしまう」是不小心做了或做到完，也包含「～ちゃう」的縮約。字典釋義取自 JMdict common-only 套件（2026-12-21，CC BY-SA 4.0）。\nhttps://jlptsensei.com/learn-japanese-grammar/ておく-te-oku-meaning/\nhttps://jlptsensei.com/learn-japanese-grammar/てしまう-te-shimau-meaning/\nhttps://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755\nhttps://www.edrdg.org/edrdg/licence.html"
+   }
+  ],
+  "words": [
+   "jp-124",
+   "jp-1015",
+   "jpl20-01",
+   "jpl34-11",
+   "jpl11-14",
+   "jp-159",
+   "jpl36-01",
+   "jpl36-02",
+   "jpl36-03",
+   "jpl36-04",
+   "jpl36-05",
+   "jpl36-06",
+   "jpl36-07",
+   "jpl36-08",
+   "jpl36-09",
+   "jpl36-10",
+   "jpl36-11",
+   "jpl36-12",
+   "jpl36-13",
+   "jpl36-14",
+   "jpl36-15",
+   "jpl36-16",
+   "jpl36-17",
+   "jpl36-18",
+   "jpl36-19",
+   "jpl36-20",
+   "jpl36-21",
+   "jpl36-22",
+   "jpl36-23",
+   "jpl36-24",
+   "jpl36-25",
+   "jpl36-26",
+   "jpl36-27",
+   "jpl36-28",
+   "jpl36-29",
+   "jpl36-30"
+  ],
+  "grammar": [
+   {
+    "point": "～ておく（事先做好準備）與 ～てしまう（做完、不小心做了）",
+    "en": "Both forms take the て form of a verb, and both say something about how an action relates to time. They are easy to mix up because both can translate as a plain past tense in English.\n\n～ておく means doing something ahead of time, so that a later moment is easier: 明日の朝は忙しいので、今夜のうちに荷物をまとめておく。 (Tomorrow morning is busy, so I will pack tonight.) The action is done now for a future purpose. With おきます in the polite form: 先に予約しておきます。 (I will book it in advance.)\n\n～てしまう means doing something completely, to the end: ケーキを全部食べてしまった。 (I ate the whole cake.) It often adds a tone of regret or of something unintended: 電車の中で寝てしまって、駅を乗り過ごした。 (I fell asleep on the train and missed my stop.) In speech it shortens to ～ちゃう and ～じゃう: 忘れちゃった。 (I forgot.)\n\nThe contrast is the point of the lesson. 窓を開けておく is leaving the window open on purpose for later; 窓を開けてしまう is opening it completely, or opening it when you should not have. Time words help: ～ておく usually pairs with 前もって, あらかじめ, ～のうちに, and ～てしまう with もう, 全部, つい.\n\nBoth are regular て forms plus おく or しまう, so they follow the usual て form rules: 飲む → 飲んでおく, 書く → 書いておく, 食べる → 食べておく, する → しておく, 来る → 来ておく. Keep the tense on おく and しまう, not on the main verb: 準備しておいた, 忘れてしまった.",
+    "zh": "～ておく 表示為了之後方便而事先做好某件事，常和「前もって」「～のうちに」一起用；～てしまう 表示把動作做完，也常用來表達不小心或後悔，口語縮成 ～ちゃう、～じゃう。兩者都接動詞て形，時態放在おく、しまう 上。",
+    "note": "兩者都接動詞て形：～ておく 表示為了之後方便而事先做好，常和 前もって、～のうちに 一起用；～てしまう 表示把動作做完，也帶有後悔或不是故意的語氣，口語縮成 ～ちゃう、～じゃう。時態放在 おく、しまう 上，動詞句尾保持て形。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "選 ておく 或 てしまう：明日は朝が早いので、今夜のうちに荷物をまとめ＿＿＿。",
+    "a": "まとめておく。為了明早而事先整理，用 ておく。"
+   },
+   {
+    "q": "選 ておく 或 てしまう：ケーキを全部食べ＿＿＿。",
+    "a": "食べてしまった。全部吃完，帶有「不小心吃完」的語氣。"
+   },
+   {
+    "q": "選 ておく 或 てしまう：電車で寝＿＿＿、駅を乗り過ごした。",
+    "a": "寝てしまって。不小心睡著，用 てしまう。"
+   },
+   {
+    "q": "填入正確形式：会議の資料は、前もってコピーし＿＿＿（事先影印好）。",
+    "a": "コピーしておきます（或 しておいた）。事先做好準備用 ておく。"
+   },
+   {
+    "q": "填入正確形式：財布を家に忘れ＿＿＿（不小心忘在家裡）。",
+    "a": "忘れてしまった（口語：忘れちゃった）。"
+   },
+   {
+    "q": "改寫成口語：宿題を忘れてしまった。",
+    "a": "宿題を忘れちゃった。"
+   },
+   {
+    "q": "分辨意思：窓を開けておく 和 窓を開けてしまう，差別在哪裡？",
+    "a": "開けておく 是刻意先開著，為之後打算；開けてしまう 是把它打開了（帶有完成或「不該開卻開了」的語氣）。"
+   },
+   {
+    "q": "合併成一句（用 ておく）：先にホテルを予約する。／後で困らない。",
+    "a": "後で困らないように、先にホテルを予約しておく。"
+   },
+   {
+    "q": "用 ておく 或 てしまう 寫一句你今天發生的事。",
+    "a": "範例：出かける前に、傘を玄関においておいた。（出門前先把傘放在玄關。）"
+   }
+  ],
+  "wordGloss": "zh"
  }
 ]
