@@ -111,7 +111,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .lesson-sec>summary::after{content:"\25B8";color:var(--dim);font-size:12px;flex-shrink:0}
 .lesson-sec[open]>summary::after{content:"\25BE"}
 .lesson-sec-body{padding:0 12px 10px}
-.lesson-sec-body p,.lesson-sec-body li{overflow-wrap:break-word}
+.lesson-sec-body p,.lesson-sec-body li{overflow-wrap:break-word}.examples p,.examples a,.examples li{overflow-wrap:break-word}
 .grammar-lesson>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .grammar-lesson>summary::-webkit-details-marker{display:none}
 .grammar-lesson>summary h3{margin:0;flex:1;min-width:0}

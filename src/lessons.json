@@ -6120,5 +6120,81 @@
    }
   ],
   "wordGloss": "zh"
+ },
+ {
+  "id": "2027-01-01-de",
+  "lang": "de",
+  "num": 36,
+  "date": "2027-01-01",
+  "title": "German Lesson 36: Relative clauses with wo and was",
+  "sections": [
+   {
+    "h": "Grammar: Relative clauses with wo and was",
+    "en": "Lessons 33 to 35 built relative clauses with the pronouns der, die and das, and with a preposition in front of the pronoun: der Kollege, mit dem ich arbeite. Two relatives work differently: wo and was.\n\nwo describes a place. When the relative clause says where something is or happens, the relative adverb wo can open it instead of a preposition plus pronoun. Die Kneipe, wo wir uns immer treffen, ist heute geschlossen. (The pub where we always meet is closed today.) The noun before it gives no gender or case to wo, because wo is an adverb, not a pronoun. It also follows a place word that is not a noun: Wir treffen uns dort, wo die Straßenbahn hält. (We meet where the tram stops.) wo is normal after place names too, cities and countries included: Der Zug hält in Hamburg, wo wir umsteigen müssen. (The train stops in Hamburg, where we have to change.) The preposition plus pronoun is not wrong and still appears, as in die Stadt, in der ich wohne, but the relative adverb is the shorter form. The conjugated verb goes last, and a comma comes before the relative clause; a second comma closes it only when the main clause carries on after it.\n\nwas replaces the pronoun when the word before it is not a noun. Three cases matter. First, an indefinite neuter pronoun or number word: alles, nichts, etwas, vieles, manches, einiges, weniges, das. Sie hat alles vergessen, was ich ihr erklärt habe. (She has forgotten everything I explained to her.) Second, a nominalised adjective, very often a superlative: Das war das Schönste, was ich in diesem Jahr erlebt habe. (That was the loveliest thing I experienced this year.) Third, the relative clause refers to the whole main clause rather than to one word: Sie kommt zu spät, was den Lehrer ärgert. (She is late, which annoys the teacher.)\n\nWhat was never does is replace a noun. Das Fest, was wir besucht haben is wrong because Fest is a neuter noun, so it takes das: Das Fest, das wir besucht haben, war toll. (The festival we visited was great.) Ask what the relative clause refers to: a noun takes der, die or das; a place can take wo; a pronoun, a superlative or a whole sentence takes was.\n\nWord order and commas do not change in either type. The relative clause follows what it describes and the conjugated verb stands at the end. A comma comes before the relative clause, and a second one closes it only if the main clause continues afterwards: Der Zug hält in Hamburg, wo wir umsteigen müssen. has no closing comma because the sentence ends there, while Das Lokal, wo wir gestern gefeiert haben, ist wirklich gut. needs one because ist wirklich gut follows.",
+    "zh": "關係子句用 wo 和 was。第 33 到 35 課用的是關係代名詞 der、die、das，以及介系詞加代名詞的寫法：der Kollege, mit dem ich arbeite。wo 和 was 的用法不一樣。\n\nwo 指地點。關係子句如果是在說某個地方在哪裡、或在那裡發生什麼事，就可以用關係副詞 wo 開頭，取代介系詞加代名詞：Die Kneipe, wo wir uns immer treffen, ist heute geschlossen.（我們常碰面的那家酒館今天沒開。）wo 是副詞，不是代名詞，所以前面的名詞不會決定它的性別或格。它也可以接在不是名詞的地點詞後面：Wir treffen uns dort, wo die Straßenbahn hält.（我們在電車停靠的地方碰面。）地名後面也常用 wo，城市和國家都一樣：Der Zug hält in Hamburg, wo wir umsteigen müssen.（火車停漢堡，我們要在那裡換車。）介系詞加代名詞的寫法並沒有錯，也仍然會出現，例如 die Stadt, in der ich wohne，只是關係副詞比較短。變位動詞放在句尾，關係子句前面要加逗號；只有主要子句在後面繼續時，才需要第二個逗號。\n\nwas 用在前面不是名詞的時候。三種情況最常見。第一，前面是不定中性代名詞或數量詞：alles、nichts、etwas、vieles、manches、einiges、weniges、das。Sie hat alles vergessen, was ich ihr erklärt habe.（我向她解釋的，她全都忘了。）第二，前面是名詞化的形容詞，最常見的是最高級：Das war das Schönste, was ich in diesem Jahr erlebt habe.（那是我今年經歷過最美好的事。）第三，關係子句指的是整個主要子句，而不是某一個詞：Sie kommt zu spät, was den Lehrer ärgert.（她遲到，這件事讓老師不高興。）\n\nwas 不能取代名詞。Das Fest, was wir besucht haben 是錯的，因為 Fest 是中性名詞，要用 das：Das Fest, das wir besucht haben, war toll.（我們去的那個慶典很棒。）判斷方法：關係子句指的是什麼？名詞用 der、die、das；地點可以用 wo；代名詞、最高級或整句話用 was。\n\n兩種寫法的詞序和逗號都一樣：關係子句緊接在被說明的詞後面，變位動詞放在句尾。關係子句前要加逗號，主要子句若在後面繼續，才再加一個逗號把它收尾：Der Zug hält in Hamburg, wo wir umsteigen müssen. 後面沒有主要子句，所以不加收尾逗號；Das Lokal, wo wir gestern gefeiert haben, ist wirklich gut. 後面還有 ist wirklich gut，所以要加。"
+   },
+   {
+    "h": "Textbook review",
+    "en": "Review eight words from Lektion 6: outings, festivals and the places where people meet. Tap a word to open its card.",
+    "zh": "複習第 6 課的八個詞：出遊、慶典，以及大家碰面的地點。點單字可以開啟字卡。"
+   },
+   {
+    "h": "Learn more",
+    "en": "Deutsche Welle explains the relative adverb wo and the relative pronoun was, with the three cases where was replaces a noun. IDS grammis shows wo in real examples for a concrete place and for a general situation.\nhttps://learngerman.dw.com/de/relativadverb-wo/l-38575949/gr-39134984\nhttps://learngerman.dw.com/de/relativpronomen-was/l-38575949/gr-39135001\nhttps://grammis.ids-mannheim.de/progr@mm/6868\nDuden gives the comma rule for subordinate clauses, relative clauses included: a comma before the clause, and a closing comma only when the clause is inserted into the main clause.\nhttps://www.duden.de/sprachwissen/rechtschreibregeln/komma",
+    "zh": "德國之聲（DW）說明關係副詞 wo 和關係代名詞 was，以及 was 取代名詞的三種情況。IDS grammis 用實例示範 wo 用在具體地點與一般情況。\nhttps://learngerman.dw.com/de/relativadverb-wo/l-38575949/gr-39134984\nhttps://learngerman.dw.com/de/relativpronomen-was/l-38575949/gr-39135001\nhttps://grammis.ids-mannheim.de/progr@mm/6868\nDuden 的逗號規則（適用於包含關係子句的從屬子句）：子句前加逗號，只有子句插在主要子句中間時才加收尾逗號。\nhttps://www.duden.de/sprachwissen/rechtschreibregeln/komma"
+   }
+  ],
+  "words": [
+   "de-706",
+   "de-739",
+   "de-741",
+   "de-743",
+   "de-744",
+   "de-788",
+   "de-790",
+   "de-708"
+  ],
+  "grammar": [
+   {
+    "point": "wo for a place, was for a pronoun, a superlative or a whole clause",
+    "note": "wo is a relative adverb: it describes where something happens and takes no gender or case, and it follows place words and place names, including city and country names. was follows alles, nichts, etwas, vieles, das, a nominalised superlative such as das Beste, or the whole main clause. A real noun keeps der, die or das. The conjugated verb stays last; a comma comes before the relative clause and a second one only when the main clause continues after it.",
+    "zh": "wo 指地點，是關係副詞，不帶性別或格，可接在地點詞與地名（含城市、國家）之後。was 接在 alles、nichts、etwas、vieles、das 之後，或接名詞化最高級（das Schönste），或指整個主要子句。真正的名詞仍然用 der、die、das。變位動詞放句尾；關係子句前加逗號，主要子句在後面繼續時才再加一個收尾逗號。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "Fill in wo or das: Die Kneipe, ___ wir uns immer treffen, ist heute geschlossen.",
+    "a": "Die Kneipe, wo wir uns immer treffen, ist heute geschlossen. The clause says where we meet, so the relative adverb wo opens it. 子句說的是碰面的地點，所以用關係副詞 wo。"
+   },
+   {
+    "q": "Fill in wo or das: Das Dorf, ___ meine Großeltern wohnen, liegt am See.",
+    "a": "Das Dorf, wo meine Großeltern wohnen, liegt am See. A village is a place, so wo. The preposition form, in dem, is also possible. 村莊是地點，用 wo；介系詞寫法 in dem 也可以。"
+   },
+   {
+    "q": "Fill in was or das: Sie hat alles vergessen, ___ ich ihr erklärt habe.",
+    "a": "Sie hat alles vergessen, was ich ihr erklärt habe. Alles is an indefinite neuter pronoun, so was. alles 是不定中性代名詞，用 was。"
+   },
+   {
+    "q": "Fill in was or das: Es gibt nichts, ___ mich hier stört.",
+    "a": "Es gibt nichts, was mich hier stört. Nichts takes was, never das. nichts 接 was，不能用 das。"
+   },
+   {
+    "q": "Fill in was or das: Das war das Schönste, ___ ich in diesem Jahr erlebt habe.",
+    "a": "Das war das Schönste, was ich in diesem Jahr erlebt habe. Das Schönste is a nominalised superlative, so was. das Schönste 是名詞化最高級，用 was。"
+   },
+   {
+    "q": "Fill in was or das: Sie kommt zu spät, ___ den Lehrer ärgert.",
+    "a": "Sie kommt zu spät, was den Lehrer ärgert. The relative clause refers to the whole statement, not to one word, so was. 關係子句指的是整句話，不是單一個詞，所以用 was。"
+   },
+   {
+    "q": "Find and fix the mistake: Das Fest, was wir besucht haben, war toll.",
+    "a": "Das Fest, das wir besucht haben, war toll. Fest is a neuter noun, so it takes das. was would only be right for a pronoun, a superlative or a whole clause. Fest 是中性名詞，用 das；was 只用在代名詞、最高級或整句話。"
+   },
+   {
+    "q": "Add the commas: Das Lokal wo wir gestern gefeiert haben ist wirklich gut.",
+    "a": "Das Lokal, wo wir gestern gefeiert haben, ist wirklich gut. One comma comes before the relative clause, and a second one closes it because the main clause carries on with ist wirklich gut; the conjugated verb gefeiert haben stands at the end. 關係子句前面要加一個逗號；因為主要子句後面還有 ist wirklich gut，所以在子句結束處再加一個逗號；變位動詞 gefeiert haben 放在句尾。"
+   }
+  ],
+  "wordGloss": "en"
  }
 ]
