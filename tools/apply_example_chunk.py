@@ -2,11 +2,16 @@
 """Apply a reviewed example-backfill chunk to src/words.json.
 
 Usage:
-  python3 tools/apply_example_chunk.py CHUNK.tsv [--translations TRANS.tsv]
+  python3 tools/apply_example_chunk.py CHUNK.tsv [--replace REPL.tsv]
+                                     [--translations TRANS.tsv]
                                      [--version vX.YY --log "changelog text"]
                                      [--dry-run]
 
 CHUNK.tsv rows:      <entry-id>\t<Japanese sentence>\t<Traditional Chinese translation>
+REPL.tsv rows:       <entry-id>#<example-index>\t<Japanese sentence>\t<Traditional Chinese translation>
+                     replaces a sourced (Tatoeba) example with an original one, used when
+                     republishing the sourced sentence would need attribution the site does
+                     not carry; the old text and tid are dropped from the bank
 TRANS.tsv rows:      <entry-id>#<example-index>\t<Chinese translation>
                      fills a Chinese translation on an example that already exists
 
@@ -66,8 +71,10 @@ def main(argv):
         print(__doc__)
         return 2
     chunk_path = args[0]
-    trans_path = version = logline = None
+    trans_path = repl_path = version = logline = None
     dry = '--dry-run' in args
+    if '--replace' in args:
+        repl_path = args[args.index('--replace') + 1]
     if '--translations' in args:
         trans_path = args[args.index('--translations') + 1]
     if '--version' in args:
@@ -82,6 +89,30 @@ def main(argv):
     bank = json.loads(words_path.read_text())
     by = {w['id']: w for w in bank}
     prior = {norm(e.get(k, '')) for w in bank for e in w.get('examples', []) for k in ('text', 'zh', 'en')}
+
+    replaced, dropped = [], []
+    if repl_path:
+        rrows = [l.split('\t') for l in Path(repl_path).read_text().splitlines() if l.strip()]
+        assert all(len(r) == 3 for r in rrows), 'replacement rows must have three fields'
+        for key, jp, zh in rrows:
+            eid, idx = key.split('#')
+            assert eid in by, key
+            e = by[eid]
+            ex = e['examples'][int(idx)]
+            assert ex.get('src') == 'tatoeba' or ex.get('tid'), key + ' is not a sourced example'
+            assert jp.endswith('。') and (e['word'] in jp or stem_of(e) in jp), (key, jp)
+            dropped.append({'entry': key, 'old_text': ex['text'], 'old_tid': ex.get('tid')})
+            prior.discard(norm(ex.get('text', '')))
+            prior.discard(norm(ex.get('zh', '')))
+            for k in ('text', 'zh', 'en'):
+                if ex.get(k):
+                    dropped[-1].setdefault('old_' + k, ex[k])
+            e['examples'][int(idx)] = {'text': jp, 'zh': zh}
+            for s2 in (jp, zh):
+                n2 = norm(s2)
+                assert n2 and n2 not in prior, (key, s2)
+                prior.add(n2)
+            replaced.append(key)
 
     rows = [l.split('\t') for l in Path(chunk_path).read_text().splitlines() if l.strip()]
     assert all(len(r) == 3 for r in rows), 'chunk rows must have three fields'
@@ -144,8 +175,10 @@ def main(argv):
 
     if not dry:
         words_path.write_text(json.dumps(bank, ensure_ascii=False, indent=1) + '\n')
-    print('rows %d, entries %d, translations %d, notes cleaned %d%s'
-          % (len(rows), len(touched), translated, cleaned, ' (dry run)' if dry else ''))
+    print('rows %d, entries %d, translations %d, notes cleaned %d, replaced %d%s'
+          % (len(rows), len(touched), translated, cleaned, len(replaced), ' (dry run)' if dry else ''))
+    if replaced:
+        print('replaced sourced examples: ' + ', '.join(replaced))
     return 0
 
 if __name__ == '__main__':
