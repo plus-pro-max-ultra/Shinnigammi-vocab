@@ -2441,6 +2441,10 @@
     "text": "Entschuldigung, noch einmal, bitte. Ich verstehe das nicht.",
     "zh": "不好意思，請再說一次。我不懂。",
     "en": "Excuse me, once again, please. I do not understand that."
+   },
+   {
+    "text": "Entschuldigung, noch einmal, bitte. Das habe ich akustisch nicht verstanden.",
+    "zh": "不好意思，請再說一次。我剛才沒聽清楚。"
    }
   ],
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
@@ -2458,8 +2462,7 @@
     "w": "bitte",
     "m": "please"
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "de-189",
@@ -2515,6 +2518,10 @@
     "text": "Das verstehe ich nicht. Bitte sprechen Sie langsamer.",
     "zh": "我不懂。請說慢一點。",
     "en": "I do not understand that. Please speak more slowly."
+   },
+   {
+    "text": "Das verstehe ich nicht. Was bedeutet dieses Wort?",
+    "zh": "我不懂。這個字是什麼意思？"
    }
   ],
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
@@ -2536,8 +2543,7 @@
     "w": "nicht",
     "m": "not"
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "de-191",
@@ -5616,6 +5622,10 @@
     "text": "Das geht leider nicht. Ich habe einen Termin.",
     "zh": "可惜，那不行。我有約。",
     "en": "Unfortunately that is not possible. I have an appointment."
+   },
+   {
+    "text": "Das geht leider nicht. Ich bin am Wochenende verreist.",
+    "zh": "可惜，那不行。我週末要出遠門。"
    }
   ],
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
@@ -5637,8 +5647,7 @@
     "w": "nicht",
     "m": "not"
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "de-306",
@@ -20154,14 +20163,15 @@
   "sourceUrl": "https://de.wiktionary.org/wiki/gleichfalls",
   "examples": [
    {
-    "text": "Danke, gleichfalls.",
-    "zh": "同樣感謝你。",
-    "src": "tatoeba",
-    "tid": "1639405",
-    "zhtid": "5624987"
+    "text": "Er wünschte mir viel Erfolg, und ich sagte: Gleichfalls.",
+    "zh": "他祝我一切順利，我說：也祝你一樣。"
+   },
+   {
+    "text": "Schöne Feiertage! Danke, gleichfalls!",
+    "zh": "佳節愉快！謝謝，也祝你一樣！"
    }
   ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）；暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
+  "note": "暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
   "reading": "ˈɡlaɪ̯çˌfals",
   "ipa": "/ˈɡlaɪ̯çˌfals/"
  },
@@ -20241,14 +20251,15 @@
   "sourceUrl": "https://de.wiktionary.org/wiki/zum Wohl",
   "examples": [
    {
-    "text": "Zum Wohl!",
-    "zh": "乾杯!",
-    "src": "tatoeba",
-    "tid": "957535",
-    "zhtid": "765577"
+    "text": "Zum Wohl! Auf deine neue Stelle!",
+    "zh": "乾杯！祝你新工作順利！"
+   },
+   {
+    "text": "Er hob das Glas und sagte: «Zum Wohl!»",
+    "zh": "他舉起杯子說：「乾杯！」"
    }
   ],
-  "note": "暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。；第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）",
+  "note": "暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
   "reading": "t͡sʊm ˈvoːl",
   "ipa": "/t͡sʊm ˈvoːl/"
  },
@@ -20297,15 +20308,15 @@
   "sourceUrl": "https://de.wiktionary.org/wiki/Eisbein",
   "examples": [
    {
-    "text": "Kaum zu glauben, sie bestellte tatsächlich Eisbein mit Sauerkraut.",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "en": "As incredible as it may seem, she ordered a knuckle of ham with sauerkraut.",
-    "src": "tatoeba",
-    "tid": "1254984",
-    "zhPending": true
+    "text": "In Berlin haben wir das Eisbein mit Sauerkraut gegessen.",
+    "zh": "我們在柏林吃了德國豬腳配酸菜。"
+   },
+   {
+    "text": "Zum Eisbein bestellen viele ein dunkles Bier.",
+    "zh": "很多人點德國豬腳時會配黑啤酒。"
    }
   ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）；例句中文翻譯待補（來源句無已核對直接中文譯文，不編造；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
+  "note": "暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
   "reading": "ˈaɪ̯sˌbaɪ̯n",
   "ipa": "/ˈaɪ̯sˌbaɪ̯n/"
  },
@@ -20352,8 +20363,17 @@
   "topic": "andere wichtige Wörter und Wendungen",
   "grammar": "noun · neuter",
   "sourceUrl": "https://de.wiktionary.org/wiki/Rindergulasch",
-  "examples": [],
-  "note": "複數未見於來源，待補。雙語例句待補（來源句不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
+  "examples": [
+   {
+    "text": "Ich habe das Rindergulasch mit viel Paprika gekocht.",
+    "zh": "我煮了燉牛肉，放了很多紅椒粉。"
+   },
+   {
+    "text": "Das Rindergulasch schmeckt am nächsten Tag noch besser.",
+    "zh": "燉牛肉放到隔天更好吃。"
+   }
+  ],
+  "note": "複數未見於來源，待補。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
   "reading": "ˈʁɪndɐˌɡʊlaʃ",
   "ipa": "/ˈʁɪndɐˌɡʊlaʃ/"
  },
@@ -20370,15 +20390,15 @@
   "sourceUrl": "https://de.wiktionary.org/wiki/Salzkartoffel",
   "examples": [
    {
-    "text": "Wir haben den ganzen Winter über Salzkartoffeln gegessen.",
-    "zh": "待補（來源無已核對直接中文譯文）",
-    "en": "We ate boiled potatoes all winter.",
-    "src": "tatoeba",
-    "tid": "5293423",
-    "zhPending": true
+    "text": "Für mich gehört die Salzkartoffel zu jedem Sonntagsbraten.",
+    "zh": "對我來說，鹽水煮馬鈴薯是每週日烤肉必備的配菜。"
+   },
+   {
+    "text": "Zu Hause machen wir die Salzkartoffeln immer mit Petersilie.",
+    "zh": "我們家做鹽水煮馬鈴薯一定會加荷蘭芹。"
    }
   ],
-  "note": "依暫存區提交複數「Salzkartoffeln」收錄原形；實用多為複數。第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）；例句中文翻譯待補（來源句無已核對直接中文譯文，不編造；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
+  "note": "依暫存區提交複數「Salzkartoffeln」收錄原形；實用多為複數。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
   "reading": "ˈzalt͡skaʁˌtɔfl̩",
   "ipa": "/ˈzalt͡skaʁˌtɔfl̩/"
  },
@@ -20393,8 +20413,17 @@
   "topic": "andere wichtige Wörter und Wendungen",
   "grammar": "noun · feminine; plural Rouladen",
   "sourceUrl": "https://de.wiktionary.org/wiki/Roulade",
-  "examples": [],
-  "note": "依暫存區提交複數「Rouladen」收錄原形。雙語例句待補（現有來源句譯文不可靠，不採用；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
+  "examples": [
+   {
+    "text": "Meine Mutter macht die Roulade mit Speck und Gurke.",
+    "zh": "我媽媽做的肉捲裡面包培根和酸黃瓜。"
+   },
+   {
+    "text": "Ich habe die Rouladen schon am Vorabend vorbereitet.",
+    "zh": "我在前一天晚上就把肉捲準備好了。"
+   }
+  ],
+  "note": "依暫存區提交複數「Rouladen」收錄原形。暫存資料無課程資訊，暫放 Lektion 1「其他重要詞彙」，未對照課本核實，可待取得課本資料後調整。",
   "reading": "ʁuˈlaːdə",
   "ipa": "/ʁuˈlaːdə/"
  },

@@ -83,7 +83,10 @@ AUDIT_CASES = [
 
 # ---------------------------------------------------- part 3: live enumeration
 TRANSLATION_ONLY = re.compile(r'例句中文(?:譯文|翻譯)待補')
+# a note can carry a data gap that is not about examples: the source gives no plural
+PLURAL_ONLY = re.compile(r'複數未見於來源，待補')
 DOCUMENTED_NOT_STRIPPABLE = 'translation-pending clause (describes a missing Chinese translation, not a missing example)'
+DOCUMENTED_PLURAL = 'plural-pending clause (the source gives no plural, not a missing example)'
 
 def part3(path):
     W = json.load(open(path))
@@ -94,15 +97,16 @@ def part3(path):
         if '待補' not in note:
             continue
         out, removed = strip_gap(note)
-        key = (removed > 0, bool(TRANSLATION_ONLY.search(note)))
+        key = (removed > 0, bool(TRANSLATION_ONLY.search(note)), bool(PLURAL_ONLY.search(note)))
         shapes[key] = shapes.get(key, 0) + 1
-        if removed == 0 and not TRANSLATION_ONLY.search(note):
+        if removed == 0 and not TRANSLATION_ONLY.search(note) and not PLURAL_ONLY.search(note):
             problems.append((w['id'], note))
         if removed and TRANSLATION_ONLY.search(note) and TRANSLATION_ONLY.search(out) is None:
             problems.append((w['id'], 'translation clause was lost: ' + note))
-    print('   strippable notes: %d' % shapes.get((True, False), 0))
-    print('   strippable and keeping a translation clause: %d' % shapes.get((True, True), 0))
-    print('   %s: %d' % (DOCUMENTED_NOT_STRIPPABLE, shapes.get((False, True), 0)))
+    print('   strippable notes: %d' % sum(v for k, v in shapes.items() if k[0] and not k[1] and not k[2]))
+    print('   strippable and keeping a translation clause: %d' % sum(v for k, v in shapes.items() if k[0] and k[1]))
+    print('   %s: %d' % (DOCUMENTED_NOT_STRIPPABLE, sum(v for k, v in shapes.items() if not k[0] and k[1])))
+    print('   %s: %d' % (DOCUMENTED_PLURAL, sum(v for k, v in shapes.items() if k[2])))
     print('   uncovered shapes: %d' % len(problems))
     for pid, note in problems[:10]:
         print('   !', pid, note[:110])
