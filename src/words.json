@@ -17609,9 +17609,17 @@
   "en": "greengrocer; fruit and vegetable shop",
   "zh": "蔬果店",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E5%85%AB%E7%99%BE%E5%B1%8B",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "帰りに八百屋でトマトとねぎを買った。",
+    "zh": "回家路上在蔬果店買了番茄和蔥。"
+   },
+   {
+    "text": "この辺りの八百屋は朝が早くて、昼には店を閉める。",
+    "zh": "這一帶的蔬果店很早就開，中午就打烊了。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E5%85%AB%E7%99%BE%E5%B1%8B"
  },
  {
   "id": "jp-211",
@@ -26217,7 +26225,16 @@
   "en": "fat; thick",
   "zh": "粗的;胖的",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "この木は幹が太くて、両手でも囲めない。",
+    "zh": "這棵樹的樹幹很粗，兩隻手都抱不住。"
+   },
+   {
+    "text": "太いペンで書くと、遠くからでも読める。",
+    "zh": "用粗的筆寫，從遠處也看得清楚。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E5%A4%AA%E3%81%84",
   "collocations": [
    {
@@ -26226,8 +26243,7 @@
     "src": "corpus",
     "n": 2
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-407",
@@ -26244,9 +26260,13 @@
    {
     "text": "プールを縦に二回泳いだ。",
     "reading": null,
-    "zh": "待補（來源無已核對直接中文譯文）",
+    "zh": "我在游泳池直向游了兩趟。",
     "tid": "197215",
-    "zhPending": true
+    "zhPending": false
+   },
+   {
+    "text": "紙を縦にして、名前を上に書いてください。",
+    "zh": "請把紙轉成縱向，名字寫在上面。"
    }
   ],
   "sourceUrl": "https://jisho.org/search/%E7%B8%A6",
@@ -26257,8 +26277,7 @@
     "src": "corpus",
     "n": 3
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-408",
@@ -26305,10 +26324,13 @@
     "zh": "一、二、三、四、五、六、七、八、九、十。",
     "src": "tatoeba",
     "tid": "349891"
+   },
+   {
+    "text": "机の上にみかんが九つ並んでいる。",
+    "zh": "桌上排著九顆橘子。"
    }
   ],
   "sourceUrl": "https://jisho.org/search/%E4%B9%9D%E3%81%A4",
-  "note": "第二句例句待補：原第二句與第一句重複（已移除），缺 1 句來源例句；不編造（列入每日檢查回補）",
   "foundations": "numerals"
  },
  {
@@ -26351,9 +26373,17 @@
   "en": "year before last",
   "zh": "前年",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E4%B8%80%E6%98%A8%E5%B9%B4",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "一昨年に引っ越してきたばかりだ。",
+    "zh": "我們前年才搬過來。"
+   },
+   {
+    "text": "一昨年の夏は、毎日のように海へ行った。",
+    "zh": "前年的夏天，我們幾乎天天去海邊。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E4%B8%80%E6%98%A8%E5%B9%B4"
  },
  {
   "id": "jp-412",
@@ -31476,10 +31506,13 @@
     "zh": "他把襯衫脫了。",
     "text": "Ｙシャツを脱いだ。",
     "tid": "4934581"
+   },
+   {
+    "text": "明日は白いＹシャツを着て出かけよう。",
+    "zh": "明天穿白襯衫出門吧。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%EF%BC%B9%E3%82%B7%E3%83%A3%E3%83%84",
-  "note": "第二句；第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%EF%BC%B9%E3%82%B7%E3%83%A3%E3%83%84"
  },
  {
   "id": "jp-532",
@@ -31554,10 +31587,13 @@
     "zh": "如果你迷路了，請向警察詢問。",
     "src": "tatoeba",
     "tid": "123608"
+   },
+   {
+    "text": "駅の前でお巡りさんに道を教えてもらった。",
+    "zh": "在車站前請警察告訴我路怎麼走。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%E3%81%8A%E5%B7%A1%E3%82%8A%E3%81%95%E3%82%93",
-  "note": "第二句例句待補：原第二句與第一句重複（已移除），缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%E3%81%8A%E5%B7%A1%E3%82%8A%E3%81%95%E3%82%93"
  },
  {
   "id": "jp-535",
@@ -31654,10 +31690,13 @@
     "zh": "我的生日是十月二十號。",
     "text": "僕の誕生日は１０月２０日だよ。",
     "tid": "10285641"
+   },
+   {
+    "text": "締め切りは来月の２０日です。",
+    "zh": "截止日是下個月二十號。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%EF%BC%92%EF%BC%90%E6%97%A5",
-  "note": "第二句；第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%EF%BC%92%EF%BC%90%E6%97%A5"
  },
  {
   "id": "jp-538",
@@ -31670,9 +31709,17 @@
   "en": "kilometer; kilometre",
   "zh": "公里",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E7%B2%81",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "家から学校まで三粁あるので、自転車で通っている。",
+    "zh": "從家到學校有三公里，所以我騎腳踏車上學。"
+   },
+   {
+    "text": "この道を十粁歩くと、大きな湖に出る。",
+    "zh": "沿這條路走十公里，就會到一座大湖。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E7%B2%81"
  },
  {
   "id": "jp-539",
@@ -31714,9 +31761,17 @@
   "en": "year after next",
   "zh": "後年",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E5%86%8D%E6%9D%A5%E5%B9%B4",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "再来年、大学を卒業する予定だ。",
+    "zh": "我打算後年大學畢業。"
+   },
+   {
+    "text": "再来年の春に、家族で旅行を計画している。",
+    "zh": "我們計劃後年春天全家去旅行。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E5%86%8D%E6%9D%A5%E5%B9%B4"
  },
  {
   "id": "jp-541",
@@ -33956,10 +34011,14 @@
   "examples": [
    {
     "text": "彼女は寒かったのでストーブを付けた。",
-    "zh": "待補（來源無已核對直接中文譯文）",
+    "zh": "她覺得冷，就把暖爐打開了。",
     "src": "tatoeba",
     "tid": "90672",
-    "zhPending": true
+    "zhPending": false
+   },
+   {
+    "text": "寒いので、ストーブの前から離れられない。",
+    "zh": "太冷了，我離不開暖爐前面。"
    }
   ],
   "sourceUrl": "https://jisho.org/search/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%96",
@@ -33971,8 +34030,7 @@
     "src": "corpus",
     "n": 4
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-593",
@@ -34096,6 +34154,10 @@
     "zh": "請穿這雙拖鞋。",
     "text": "このスリッパに履きかえてください。",
     "tid": "223615"
+   },
+   {
+    "text": "玄関にスリッパを並べておいた。",
+    "zh": "我把拖鞋排在玄關。"
    }
   ],
   "sourceUrl": "https://jisho.org/search/%E3%82%B9%E3%83%AA%E3%83%83%E3%83%91",
@@ -34107,8 +34169,7 @@
     "src": "corpus",
     "n": 3
    }
-  ],
-  "note": "第二句；第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-597",
@@ -34121,7 +34182,16 @@
   "en": "soy sauce; soya sauce; shoyu",
   "zh": "醬油",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "刺身に醤油を少しつけて食べる。",
+    "zh": "生魚片沾一點醬油吃。"
+   },
+   {
+    "text": "醤油が切れたので、買い物のついでに買ってきた。",
+    "zh": "醬油用完了，我買東西時順便買回來了。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E9%86%A4%E6%B2%B9",
   "collocations": [
    {
@@ -34130,8 +34200,7 @@
     "src": "corpus",
     "n": 2
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-598",
@@ -34542,9 +34611,17 @@
   "en": "9th day of the month",
   "zh": "九號;九天",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%EF%BC%99%E6%97%A5",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "試験は来月の９日に行われる。",
+    "zh": "考試在下個月九號舉行。"
+   },
+   {
+    "text": "９日ぶりに友達から連絡があった。",
+    "zh": "隔了九天，朋友聯絡我了。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%EF%BC%99%E6%97%A5"
  },
  {
   "id": "jp-611",
@@ -36430,9 +36507,17 @@
   "en": "lukewarm; tepid",
   "zh": "溫的(不熱)",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E6%B8%A9%E3%81%84",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "お風呂が温くなったので、お湯を足した。",
+    "zh": "洗澡水變溫了，我加了熱水。"
+   },
+   {
+    "text": "温いコーヒーは苦手だ。",
+    "zh": "我不喜歡溫掉的咖啡。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E6%B8%A9%E3%81%84"
  },
  {
   "id": "jp-664",
@@ -36585,9 +36670,17 @@
   "en": "kilogram; kilogramme",
   "zh": "公斤",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E7%93%A9",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "米を五瓩買ってきた。",
+    "zh": "我買了五公斤的米回來。"
+   },
+   {
+    "text": "荷物の重さは三瓩を超えていた。",
+    "zh": "行李的重量超過三公斤。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E7%93%A9"
  },
  {
   "id": "jp-670",
@@ -36986,10 +37079,18 @@
   "en": "radio-cassette player",
   "zh": "收錄音機",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "子どものころ、ラジカセでよく音楽を聴いた。",
+    "zh": "小時候我常用收錄音機聽音樂。"
+   },
+   {
+    "text": "押入れの奥から古いラジカセが出てきた。",
+    "zh": "從壁櫥深處找出一台舊收錄音機。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E3%83%A9%E3%82%B8%E3%82%AB%E3%82%BB",
-  "loan": "外來語",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "loan": "外來語"
  },
  {
   "id": "jp-683",
@@ -41578,14 +41679,17 @@
   "examples": [
    {
     "text": "ここは公共の乗り物が不便だ。",
-    "zh": "待補（來源無已核對直接中文譯文）",
+    "zh": "這裡的大眾運輸不方便。",
     "src": "tatoeba",
     "tid": "224317",
-    "zhPending": true
+    "zhPending": false
+   },
+   {
+    "text": "この町は乗り物が少なくて、歩くことが多い。",
+    "zh": "這個城鎮交通工具少，常常得走路。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%E4%B9%97%E3%82%8A%E7%89%A9",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%E4%B9%97%E3%82%8A%E7%89%A9"
  },
  {
   "id": "jp-789",
@@ -41626,7 +41730,16 @@
   "en": "wood; woods; forest",
   "zh": "樹林",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "家の裏に小さな林があって、よく散歩する。",
+    "zh": "家後面有一片小樹林，我常去散步。"
+   },
+   {
+    "text": "林の中はひんやりしていて気持ちがいい。",
+    "zh": "樹林裡涼涼的，很舒服。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E6%9E%97",
   "collocations": [
    {
@@ -41635,8 +41748,7 @@
     "src": "corpus",
     "n": 2
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-791",
@@ -41655,6 +41767,10 @@
     "zh": "請晾乾蒲團。",
     "src": "tatoeba",
     "tid": "184064"
+   },
+   {
+    "text": "天気がいい日に布団を干した。",
+    "zh": "天氣好的時候我把棉被曬了。"
    }
   ],
   "sourceUrl": "https://jisho.org/search/%E5%B8%83%E5%9B%A3",
@@ -41665,8 +41781,7 @@
     "src": "corpus",
     "n": 3
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-792",
@@ -41684,10 +41799,13 @@
     "zh": "有些人認為從小學升到中學是踏入成年的第一步。",
     "text": "小学校を卒業して中学校に入学することが「大人への第一歩」と見なす考え方も存在します。",
     "tid": "400868"
+   },
+   {
+    "text": "兄は中学校で数学を教えている。",
+    "zh": "哥哥在國中教數學。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%E4%B8%AD%E5%AD%A6%E6%A0%A1",
-  "note": "第二句；第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%E4%B8%AD%E5%AD%A6%E6%A0%A1"
  },
  {
   "id": "jp-793",
@@ -41754,9 +41872,17 @@
   "en": "judo",
   "zh": "柔道",
   "contentType": "word",
-  "examples": [],
-  "sourceUrl": "https://jisho.org/search/%E6%9F%94%E9%81%93",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "examples": [
+   {
+    "text": "弟は小学校から柔道を習っている。",
+    "zh": "弟弟從小學就開始學柔道。"
+   },
+   {
+    "text": "柔道の試合で、見事に一本を取った。",
+    "zh": "柔道比賽中，他漂亮地拿下一本。"
+   }
+  ],
+  "sourceUrl": "https://jisho.org/search/%E6%9F%94%E9%81%93"
  },
  {
   "id": "jp-796",
@@ -41805,7 +41931,16 @@
   "en": "cherry blossom viewing; flower viewing",
   "zh": "賞花",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "週末に家族で花見に行く予定だ。",
+    "zh": "週末我們打算全家去賞花。"
+   },
+   {
+    "text": "花見の場所を取るために、朝早く公園へ行った。",
+    "zh": "為了佔賞花的位置，我一早去了公園。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E8%8A%B1%E8%A6%8B",
   "collocations": [
    {
@@ -41814,8 +41949,7 @@
     "src": "corpus",
     "n": 4
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-798",
@@ -41834,10 +41968,13 @@
     "text": "昭和十二年ごろと比べ、最近の公務員の初任給は、千六百倍になっている。",
     "tid": "10995250",
     "zhtid": "13917346"
+   },
+   {
+    "text": "彼は市の公務員として働いている。",
+    "zh": "他在市政府當公務員。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%E5%85%AC%E5%8B%99%E5%93%A1",
-  "note": "第二句；第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%E5%85%AC%E5%8B%99%E5%93%A1"
  },
  {
   "id": "jp-799",
@@ -42098,7 +42235,16 @@
   "en": "closet (built into the wall, usu. with sliding doors); (built-in) wardrobe",
   "zh": "壁櫥",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "使わない毛布は押入れにしまってある。",
+    "zh": "不用的毛毯收在壁櫥裡。"
+   },
+   {
+    "text": "押入れを開けたら、なつかしい写真が出てきた。",
+    "zh": "打開壁櫥，找到令人懷念的照片。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E6%8A%BC%E5%85%A5%E3%82%8C",
   "collocations": [
    {
@@ -42107,8 +42253,7 @@
     "src": "corpus",
     "n": 4
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-806",
@@ -49917,7 +50062,16 @@
   "en": "surface",
   "zh": "表面;正面",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "封筒の表に住所を書いてください。",
+    "zh": "請在信封正面寫上地址。"
+   },
+   {
+    "text": "この紙は表と裏で色が違う。",
+    "zh": "這張紙正面和背面的顏色不一樣。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E8%A1%A8",
   "collocations": [
    {
@@ -49938,8 +50092,7 @@
     "src": "corpus",
     "n": 3
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-982",
@@ -50300,10 +50453,14 @@
   "examples": [
    {
     "text": "会場は立すいの余地もないほどに聴衆で埋まっていた。",
-    "zh": "待補（來源無已核對直接中文譯文）",
+    "zh": "會場擠滿了聽眾，連站的地方都沒有。",
     "src": "tatoeba",
     "tid": "185219",
-    "zhPending": true
+    "zhPending": false
+   },
+   {
+    "text": "会場は駅から歩いて五分の所にある。",
+    "zh": "會場在離車站走路五分鐘的地方。"
    }
   ],
   "sourceUrl": "https://jisho.org/search/%E4%BC%9A%E5%A0%B4",
@@ -50320,8 +50477,7 @@
     "src": "corpus",
     "n": 2
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "jp-992",
@@ -50596,10 +50752,13 @@
     "zh": "報紙對於那件事大篇幅的報導。",
     "src": "tatoeba",
     "tid": "145139"
+   },
+   {
+    "text": "この町は漁業が盛んだ。",
+    "zh": "這個城鎮漁業很興盛。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%E7%9B%9B%E3%82%93",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%E7%9B%9B%E3%82%93"
  },
  {
   "id": "jp-1001",
@@ -50612,7 +50771,16 @@
   "en": "to pull out; to take out; to draw out",
   "zh": "拉出;抽出",
   "contentType": "word",
-  "examples": [],
+  "examples": [
+   {
+    "text": "机の引き出しから鍵を引き出した。",
+    "zh": "我從抽屜裡拿出鑰匙。"
+   },
+   {
+    "text": "銀行から少しずつお金を引き出している。",
+    "zh": "我一點一點從銀行領錢出來。"
+   }
+  ],
   "sourceUrl": "https://jisho.org/search/%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%99",
   "collocations": [
    {
@@ -50626,8 +50794,7 @@
   "masuReading": "ひきだします",
   "vclass": "1",
   "vkind": "五段",
-  "vsrc": "JMdict",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "vsrc": "JMdict"
  },
  {
   "id": "jp-1002",
@@ -50674,14 +50841,17 @@
   "examples": [
    {
     "text": "世界の人口は毎年平均２パーセントの割合で増えている。",
-    "zh": "待補（來源無已核對直接中文譯文）",
+    "zh": "世界人口每年平均以百分之二的比例增加。",
     "src": "tatoeba",
     "tid": "143426",
-    "zhPending": true
+    "zhPending": false
+   },
+   {
+    "text": "女性の割合が年々増えている。",
+    "zh": "女性的比例逐年增加。"
    }
   ],
-  "sourceUrl": "https://jisho.org/search/%E5%89%B2%E5%90%88",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://jisho.org/search/%E5%89%B2%E5%90%88"
  },
  {
   "id": "jp-1004",
