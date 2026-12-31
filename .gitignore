@@ -4,3 +4,7 @@ tools/quiz-sweep2.js
 tools/sw4.js
 tools/pos-check.js
 tools/pc2.js
+
+# python bytecode from tools/
+__pycache__/
+*.pyc

@@ -37,6 +37,44 @@ def norm_zh(t):
         t = t.replace(a, b)
     return t
 
+# Pending-example gap clauses. Every shape that exists in the bank, so a note is
+# cleaned once its entry reaches two examples. Translation-pending clauses
+# (例句中文譯文待補 / 例句中文翻譯待補 / 第二句例句中文譯文待補) are deliberately
+# NOT listed here: they describe a missing Chinese translation, not a missing
+# example, and a note may legitimately keep one after its examples are filled.
+GAP_RES = [
+    # 例句待補：缺 N 句來源例句；不編造（列入每日檢查回補）
+    # 第二句例句待補：缺 N 句來源例句；列入日常檢查回補。
+    # 第二句例句待補：原第二句與第一句重複（已移除），缺 N 句來源例句；不編造（列入每日檢查回補）
+    re.compile(r'(?:第二句)?例句待補：(?:原第二句與第一句重複（已移除），)?缺 \d+ 句來源例句；'
+               r'(?:不編造（列入每日檢查回補）|列入日常檢查回補。)'),
+    # 例句／中文待補：缺 N 句來源例句、M 句已收例句中文；不編造，後續查核回補。
+    re.compile(r'例句／中文待補：缺 \d+ 句來源例句、\d+ 句已收例句中文；不編造，後續查核回補。'),
+    # 第二句雙語例句待補（來源不足；…）  雙語例句待補（來源句不足；…）
+    # 雙語例句待補（現有來源句譯文不可靠，不採用；…）
+    re.compile(r'(?:第二句)?雙語例句待補（[^）]*）'),
+    # 第二句例句待補；   — a bare claim with no reason clause, which may sit in
+    # front of an independent translation clause that has to survive.
+    re.compile(r'第二句例句待補；'),
+]
+
+def strip_gap(note):
+    """Remove every pending-example gap clause from a note.
+
+    Returns (note, removed_count). Translation-pending clauses are left alone.
+    """
+    removed = 0
+    for rx in GAP_RES:
+        note, n = rx.subn('', note)
+        removed += n
+    note = re.sub(r'^[；;，,]\s*', '', note)
+    note = re.sub(r'[；;]{2,}', '；', note)
+    note = re.sub(r'。{2,}', '。', note)
+    note = re.sub(r'[；;]\s*。', '。', note)
+    note = re.sub(r'\s*[；;]\s*$', '', note)
+    note = re.sub(r'^第二句[；;。]?\s*', '', note)
+    return note.strip(), removed
+
 def punct_norm(t):
     t = unicodedata.normalize('NFKC', t)
     return re.sub(r'[。．.、，,！!？?・\s]', '', t)
@@ -131,7 +169,6 @@ def apply(review_path):
     p = os.path.join(R, 'src', 'words.json')
     W = json.load(open(p))
     byid = {w['id']: w for w in W}
-    GAP_RE = re.compile(r'例句待補：缺 [12] 句來源例句；不編造（列入每日檢查回補）')
     for c in keep:
         w = byid[c['id']]
         assert len(w['examples']) < 2, w['id'] + ' already full'
@@ -144,7 +181,7 @@ def apply(review_path):
             e['zhPending'] = True
         w['examples'].append(e)
         need = 2 - len(w['examples'])
-        base = GAP_RE.sub('', w.get('note', '')).rstrip('；')
+        base, _ = strip_gap(w.get('note', ''))
         if need:
             w['note'] = (base + '；' if base else '') + \
                 '例句待補：缺 %d 句來源例句；不編造（列入每日檢查回補）' % need
