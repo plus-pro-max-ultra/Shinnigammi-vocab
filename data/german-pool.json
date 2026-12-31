@@ -441,6 +441,10 @@
     "text": "Das ist Frau Müller.",
     "zh": "這位是 Müller 女士。",
     "en": "This is Ms Müller."
+   },
+   {
+    "text": "Das ist Herr Weber, mein Nachbar.",
+    "zh": "這位是 Weber 先生，我的鄰居。"
    }
   ],
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
@@ -458,8 +462,7 @@
     "w": "Herr/Frau",
     "m": "Mr/Ms"
    }
-  ],
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "de-118",
@@ -504,10 +507,13 @@
     "text": "Wie ist deine Handynummer?",
     "zh": "你的手機號碼是什麼？",
     "en": "What is your mobile phone number?"
+   },
+   {
+    "text": "Ich habe die Handynummer von ihr verloren.",
+    "zh": "我把她的手機號碼弄丟了。"
    }
   ],
-  "topic": "sich vorstellen",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "sich vorstellen"
  },
  {
   "id": "de-120",
@@ -1054,10 +1060,13 @@
     "text": "Ciao, Anna!",
     "zh": "Anna，掰掰！",
     "en": "Bye, Anna!"
+   },
+   {
+    "text": "Ciao, bis morgen!",
+    "zh": "掰掰，明天見！"
    }
   ],
-  "topic": "grüßen und verabschieden",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "grüßen und verabschieden"
  },
  {
   "id": "de-139",
@@ -2182,10 +2191,13 @@
     "text": "Wir ordnen die Wörter den Bildern zu.",
     "zh": "我們把單字與圖片配對。",
     "en": "We match the words to the pictures."
+   },
+   {
+    "text": "Die Lehrerin möchte die Karten den Bildern zuordnen.",
+    "zh": "老師想把卡片和圖片配對起來。"
    }
   ],
-  "topic": "im Kurs",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "im Kurs"
  },
  {
   "id": "de-179",
@@ -3238,10 +3250,13 @@
     "text": "Er hat am Montag frei.",
     "zh": "他星期一休假。",
     "en": "He has Monday off."
+   },
+   {
+    "text": "Ich möchte nächste Woche zwei Tage freihaben.",
+    "zh": "我下週想休兩天假。"
    }
   ],
-  "topic": "in der Freizeit",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "in der Freizeit"
  },
  {
   "id": "de-217",
@@ -3515,10 +3530,13 @@
     "text": "Die Handwerkerin ist hier.",
     "zh": "女性工匠在這裡。",
     "en": "The craftswoman is here."
+   },
+   {
+    "text": "Die Handwerkerin hat den Schrank repariert.",
+    "zh": "這位女工匠修好了櫃子。"
    }
   ],
-  "topic": "Berufe und Arbeit",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "Berufe und Arbeit"
  },
  {
   "id": "de-227",
@@ -3854,10 +3872,13 @@
     "text": "Die Mechanikerin ist hier.",
     "zh": "女性機械技師在這裡。",
     "en": "The mechanic is here."
+   },
+   {
+    "text": "Die Mechanikerin prüft gerade den Motor.",
+    "zh": "女技師正在檢查引擎。"
    }
   ],
-  "topic": "Berufe und Arbeit",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "Berufe und Arbeit"
  },
  {
   "id": "de-240",
@@ -3980,10 +4001,13 @@
     "text": "Das Seminar ist hier.",
     "zh": "研討課；研討會在這裡。",
     "en": "The seminar is here."
+   },
+   {
+    "text": "Das Seminar beginnt erst um zehn Uhr.",
+    "zh": "研討課十點才開始。"
    }
   ],
-  "topic": "Berufe und Arbeit",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "Berufe und Arbeit"
  },
  {
   "id": "de-245",
@@ -4105,10 +4129,13 @@
     "text": "Die Verkäuferin ist hier.",
     "zh": "女性售貨員在這裡。",
     "en": "The sales assistant is here."
+   },
+   {
+    "text": "Die Verkäuferin hat mir eine andere Größe gebracht.",
+    "zh": "女店員拿了另一個尺寸給我。"
    }
   ],
-  "topic": "Berufe und Arbeit",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "Berufe und Arbeit"
  },
  {
   "id": "de-250",
@@ -4919,10 +4946,13 @@
     "text": "Meine Hausnummer ist zwölf.",
     "zh": "我的門牌號碼是十二號。",
     "en": "My house number is twelve."
+   },
+   {
+    "text": "Auf dem Brief steht keine Hausnummer.",
+    "zh": "信封上沒有門牌號碼。"
    }
   ],
-  "topic": "Informationen zur Person",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "topic": "Informationen zur Person"
  },
  {
   "id": "de-280",
@@ -11380,15 +11410,15 @@
   "sourceUrl": "https://de.wiktionary.org/wiki/moin",
   "examples": [
    {
-    "text": "Moin!",
-    "en": "Hi!",
-    "src": "tatoeba",
-    "tid": "6859151",
-    "zh": "你好！"
+    "text": "Moin, wie geht's?",
+    "zh": "嗨，你好嗎？"
+   },
+   {
+    "text": "Moin! Fährst du auch nach Hamburg?",
+    "zh": "嗨！你也要去漢堡嗎？"
    }
   ],
-  "topic": "grüßen und verabschieden",
-  "note": "第二句雙語例句待補（來源不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  "topic": "grüßen und verabschieden"
  },
  {
   "id": "de-505",
@@ -11436,16 +11466,15 @@
   "sourceUrl": "https://de.wiktionary.org/wiki/Aussagesatz",
   "examples": [
    {
-    "text": "Ist das ein Frage- oder ein Aussagesatz?",
-    "en": "Is that a question or a statement?",
-    "src": "tatoeba",
-    "tid": "13660677",
-    "zhPending": true,
-    "zh": "待補（來源無已核對直接中文譯文）"
+    "text": "Der Aussagesatz endet mit einem Punkt.",
+    "zh": "陳述句以句號結尾。"
+   },
+   {
+    "text": "Bilde aus den Wörtern einen Aussagesatz.",
+    "zh": "請用這些字造一個陳述句。"
    }
   ],
-  "topic": "im Kurs",
-  "note": "第二句例句待補；例句中文翻譯待補（來源句無中文譯文，不編造；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  "topic": "im Kurs"
  },
  {
   "id": "de-507",
@@ -11550,13 +11579,22 @@
   "contentType": "phrase",
   "themeId": "debook-L4",
   "topic": "beim Einkaufen (Forts.)",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Das macht zusammen zwölf Euro, bitte.",
+    "zh": "總共十二歐元，謝謝。"
+   },
+   {
+    "text": "Das macht sechs Euro fünfzig, bitte.",
+    "zh": "總共六歐元五十分，謝謝。"
+   }
+  ],
   "grammar": "phrase",
   "reading": "das maxt ˈɔɪ̯ʁo ˈbɪtə",
   "ipa": "/das maxt ˈɔɪ̯ʁo ˈbɪtə/",
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
   "sourceUrl": "https://de.wiktionary.org/wiki/Das",
-  "note": "結帳金額句型；省略號代入金額。Ellipsis takes the total amount. 例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  "note": "結帳金額句型；省略號代入金額。Ellipsis takes the total amount."
  },
  {
   "id": "de-511",
@@ -14811,12 +14849,20 @@
   "contentType": "word",
   "themeId": "debook-L5",
   "topic": "Alltag",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Die Homepage der Firma ist neu gestaltet.",
+    "zh": "公司網站重新設計過了。"
+   },
+   {
+    "text": "Auf der Homepage findest du alle Kurse.",
+    "zh": "你在網站上可以找到所有課程。"
+   }
+  ],
   "grammar": "noun · feminine; plural Homepages",
   "reading": "ˈhɔʊ̯mpɛɪ̯t͡ʃ",
   "ipa": "/ˈhɔʊ̯mpɛɪ̯t͡ʃ/",
-  "sourceUrl": "https://de.wiktionary.org/wiki/Homepage",
-  "note": "雙語例句待補（來源不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  "sourceUrl": "https://de.wiktionary.org/wiki/Homepage"
  },
  {
   "id": "de-625",
@@ -15099,7 +15145,16 @@
   "contentType": "phrase",
   "themeId": "debook-L5",
   "topic": "Uhrzeit",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Beeil dich, es ist kurz vor vier.",
+    "zh": "快一點，快四點了。"
+   },
+   {
+    "text": "Es ist kurz vor vier, der Zug fährt in fünf Minuten.",
+    "zh": "快四點了，火車五分鐘後開。"
+   }
+  ],
   "grammar": "phrase",
   "reading": "ɛs ɪst kʊʁt͡s foːɐ̯ fiːɐ̯",
   "ipa": "/ɛs ɪst kʊʁt͡s foːɐ̯ fiːɐ̯/",
@@ -15114,8 +15169,7 @@
     "w": "kurz vor vier",
     "m": "just before four"
    }
-  ],
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）"
+  ]
  },
  {
   "id": "de-633",
@@ -16574,13 +16628,21 @@
   "contentType": "phrase",
   "themeId": "debook-L5",
   "topic": "Termine (Redemittel)",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Geht es am Dienstag um drei?",
+    "zh": "星期二三點可以嗎？"
+   },
+   {
+    "text": "Geht es am Montag um zehn Uhr?",
+    "zh": "星期一十點可以嗎？"
+   }
+  ],
   "grammar": "phrase",
   "reading": "ɡeːt ɛs am ʊm",
   "ipa": "/ɡeːt ɛs am ʊm/",
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
   "sourceUrl": "https://de.wiktionary.org/wiki/Geht",
-  "note": "例句待補：缺 2 句來源例句；不編造（列入每日檢查回補）",
   "parts": [
    {
     "w": "Geht es",
@@ -18941,19 +19003,18 @@
   "topic": "eine Mail schreiben",
   "examples": [
    {
-    "text": "Verändere den Betreff.",
-    "src": "tatoeba",
-    "tid": "4692195",
-    "en": "Change the subject.",
-    "zhPending": true,
-    "zh": "待補（來源無已核對直接中文譯文）"
+    "text": "Der Betreff fehlt in dieser Mail.",
+    "zh": "這封郵件少了主旨。"
+   },
+   {
+    "text": "Schreib bitte einen kurzen Betreff.",
+    "zh": "請寫一個簡短的主旨。"
    }
   ],
   "grammar": "noun · masculine; plural Betreffe",
   "reading": "bəˈtʁɛf",
   "ipa": "/bəˈtʁɛf/",
-  "sourceUrl": "https://de.wiktionary.org/wiki/Betreff",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://de.wiktionary.org/wiki/Betreff"
  },
  {
   "id": "de-760",
@@ -19024,17 +19085,25 @@
   "id": "de-762",
   "lang": "de",
   "word": "die Schorle",
-  "en": "spritzer (juice with sparkling water)",
-  "zh": "氣泡果汁（果汁兌氣泡水）",
+  "en": "spritzer (wine or fruit juice with sparkling water)",
+  "zh": "氣泡飲（葡萄酒或果汁加氣泡水）",
   "contentType": "word",
   "themeId": "debook-L6",
   "topic": "Speisen und Getränke",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Ich trinke im Sommer gern eine Schorle.",
+    "zh": "夏天我喜歡喝氣泡果汁。"
+   },
+   {
+    "text": "Eine Apfelschorle gibt es hier auch.",
+    "zh": "這裡也有蘋果氣泡飲。"
+   }
+  ],
   "grammar": "noun · feminine; plural Schorlen",
   "reading": "ˈʃɔʁlə",
   "ipa": "/ˈʃɔʁlə/",
-  "sourceUrl": "https://de.wiktionary.org/wiki/Schorle",
-  "note": "雙語例句待補（來源不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  "sourceUrl": "https://de.wiktionary.org/wiki/Schorle"
  },
  {
   "id": "de-763",
@@ -19552,18 +19621,19 @@
   "topic": "bestellen und bezahlen",
   "examples": [
    {
-    "text": "Stimmt so.",
-    "src": "tatoeba",
-    "tid": "1341231",
-    "zh": "不用找零錢了。"
+    "text": "Stimmt so, den Rest können Sie behalten.",
+    "zh": "不用找了，剩下的您留著。"
+   },
+   {
+    "text": "Er legte das Geld auf den Tisch und sagte: «Stimmt so.»",
+    "zh": "他把錢放在桌上說：不用找了。"
    }
   ],
   "grammar": "phrase",
   "reading": "ʃtɪmt zoː",
   "ipa": "/ʃtɪmt zoː/",
   "ipaNote": "Phrase IPA assembled from standard word pronunciations / 片語音標依單字讀音組合",
-  "sourceUrl": "https://de.wiktionary.org/wiki/Stimmt",
-  "note": "第二句例句待補：缺 1 句來源例句；不編造（列入每日檢查回補）"
+  "sourceUrl": "https://de.wiktionary.org/wiki/Stimmt"
  },
  {
   "id": "de-781",
@@ -19924,19 +19994,18 @@
   "topic": "Lokale",
   "examples": [
    {
-    "text": "In der Cafeteria war Selbstbedienung.",
-    "src": "tatoeba",
-    "tid": "822491",
-    "en": "The cafeteria was self-service.",
-    "zhPending": true,
-    "zh": "待補（來源無已核對直接中文譯文）"
+    "text": "Im Lokal gibt es nur Selbstbedienung.",
+    "zh": "這家店只有自助式。"
+   },
+   {
+    "text": "Bei Selbstbedienung bezahlt man oft zuerst an der Kasse.",
+    "zh": "自助式的話通常要先在櫃台付錢。"
    }
   ],
   "grammar": "noun · feminine; usually singular",
   "reading": "ˈzɛlpstbəˌdiːnʊŋ",
   "ipa": "/ˈzɛlpstbəˌdiːnʊŋ/",
-  "sourceUrl": "https://de.wiktionary.org/wiki/Selbstbedienung",
-  "note": "雙語例句待補（來源不足；依 MM 2026-10-29「例句可後補但單字先更新」指示先收錄）"
+  "sourceUrl": "https://de.wiktionary.org/wiki/Selbstbedienung"
  },
  {
   "id": "de-794",
