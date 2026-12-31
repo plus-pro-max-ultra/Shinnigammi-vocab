@@ -15471,6 +15471,7 @@ Error generating stack: ` +
                           "\u7248\u672C\uFF1A",
                           O1,
                         ),
+                        s.default.createElement(VersionAdvisory),
                         s.default.createElement(
                           "p",
                           { className: "muted src-credit" },
@@ -19736,18 +19737,29 @@ Error generating stack: ` +
       ),
     );
   }
-  try {
-    fetch(location.pathname + "?nc=" + Date.now(), { cache: "no-store" })
-      .then((r) => r.text())
-      .then((t) => {
-        let m = /O1 = "([^"]+)"/.exec(t);
-        if (m && m[1] !== O1 && sessionStorage.getItem("mmv:reloaded") !== m[1]) {
-          sessionStorage.setItem("mmv:reloaded", m[1]);
-          location.replace(location.pathname + "?v=" + encodeURIComponent(m[1]) + location.hash);
-        }
-      })
-      .catch(() => {});
-  } catch {}
+  const pageGeneration = __GENERATION__;
+  const versionCheck = (async () => {
+    try {
+      const response = await fetch(new URL("version.json", location.href), { cache: "no-store" });
+      if (!response.ok) return false;
+      const { generation } = await response.json();
+      return Number.isSafeInteger(generation) && generation > pageGeneration;
+    } catch {
+      return false;
+    }
+  })();
+  function VersionAdvisory() {
+    const [available, setAvailable] = (0, s.useState)(false);
+    (0, s.useEffect)(() => {
+      let mounted = true;
+      versionCheck.then((newer) => { if (mounted && newer) setAvailable(true); });
+      return () => { mounted = false; };
+    }, []);
+    return available ? s.default.createElement(
+      "p", { className: "muted version-advisory" },
+      "偵測到較新的版本資訊。完成手上的操作後，可重新整理再確認。",
+    ) : null;
+  }
   /^#\/word\//.test(location.hash) &&
     history.replaceState(null, "", location.pathname + location.search + "#/");
   (0, Mm.createRoot)(document.getElementById("root")).render(

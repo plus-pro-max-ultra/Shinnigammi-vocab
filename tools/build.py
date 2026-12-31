@@ -1,9 +1,48 @@
 #!/usr/bin/env python3
-"""Build index.html from src/. Usage: python3 tools/build.py [version-string]
+"""Build index.html and version.json from src/. Run with --help for release checks.
 Replaces BUILD stamp in app.js, inlines words.json, CONTROL.md, css, and js into the template."""
-import sys,os,re,json,datetime
+import argparse,datetime,hashlib,json,os,re,sys,time
+from pathlib import Path
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 rd=lambda p:open(os.path.join(R,'src',p),encoding='utf-8').read()
+
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('version',nargs='?',default='dev')
+parser.add_argument('--release-base-html',type=Path,help='verified live index.html before release')
+parser.add_argument('--release-base-manifest',type=Path,help='verified matching live version.json')
+parser.add_argument('--legacy-base-sha256',help='expected reviewed live HTML SHA-256, first migration only')
+args=parser.parse_args()
+if not args.release_base_html and (args.release_base_manifest or args.legacy_base_sha256):
+    parser.error('release metadata requires --release-base-html')
+
+def generation_of(html,manifest):
+    content=html.read_bytes() if html.exists() else b''
+    markers=re.findall(rb'^  const pageGeneration = ([0-9]+);$',content,re.MULTILINE)
+    if not markers and manifest is None:
+        return 0
+    if len(markers)!=1 or manifest is None:
+        raise ValueError('HTML and version.json must be provided as a matching pair')
+    g=json.loads(manifest.read_text(encoding='utf-8'))['generation']
+    if type(g) is not int or not 0<g<2**53 or g!=int(markers[0]):
+        raise ValueError('HTML and version.json generations do not match')
+    return g
+
+try:
+    local_manifest=Path(R,'version.json')
+    floor=generation_of(Path(R,'index.html'),local_manifest if local_manifest.exists() else None)
+    if args.release_base_html:
+        live=generation_of(args.release_base_html,args.release_base_manifest)
+        if live==0:
+            if args.legacy_base_sha256!=hashlib.sha256(args.release_base_html.read_bytes()).hexdigest():
+                raise ValueError('legacy migration requires the exact reviewed live HTML SHA-256')
+        elif args.legacy_base_sha256:
+            raise ValueError('legacy migration flag cannot be used for a live generation pair')
+        floor=max(floor,live)
+    generation=time.time_ns()//1000
+    if not floor<generation<2**53:
+        raise ValueError(f'new generation must be a safe integer strictly above {floor}; check the clock')
+except (OSError,ValueError,TypeError,KeyError) as exc:
+    parser.error(str(exc))
 
 def md_to_html(md):
     """Minimal markdown -> HTML for CONTROL.md (headings, lists, bold, code, links, paragraphs)."""
@@ -59,9 +98,11 @@ if _incomplete:
     print('WARN: <2 examples without 待補 note:',', '.join(_incomplete))
 os.makedirs(os.path.join(R,'data'),exist_ok=True)
 open(os.path.join(R,'data','german-pool.json'),'w',encoding='utf-8').write(_json.dumps([x for x in _w if x.get('lang')=='de'],ensure_ascii=False,indent=1))
-ver=sys.argv[1] if len(sys.argv)>1 else 'dev'
-stamp=ver+' '+datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime('%m%d-%H%M')
+now=datetime.datetime.fromtimestamp(generation//1000000,datetime.timezone(datetime.timedelta(hours=8)))
+stamp=args.version+' '+now.strftime('%m%d-%H%M')
+js=js.replace('__GENERATION__',str(generation))
 js=js.replace('__BUILD__',stamp)
 out=rd('tpl_head.txt')+rd('style.css')+rd('tpl_mid.txt')+js.replace('</script','<\\/script')+rd('tpl_tail.txt')
 open(os.path.join(R,'index.html'),'w',encoding='utf-8').write(out)
-print('built',stamp,len(out))
+local_manifest.write_text(json.dumps({'generation':generation},separators=(',',':'))+'\n',encoding='utf-8')
+print('built',stamp,len(out),'generation',generation)
