@@ -52,6 +52,8 @@ def stem_of(entry):
         return word[:-1]
     if 'い形容詞' in pos and word.endswith('い'):
         return word[:-1]
+    if word.endswith('なる'):
+        return word[:-1]      # honorific/idiomatic なる forms: ご覧になる -> ご覧にな(ります)
     return word
 
 def clean_note(note, all_translated):
