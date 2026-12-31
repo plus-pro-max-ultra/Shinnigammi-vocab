@@ -78,6 +78,27 @@ def md_to_html(md):
 
 wj=rd('words.json').strip()
 js=rd('app.js').replace('__WORDS__',wj)
+
+# Guard: no lesson may ship the old English-only zh pointer, and the lesson being added
+# must carry real Traditional Chinese in its sections, grammar card and practice answers.
+_POINTER = '\u672c\u8ab2\u7528\u82f1\u6587\u8b1b\u89e3'
+def _cjk(s): return sum(1 for c in (s or '') if '\u3400' <= c <= '\u9fff')
+def check_zh(lessons):
+    for l in lessons:
+        for s in l.get('sections') or []:
+            assert _POINTER not in (s.get('zh') or ''), str(l.get('id')) + ': English-only zh pointer in a section'
+        for g in l.get('grammar') or []:
+            assert _POINTER not in (g.get('zh') or ''), str(l.get('id')) + ': English-only zh pointer in the grammar card'
+    new = lessons[-1]
+    for i, s in enumerate(new.get('sections') or []):
+        if len((s.get('en') or '').strip()) >= 40:
+            assert _cjk(s.get('zh')) >= 20, str(new.get('id')) + ': section %d needs a full Chinese explanation' % i
+    for g in new.get('grammar') or []:
+        if len((g.get('note') or '').strip()) >= 40:
+            assert _cjk(g.get('zh')) >= 20, str(new.get('id')) + ': grammar card needs a full Chinese note'
+    for i, p in enumerate(new.get('practice') or []):
+        assert _cjk(p.get('a')) >= 3, str(new.get('id')) + ': practice answer %d needs Chinese' % i
+check_zh(json.loads(rd('lessons.json')))
 js=js.replace('__LESSONS__',rd('lessons.json').strip())
 import json as _json
 _w=_json.loads(wj)

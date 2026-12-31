@@ -5320,17 +5320,17 @@
    {
     "h": "Grammar: Either, both, or neither",
     "en": "Start with one sentence: Ich nehme Kaffee. (I'll have coffee.) Now link two choices after nehme. Put the first connector word before the first choice, and the second before the second choice.\n\nentweder ... oder = either ... or. Ich nehme entweder Kaffee oder Tee. (I'll have either coffee or tea.) I'm choosing between the two.\n\nsowohl ... als auch = both ... and. Ich nehme sowohl Kaffee als auch Tee. (I'll have both coffee and tea.) Both are included.\n\nweder ... noch = neither ... nor. Ich nehme weder Kaffee noch Tee. (I'll have neither coffee nor tea.) Weder ... noch already makes both choices negative, so don't add nicht.\n\nIn these sentences the two choices fill the same slot: each is something you could order. Nehme stays in second position, and there's no comma between the two items. Unlike sodass in Lesson 31, these examples don't start a subordinate clause.",
-    "zh": "本課用英文講解，請點上方 EN 或中英。"
+    "zh": "先看一句話：Ich nehme Kaffee.（我要咖啡，也就是點一杯咖啡。）接著在 nehme 後面接兩個選項：第一個連接詞放在第一個選項前，第二個放在第二個選項前。\n\nentweder ... oder 是「要嘛…要嘛…」，二選一：Ich nehme entweder Kaffee oder Tee.（我要嘛咖啡，要嘛茶。）兩個之間選一個。\n\nsowohl ... als auch 是「既…又…」，兩個都要：Ich nehme sowohl Kaffee als auch Tee.（我咖啡和茶都要。）兩者都包含在內。\n\nweder ... noch 是「既不…也不…」，兩個都不要：Ich nehme weder Kaffee noch Tee.（我咖啡和茶都不要。）weder ... noch 本身已經把兩個選項都否定了，所以不要再加 nicht。\n\n這幾句裡的兩個選項佔同一個位置，都是可以點的東西；nehmen 在這裡是「點、要」的意思，不是「喝」。nehme 保持在第二位置，兩個項目之間不加逗號。和第 31 課的 sodass 不同，這些例子不會開啟從屬子句。"
    },
    {
     "h": "Textbook review",
     "en": "Review the eight food and drink words from Lektion 4. Tap a word to open its card.",
-    "zh": ""
+    "zh": "複習第 4 課的八個食物與飲料單字。點單字可以開啟字卡。"
    },
    {
     "h": "Learn more",
     "en": "Deutsche Welle explains the connector pairs. IDS grammis gives the comma rule for linked items (§71).\nhttps://learngerman.dw.com/de/doppelkonjunktionen/l-70895734/gr-70896202\nhttps://grammis.ids-mannheim.de/rechtschreibung/6201",
-    "zh": ""
+    "zh": "德國之聲（DW）說明這幾組配對連接詞。IDS grammis 說明並列成分的逗號規則（§71）。\nhttps://learngerman.dw.com/de/doppelkonjunktionen/l-70895734/gr-70896202\nhttps://grammis.ids-mannheim.de/rechtschreibung/6201"
    }
   ],
   "words": [
@@ -5346,41 +5346,42 @@
   "grammar": [
    {
     "point": "entweder ... oder / sowohl ... als auch / weder ... noch",
-    "note": "Use the pairs for a choice, both items, or neither. Each part comes before the item it introduces."
+    "note": "Use the pairs for a choice, both items, or neither. Each part comes before the item it introduces.",
+    "zh": "要表達二選一、兩者都要或兩者都不要時，用這三組配對連接詞；每一半都放在它所帶的項目前面。"
    }
   ],
   "practice": [
    {
     "q": "Choose the pair for one drink, not both: Ich nehme ___ Kaffee ___ Tee.",
-    "a": "Ich nehme entweder Kaffee oder Tee. Use entweder ... oder to give alternatives."
+    "a": "Ich nehme entweder Kaffee oder Tee. Use entweder ... oder to give alternatives. 用 entweder ... oder 表示二選一。"
    },
    {
     "q": "Fill in the pair for both: Ich kaufe ___ Brot ___ Kuchen.",
-    "a": "Ich kaufe sowohl Brot als auch Kuchen. Both items are on the shopping list."
+    "a": "Ich kaufe sowohl Brot als auch Kuchen. Both items are on the shopping list. 兩樣都要買，所以用 sowohl ... als auch。"
    },
    {
     "q": "Fill in the pair for neither: Ich trinke ___ Milch ___ Kaffee.",
-    "a": "Ich trinke weder Milch noch Kaffee. Weder ... noch already means neither."
+    "a": "Ich trinke weder Milch noch Kaffee. Weder ... noch already means neither. weder ... noch 本身就是「兩者都不」。"
    },
    {
     "q": "Put these in order: Ich / oder / trinke / Wasser / entweder / Tee. Put Wasser first among the choices.",
-    "a": "Ich trinke entweder Wasser oder Tee. Trinke is second; either item could follow trinke on its own."
+    "a": "Ich trinke entweder Wasser oder Tee. Trinke is second; either item could follow trinke on its own. trinke 在第二位；兩個選項各自都可以單獨接在 trinke 後面。"
    },
    {
     "q": "Remove the extra negative: Ich kaufe nicht weder Brot noch Kuchen.",
-    "a": "Ich kaufe weder Brot noch Kuchen. Remove nicht."
+    "a": "Ich kaufe weder Brot noch Kuchen. Remove nicht. 去掉 nicht，weder ... noch 已經是否定。"
    },
    {
     "q": "Fix the punctuation: Ich nehme sowohl Tee, als auch Wasser.",
-    "a": "Ich nehme sowohl Tee als auch Wasser. No comma between the two items in this sentence."
+    "a": "Ich nehme sowohl Tee als auch Wasser. No comma between the two items in this sentence. 這句裡兩個項目之間不加逗號。"
    },
    {
     "q": "Rewrite using sowohl ... als auch: Ich esse einen Apfel und eine Banane.",
-    "a": "Ich esse sowohl einen Apfel als auch eine Banane. Keep both objects and their articles."
+    "a": "Ich esse sowohl einen Apfel als auch eine Banane. Keep both objects and their articles. 兩個受詞和它們的冠詞都要保留。"
    },
    {
     "q": "Write a sentence ordering neither of two items. Start with Ich nehme and choose two words from the review list.",
-    "a": "Model: Ich nehme weder Wasser noch Milch. Put weder before the first item and noch before the second."
+    "a": "Model: Ich nehme weder Wasser noch Milch. Put weder before the first item and noch before the second. 範例句：weder 放在第一個項目前，noch 放在第二個項目前。"
    }
   ],
   "wordGloss": "en"
@@ -5502,17 +5503,17 @@
    {
     "h": "Grammar: Subject relative clauses",
     "en": "A relative clause tells you more about a noun. In this lesson, the relative pronoun is the subject of that clause: it tells you who or what does the action or is being described. In English, it often corresponds to who or that.\n\nChoose by gender and number: masculine singular der; feminine singular die; neuter singular das; plural die. The noun gives you its gender and number. The pronoun is nominative here because it is the subject inside the relative clause.\n\nMasculine: Ich kenne einen Lehrer, der jeden Dienstag mit dem Bus zur Schule fährt. (I know a teacher who takes the bus to school every Tuesday.) Einen Lehrer is the object of kenne, but der is the subject of fährt. You do not carry the case of einen Lehrer into the relative clause.\n\nFeminine: Da ist die Ärztin, die heute bis acht arbeitet. (There's the doctor who is working until eight today.)\n\nNeuter: Das Buch, das neben der Lampe liegt, ist für dich. (The book that's lying next to the lamp is for you.)\n\nPlural: Da kommen die Kollegen, die morgen mit mir nach Bonn fahren. (Here come the colleagues who are going to Bonn with me tomorrow.) Die refers to the colleagues, so use plural fahren.\n\nPut the relative clause right after the noun in these examples. Start it with a comma and put its conjugated verb last. If the main sentence continues afterward, close the clause with a second comma, as in the sentence about the book.",
-    "zh": "本課用英文講解，請點上方 EN 或中英。"
+    "zh": "關係子句用來補充說明一個名詞。本課的關係代名詞是子句裡的主語：它告訴你誰做了這個動作，或誰是被描述的一方。英文常對應 who 或 that。\n\n依性別和單複數選：陽性單數 der；陰性單數 die；中性單數 das；複數 die。名詞決定性別和單複數。這裡代名詞用主格，因為它在關係子句裡是主語。\n\n陽性：Ich kenne einen Lehrer, der jeden Dienstag mit dem Bus zur Schule fährt.（我認識一位老師，他每週二搭公車去學校。）einen Lehrer 是 kenne 的受詞，但 der 是 fährt 的主語；不要把 einen Lehrer 的格帶進關係子句。\n\n陰性：Da ist die Ärztin, die heute bis acht arbeitet.（那位今天工作到八點的女醫師在那裡。）\n\n中性：Das Buch, das neben der Lampe liegt, ist für dich.（放在檯燈旁邊的那本書是給你的。）\n\n複數：Da kommen die Kollegen, die morgen mit mir nach Bonn fahren.（同事們來了，他們明天要跟我一起去波昂。）die 指的是同事，所以動詞用複數 fahren。\n\n這些例子裡關係子句緊接在名詞後面。子句前要加逗號，變位動詞放在子句句尾。主要子句若在後面繼續，才在子句結束處再加一個逗號，例如講書的那一句。"
    },
    {
     "h": "Textbook review",
     "en": "Review eight words from Lektion 2: people, places, and a book. Tap a word to open its card.",
-    "zh": ""
+    "zh": "複習第 2 課的八個單字：人物、地點和一本書。點單字可以開啟字卡。"
    },
    {
     "h": "Learn more",
     "en": "Deutsche Welle reviews nominative relative clauses. IDS grammis explains the commas around subordinate clauses (§73).\nhttps://learngerman.dw.com/de/relativs%C3%A4tze-nominativ/l-40575951/gr-40577791\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203",
-    "zh": ""
+    "zh": "德國之聲（DW）複習主格關係子句。IDS grammis 說明從屬子句前後的逗號（§73）。\nhttps://learngerman.dw.com/de/relativs%C3%A4tze-nominativ/l-40575951/gr-40577791\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203"
    }
   ],
   "words": [
@@ -5528,41 +5529,42 @@
   "grammar": [
    {
     "point": "Subject relative pronouns: der / die / das / die",
-    "note": "Match the noun’s gender and number. The pronoun is the subject of the relative clause. Use commas and put the conjugated verb at the end of the clause."
+    "note": "Match the noun’s gender and number. The pronoun is the subject of the relative clause. A comma comes before the relative clause, and a second comma closes it only when the main clause continues afterwards; the conjugated verb goes at the end of the clause.",
+    "zh": "依名詞的性別和單複數選 der / die / das / die。代名詞是關係子句的主語。子句前要加逗號，變位動詞放在子句句尾；主要子句若在後面繼續，才再加一個收尾逗號。"
    }
   ],
   "practice": [
    {
     "q": "Choose the subject relative pronoun (der, die or das): Ich suche einen Arzt, ___ auch am Samstag arbeitet.",
-    "a": "Ich suche einen Arzt, der auch am Samstag arbeitet. Einen Arzt is the object of suche, but der is the subject of arbeitet. Its case comes from its own clause."
+    "a": "Ich suche einen Arzt, der auch am Samstag arbeitet. Einen Arzt is the object of suche, but der is the subject of arbeitet. Its case comes from its own clause. einen Arzt 是 suche 的受詞，但 der 是 arbeitet 的主語；格由它自己在子句裡的角色決定。"
    },
    {
     "q": "Choose the subject relative pronoun (der, die or das): Das ist die Schule, ___ um halb acht öffnet.",
-    "a": "Das ist die Schule, die um halb acht öffnet. Schule is feminine singular."
+    "a": "Das ist die Schule, die um halb acht öffnet. Schule is feminine singular. Schule 是陰性單數，所以用 die。"
    },
    {
     "q": "Choose the subject relative pronoun (der, die or das): Wir suchen ein Restaurant, ___ sonntags bis zehn geöffnet ist.",
-    "a": "Wir suchen ein Restaurant, das sonntags bis zehn geöffnet ist. Restaurant is neuter singular; ist goes last."
+    "a": "Wir suchen ein Restaurant, das sonntags bis zehn geöffnet ist. Restaurant is neuter singular; ist goes last. Restaurant 是中性單數，所以用 das；ist 放在句尾。"
    },
    {
     "q": "Choose the subject relative pronoun (der, die or das): Da kommen die Kollegen, ___ morgen mit mir nach Bonn fahren.",
-    "a": "Da kommen die Kollegen, die morgen mit mir nach Bonn fahren. Use plural die with fahren."
+    "a": "Da kommen die Kollegen, die morgen mit mir nach Bonn fahren. Use plural die with fahren. 複數用 die，動詞跟著用 fahren。"
    },
    {
     "q": "Put the relative clause in order: Das ist eine Kollegin, [jeden Freitag / kommt / die / zu Fuß].",
-    "a": "Das ist eine Kollegin, die jeden Freitag zu Fuß kommt. Start the clause with die and move kommt to the end."
+    "a": "Das ist eine Kollegin, die jeden Freitag zu Fuß kommt. Start the clause with die and move kommt to the end. 子句以 die 開頭，把 kommt 移到句尾。"
    },
    {
     "q": "Add the two commas: Der Arzt der morgen in Köln arbeitet ist heute hier.",
-    "a": "Der Arzt, der morgen in Köln arbeitet, ist heute hier. The relative clause interrupts the main sentence Der Arzt ist heute hier."
+    "a": "Der Arzt, der morgen in Köln arbeitet, ist heute hier. The relative clause interrupts the main sentence Der Arzt ist heute hier. 關係子句插在主要子句 Der Arzt ist heute hier 中間，所以前後各一個逗號。"
    },
    {
     "q": "Combine: Das ist ein Buch. Das Buch liegt noch auf dem Küchentisch. Add a subject relative clause after ein Buch.",
-    "a": "Das ist ein Buch, das noch auf dem Küchentisch liegt. Das replaces Das Buch inside the new clause, and liegt moves to the end."
+    "a": "Das ist ein Buch, das noch auf dem Küchentisch liegt. Das replaces Das Buch inside the new clause, and liegt moves to the end. Das 取代子句裡的 Das Buch，liegt 移到句尾。"
    },
    {
     "q": "Write your own sentence about a person or place using a subject relative clause. Check your pronoun, comma, and verb position.",
-    "a": "Model: Das ist die Kollegin, die im Büro oft Französisch spricht. The feminine noun Kollegin takes die, and spricht goes last."
+    "a": "Model: Das ist die Kollegin, die im Büro oft Französisch spricht. The feminine noun Kollegin takes die, and spricht goes last. 範例句：陰性名詞 Kollegin 用 die，spricht 放在句尾。"
    }
   ],
   "wordGloss": "en"
@@ -5761,17 +5763,17 @@
    {
     "h": "Grammar: Object relative clauses",
     "en": "A relative clause tells you more about a noun. In Lesson 33 the relative pronoun was the subject of its clause. Here it is the direct object: it shows who or what receives the action in the relative clause. In English it often corresponds to who, which or that, or to nothing at all.\n\nGender and number still come from the noun, but the case now comes from the pronoun’s job inside the relative clause. As a direct object in these examples, it takes the accusative: masculine den, feminine die, neuter das, plural die. Only the masculine form changes.\n\nMasculine: Der Bahnhof, den wir gestern gesucht haben, liegt hinter dem Park. (The station we were looking for yesterday is behind the park.) Bahnhof is masculine singular, and den is the object of gesucht haben, so it is accusative.\n\nFeminine: Die Brücke, die sie gebaut haben, ist über hundert Meter lang. (The bridge they built is more than a hundred meters long.)\n\nNeuter: Das Hotel, das du empfohlen hast, liegt direkt am Hafen. (The hotel you recommended is right by the harbor.)\n\nPlural: Die Straßenbahnen, die wir jeden Morgen nehmen, sind meist pünktlich. (The trams we take every morning are usually on time.) Wir is the subject of nehmen; die stands for the trams we take and is the direct object.\n\nCompare the two lessons: der Kollege, der mich kennt (he knows me, nominative) and der Kollege, den ich kenne (I know him, accusative).\n\nWord order and commas do not change: the relative clause follows its noun, starts with a comma and puts its conjugated verb last. If the main sentence continues, close the clause with a second comma.",
-    "zh": "本課用英文講解，請點上方 EN 或中英。"
+    "zh": "關係子句用來補充說明一個名詞。第 33 課的代名詞是子句的主語；本課的代名詞是直接受詞：它表示關係子句裡動作的接受者。英文常對應 who、which、that，或什麼都不加。\n\n性別和單複數仍由名詞決定，但格由代名詞在關係子句裡的角色決定。這些例子裡它是直接受詞，所以用第四格（Akkusativ）：陽性 den、陰性 die、中性 das、複數 die。只有陽性會變。\n\n陽性：Der Bahnhof, den wir gestern gesucht haben, liegt hinter dem Park.（我們昨天找的火車站在公園後面。）Bahnhof 是陽性單數，den 是 gesucht haben 的受詞，所以用第四格。\n\n陰性：Die Brücke, die sie gebaut haben, ist über hundert Meter lang.（他們建的那座橋長超過一百公尺。）\n\n中性：Das Hotel, das du empfohlen hast, liegt direkt am Hafen.（你推薦的那間飯店就在港口邊。）\n\n複數：Die Straßenbahnen, die wir jeden Morgen nehmen, sind meist pünktlich.（我們每天早上搭的路面電車大多很準時。）wir 是 nehmen 的主語；die 代表我們搭的電車，是直接受詞。\n\n比較兩課：der Kollege, der mich kennt（他認識我，主格）和 der Kollege, den ich kenne（我認識他，第四格）。\n\n詞序和逗號都一樣：關係子句緊接在名詞後面，子句前加逗號，變位動詞放子句句尾。主要子句若在後面繼續，才在子句結束處再加一個逗號。"
    },
    {
     "h": "Textbook review",
     "en": "Review eight words from Lektion 3: places around town and getting around. Tap a word to open its card.",
-    "zh": ""
+    "zh": "複習第 3 課的八個單字：市區的地點和交通。點單字可以開啟字卡。"
    },
    {
     "h": "Learn more",
     "en": "Deutsche Welle lays out the accusative relative pronouns. IDS grammis explains the commas around subordinate clauses (§73).\nhttps://learngerman.dw.com/de/relativs%C3%A4tze-akkusativ/l-40577405/gr-40586519\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203",
-    "zh": ""
+    "zh": "德國之聲（DW）整理第四格關係代名詞。IDS grammis 說明從屬子句前後的逗號（§73）。\nhttps://learngerman.dw.com/de/relativs%C3%A4tze-akkusativ/l-40577405/gr-40586519\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203"
    }
   ],
   "words": [
@@ -5787,41 +5789,42 @@
   "grammar": [
    {
     "point": "Object relative pronouns: den / die / das / die",
-    "note": "Gender and number come from the noun; the case comes from the pronoun’s role in the relative clause. As a direct object in these examples, it takes the accusative. Keep the verb at the end and the commas around the clause."
+    "note": "Gender and number come from the noun; the case comes from the pronoun’s role in the relative clause. As a direct object in these examples, it takes the accusative. Keep the verb at the end. A comma comes before the relative clause, and a second comma closes it only when the main clause continues afterwards.",
+    "zh": "性別和單複數由名詞決定，格由代名詞在關係子句裡的角色決定；這些例子裡是直接受詞，所以用第四格。變位動詞放在子句句尾，子句前加逗號；主要子句若在後面繼續，才再加一個收尾逗號。"
    }
   ],
   "practice": [
    {
     "q": "Choose the object relative pronoun (den, die or das): Der Turm, ___ man von weitem sieht, gehört zur Kirche.",
-    "a": "Der Turm, den man von weitem sieht, gehört zur Kirche. Turm is masculine singular and the object of sieht, so the pronoun is accusative den."
+    "a": "Der Turm, den man von weitem sieht, gehört zur Kirche. Turm is masculine singular and the object of sieht, so the pronoun is accusative den. Turm 是陽性單數，是 sieht 的受詞，所以用第四格 den。"
    },
    {
     "q": "Choose the object relative pronoun (den, die or das): Das Hotel, ___ du empfohlen hast, liegt direkt am Hafen.",
-    "a": "Das Hotel, das du empfohlen hast, liegt direkt am Hafen. Hotel is neuter, so the accusative das is the same form as the nominative."
+    "a": "Das Hotel, das du empfohlen hast, liegt direkt am Hafen. Hotel is neuter, so the accusative das is the same form as the nominative. Hotel 是中性，第四格的 das 和主格同形。"
    },
    {
     "q": "Choose the object relative pronoun (den, die or das): Die Brücke, ___ wir gestern fotografiert haben, ist heute gesperrt.",
-    "a": "Die Brücke, die wir gestern fotografiert haben, ist heute gesperrt. Brücke is feminine, and the relative pronoun is the object of fotografiert haben, so die."
+    "a": "Die Brücke, die wir gestern fotografiert haben, ist heute gesperrt. Brücke is feminine, and the relative pronoun is the object of fotografiert haben, so die. Brücke 是陰性，代名詞是 fotografiert haben 的受詞，所以用 die。"
    },
    {
     "q": "Choose the object relative pronoun (den, die or das): Das Fahrrad, ___ ich letzten Monat gekauft habe, fährt sehr schnell.",
-    "a": "Das Fahrrad, das ich letzten Monat gekauft habe, fährt sehr schnell. Fahrrad is neuter, and the pronoun is the object of gekauft habe."
+    "a": "Das Fahrrad, das ich letzten Monat gekauft habe, fährt sehr schnell. Fahrrad is neuter, and the pronoun is the object of gekauft habe. Fahrrad 是中性，代名詞是 gekauft habe 的受詞。"
    },
    {
     "q": "Put the relative clause in order: Den Weg, [er / den / gezeigt / hat / uns], kenne ich auch.",
-    "a": "Den Weg, den er uns gezeigt hat, kenne ich auch. Start with den and put hat last."
+    "a": "Den Weg, den er uns gezeigt hat, kenne ich auch. Start with den and put hat last. 以 den 開頭，把 hat 放在句尾。"
    },
    {
     "q": "Add the two commas: Der Bus den wir nehmen wollten ist schon abgefahren.",
-    "a": "Der Bus, den wir nehmen wollten, ist schon abgefahren. The relative clause interrupts Der Bus ist schon abgefahren."
+    "a": "Der Bus, den wir nehmen wollten, ist schon abgefahren. The relative clause interrupts Der Bus ist schon abgefahren. 關係子句插在主要子句 Der Bus ist schon abgefahren 中間，所以前後各一個逗號。"
    },
    {
     "q": "Combine: Wir besuchen das Hotel. Du hast es empfohlen. Add an object relative clause after das Hotel.",
-    "a": "Wir besuchen das Hotel, das du empfohlen hast. es becomes das inside the new clause, and hast moves to the end."
+    "a": "Wir besuchen das Hotel, das du empfohlen hast. es becomes das inside the new clause, and hast moves to the end. es 在新子句裡換成 das，hast 移到句尾。"
    },
    {
     "q": "Write your own sentence about a thing or place using an object relative clause. Check the pronoun’s case, the comma, and the verb position.",
-    "a": "Model: Die Fahrkarten, die ich gestern gekauft habe, liegen in der Tasche. Fahrkarten is plural, and gekauft habe goes last."
+    "a": "Model: Die Fahrkarten, die ich gestern gekauft habe, liegen in der Tasche. Fahrkarten is plural, and gekauft habe goes last. 範例句：Fahrkarten 是複數，gekauft habe 放在句尾。"
    }
   ],
   "wordGloss": "en"
@@ -5946,18 +5949,18 @@
   "sections": [
    {
     "h": "Grammar: Relative clauses with prepositions",
-    "en": "Lessons 33 and 34 used a relative pronoun on its own: der Kollege, der mich kennt, and der Kollege, den ich kenne. Many verbs, though, need a preposition: warten auf, sprechen von, arbeiten mit, wohnen in. When the relative clause needs that preposition, the preposition moves in front of the relative pronoun and the two stay together: Der Kollege, mit dem ich arbeite, kommt aus Hamburg.\n\nThe preposition decides the case of the pronoun, not the noun before it. The gender and number still come from the noun in the main clause, but the case follows the preposition. This lesson stays with prepositions that take the dative: mit, bei, nach, von, zu, aus, seit, gegenüber.\n\nMasculine: Der Kollege, mit dem ich jeden Tag arbeite, kommt aus Hamburg. (The colleague I work with every day comes from Hamburg.) Kollege is masculine singular and mit takes the dative, so dem.\n\nFeminine: Die Wohnung, in der wir seit drei Jahren wohnen, ist ziemlich klein. (The flat we have lived in for three years is rather small.) Wohnung is feminine and in, as a place, takes the dative, so der.\n\nNeuter: Das Café, von dem alle schwärmen, hat montags geschlossen. (The café everyone raves about is closed on Mondays.) Café is neuter, so von dem, which is usually shortened to vom.\n\nPlural: Die Freunde, bei denen wir übernachten, haben einen Hund. (The friends we are staying with have a dog.) The plural dative form is denen.\n\nA preposition that takes the accusative keeps the accusative, and that is the point of the rule: Das Buch, über das alle reden, habe ich nicht gelesen. (I have not read the book everyone is talking about.) Über takes the accusative, so das, not dem. Learn the preposition together with its case and the pronoun follows.\n\nWord order and commas do not change. The relative clause follows its noun, opens with the preposition plus pronoun, puts the conjugated verb last, and carries a comma on each side. If the relative clause is inside the main clause, both commas stay: Die Wohnung, in der wir wohnen, ist klein.",
-    "zh": "本課用英文講解，請點上方 EN 或中英。"
+    "en": "Lessons 33 and 34 used a relative pronoun on its own: der Kollege, der mich kennt, and der Kollege, den ich kenne. Many verbs, though, need a preposition: warten auf, sprechen von, arbeiten mit, wohnen in. When the relative clause needs that preposition, the preposition moves in front of the relative pronoun and the two stay together: Der Kollege, mit dem ich arbeite, kommt aus Hamburg.\n\nThe preposition decides the case of the pronoun, not the noun before it. The gender and number still come from the noun in the main clause, but the case follows the preposition. This lesson stays with prepositions that take the dative: mit, bei, nach, von, zu, aus, seit, gegenüber.\n\nMasculine: Der Kollege, mit dem ich jeden Tag arbeite, kommt aus Hamburg. (The colleague I work with every day comes from Hamburg.) Kollege is masculine singular and mit takes the dative, so dem.\n\nFeminine: Die Wohnung, in der wir seit drei Jahren wohnen, ist ziemlich klein. (The flat we have lived in for three years is rather small.) Wohnung is feminine and in, as a place, takes the dative, so der.\n\nNeuter: Das Café, von dem alle schwärmen, hat montags geschlossen. (The café everyone raves about is closed on Mondays.) Café is neuter, so von dem, which is usually shortened to vom.\n\nPlural: Die Freunde, bei denen wir übernachten, haben einen Hund. (The friends we are staying with have a dog.) The plural dative form is denen.\n\nA preposition that takes the accusative keeps the accusative, and that is the point of the rule: Das Buch, über das alle reden, habe ich nicht gelesen. (I have not read the book everyone is talking about.) Über takes the accusative, so das, not dem. Learn the preposition together with its case and the pronoun follows.\n\nWord order and commas do not change. The relative clause follows its noun, opens with the preposition plus pronoun, and puts the conjugated verb last. A comma comes before the relative clause, and a second comma closes it only when the main clause continues afterwards: Die Wohnung, in der wir wohnen, ist klein. keeps the closing comma because ist klein follows, while Ich kenne den Kollegen, mit dem du arbeitest. ends with the relative clause and takes no closing comma.",
+    "zh": "第 33、34 課的關係代名詞是單獨出現的：der Kollege, der mich kennt，以及 der Kollege, den ich kenne。不過很多動詞需要介系詞：warten auf、sprechen von、arbeiten mit、wohnen in。關係子句需要這個介系詞時，介系詞會移到關係代名詞前面，兩者緊連：Der Kollege, mit dem ich arbeite, kommt aus Hamburg.\n\n決定代名詞格的是介系詞，不是前面的名詞。性別和單複數仍由主要子句的名詞決定，但格跟著介系詞走。本課只談接第三格（Dativ）的介系詞：mit、bei、nach、von、zu、aus、seit、gegenüber。\n\n陽性：Der Kollege, mit dem ich jeden Tag arbeite, kommt aus Hamburg.（我每天一起工作的同事來自漢堡。）Kollege 是陽性單數，mit 接第三格，所以用 dem。\n\n陰性：Die Wohnung, in der wir seit drei Jahren wohnen, ist ziemlich klein.（我們住了三年的那間公寓相當小。）Wohnung 是陰性，表地點的 in 接第三格，所以用 der。\n\n中性：Das Café, von dem alle schwärmen, hat montags geschlossen.（大家都讚不絕口的那家咖啡館週一公休。）Café 是中性，所以用 von dem，通常縮寫成 vom。\n\n複數：Die Freunde, bei denen wir übernachten, haben einen Hund.（我們借住的那群朋友養了一隻狗。）複數第三格是 denen。\n\n接第四格的介系詞就維持第四格，這正是規則的重點：Das Buch, über das alle reden, habe ich nicht gelesen.（大家都在談的那本書我還沒讀。）über 接第四格，所以用 das，不是 dem。學介系詞時要連它的格一起記，代名詞自然就對。\n\n詞序和逗號都一樣。關係子句緊接在名詞後面，以介系詞加代名詞開頭，變位動詞放在子句句尾。子句前要加逗號，主要子句若在後面繼續，才在子句結束處再加一個逗號：Die Wohnung, in der wir wohnen, ist klein. 後面還有 ist klein，所以要有收尾逗號；Ich kenne den Kollegen, mit dem du arbeitest. 關係子句在句尾結束，就不加收尾逗號。"
    },
    {
     "h": "Textbook review",
     "en": "Review eight words from Lektion 5: everyday student life, from the flat to the library. Tap a word to open its card.",
-    "zh": ""
+    "zh": "複習第 5 課的八個單字：學生日常，從公寓到圖書館。點單字可以開啟字卡。"
    },
    {
     "h": "Learn more",
     "en": "Deutsche Welle explains how the preposition moves in front of the relative pronoun and decides its case. IDS grammis gives the comma rule for subordinate clauses (§73).\nhttps://learngerman.dw.com/en/relative-clauses-with-prepositions/l-60870546/gr-61465673\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203",
-    "zh": ""
+    "zh": "德國之聲（DW）說明介系詞如何移到關係代名詞前面並決定它的格。IDS grammis 說明從屬子句前後的逗號（§73）。\nhttps://learngerman.dw.com/en/relative-clauses-with-prepositions/l-60870546/gr-61465673\nhttps://grammis.ids-mannheim.de/rechtschreibung/6203"
    }
   ],
   "words": [
@@ -5973,41 +5976,42 @@
   "grammar": [
    {
     "point": "Relative pronouns with a preposition: mit dem / in der / von dem / bei denen",
-    "note": "The preposition comes first and stays next to the pronoun. Gender and number come from the noun in the main clause; the case comes from the preposition. With dative prepositions: dem, der, dem, denen. Keep the verb at the end and a comma on each side."
+    "note": "The preposition comes first and stays next to the pronoun. Gender and number come from the noun in the main clause; the case comes from the preposition. With dative prepositions: dem, der, dem, denen. Keep the verb at the end. A comma comes before the relative clause, and a second comma closes it only when the main clause continues afterwards.",
+    "zh": "介系詞放前面，緊貼著代名詞。性別和單複數由主要子句的名詞決定，格由介系詞決定；接第三格的介系詞用 dem、der、dem、denen。變位動詞放在子句句尾，子句前加逗號；主要子句若在後面繼續，才再加一個收尾逗號。"
    }
   ],
   "practice": [
    {
     "q": "Choose the relative pronoun (dem, der or denen): Der Kollege, mit ___ ich das Projekt bespreche, ist heute krank.",
-    "a": "Der Kollege, mit dem ich das Projekt bespreche, ist heute krank. Kollege is masculine singular and mit takes the dative, so dem."
+    "a": "Der Kollege, mit dem ich das Projekt bespreche, ist heute krank. Kollege is masculine singular and mit takes the dative, so dem. Kollege 是陽性單數，mit 接第三格，所以用 dem。"
    },
    {
     "q": "Choose the relative pronoun (dem, der or denen): Die Bibliothek, in ___ ich meistens lerne, schließt um acht.",
-    "a": "Die Bibliothek, in der ich meistens lerne, schließt um acht. Bibliothek is feminine, and in as a place takes the dative, so der."
+    "a": "Die Bibliothek, in der ich meistens lerne, schließt um acht. Bibliothek is feminine, and in as a place takes the dative, so der. Bibliothek 是陰性，表地點的 in 接第三格，所以用 der。"
    },
    {
     "q": "Choose the relative pronoun (dem, der or denen): Das Café, von ___ Marie immer spricht, liegt am Markt.",
-    "a": "Das Café, von dem Marie immer spricht, liegt am Markt. Café is neuter, so von dem, usually shortened to vom."
+    "a": "Das Café, von dem Marie immer spricht, liegt am Markt. Café is neuter, so von dem, usually shortened to vom. Café 是中性，所以用 von dem，通常縮寫成 vom。"
    },
    {
     "q": "Choose the relative pronoun (dem, der or denen): Die Nachbarn, bei ___ wir Kaffee trinken, sind verreist.",
-    "a": "Die Nachbarn, bei denen wir Kaffee trinken, sind verreist. Nachbarn is plural, and the plural dative form is denen."
+    "a": "Die Nachbarn, bei denen wir Kaffee trinken, sind verreist. Nachbarn is plural, and the plural dative form is denen. Nachbarn 是複數，複數第三格是 denen。"
    },
    {
     "q": "Put the relative clause in order: Die Mensa, [wir / in / essen / der], ist heute voll.",
-    "a": "Die Mensa, in der wir essen, ist heute voll. Start with the preposition, then the pronoun, and put the conjugated verb last."
+    "a": "Die Mensa, in der wir essen, ist heute voll. Start with the preposition, then the pronoun, and put the conjugated verb last. 先放介系詞，再放代名詞，變位動詞放在句尾。"
    },
    {
     "q": "Add the two commas: Der Freund mit dem ich früher zur Uni gefahren bin wohnt jetzt in Berlin.",
-    "a": "Der Freund, mit dem ich früher zur Uni gefahren bin, wohnt jetzt in Berlin. One comma before the relative clause and one after it."
+    "a": "Der Freund, mit dem ich früher zur Uni gefahren bin, wohnt jetzt in Berlin. One comma before the relative clause and one after it, because the main clause continues with wohnt jetzt in Berlin. 關係子句插在主要子句 Der Freund wohnt jetzt in Berlin 中間，所以前後各一個逗號。"
    },
    {
     "q": "Choose the preposition with its pronoun: Das Buch, ___ alle reden, habe ich nicht gelesen.",
-    "a": "Das Buch, über das alle reden, habe ich nicht gelesen. Über takes the accusative, so das, not dem. The preposition decides the case."
+    "a": "Das Buch, über das alle reden, habe ich nicht gelesen. Über takes the accusative, so das, not dem. The preposition decides the case. über 接第四格，所以用 das，不是 dem；格由介系詞決定。"
    },
    {
     "q": "Find and fix the mistake: Die Frau, mit dem ich gesprochen habe, arbeitet in der Bibliothek.",
-    "a": "Die Frau, mit der ich gesprochen habe, arbeitet in der Bibliothek. Frau is feminine, so the dative pronoun is der."
+    "a": "Die Frau, mit der ich gesprochen habe, arbeitet in der Bibliothek. Frau is feminine, so the dative pronoun is der. Frau 是陰性，第三格的代名詞是 der。"
    }
   ],
   "wordGloss": "en"
