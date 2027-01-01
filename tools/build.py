@@ -79,26 +79,41 @@ def md_to_html(md):
 wj=rd('words.json').strip()
 js=rd('app.js').replace('__WORDS__',wj)
 
-# Guard: no lesson may ship the old English-only zh pointer, and the lesson being added
-# must carry real Traditional Chinese in its sections, grammar card and practice answers.
-_POINTER = '\u672c\u8ab2\u7528\u82f1\u6587\u8b1b\u89e3'
-def _cjk(s): return sum(1 for c in (s or '') if '\u3400' <= c <= '\u9fff')
-def check_zh(lessons):
+# Guard: no lesson may ship the old English-only zh pointer, and any lesson this build ADDS
+# (an id absent from the base HTML) must carry real Traditional Chinese in its sections,
+# grammar card and practice answers. Lessons already published are not re-gated, so a
+# baseline rebuild of main still reproduces the live bytes.
+_POINTER = '本課用英文講解'
+def _is_han(c): return 0x3400 <= ord(c) <= 0x9fff
+def _cjk(s): return sum(1 for c in (s or '') if _is_han(c))
+def _zh_run(s):
+    best = cur = 0
+    for c in (s or ''):
+        if _is_han(c):
+            cur += 1
+            if cur > best: best = cur
+        else:
+            cur = 0
+    return best
+def check_zh(lessons, base_html=''):
     for l in lessons:
         for s in l.get('sections') or []:
             assert _POINTER not in (s.get('zh') or ''), str(l.get('id')) + ': English-only zh pointer in a section'
         for g in l.get('grammar') or []:
             assert _POINTER not in (g.get('zh') or ''), str(l.get('id')) + ': English-only zh pointer in the grammar card'
-    new = lessons[-1]
-    for i, s in enumerate(new.get('sections') or []):
-        if len((s.get('en') or '').strip()) >= 40:
-            assert _cjk(s.get('zh')) >= 20, str(new.get('id')) + ': section %d needs a full Chinese explanation' % i
-    for g in new.get('grammar') or []:
-        if len((g.get('note') or '').strip()) >= 40:
-            assert _cjk(g.get('zh')) >= 20, str(new.get('id')) + ': grammar card needs a full Chinese note'
-    for i, p in enumerate(new.get('practice') or []):
-        assert _cjk(p.get('a')) >= 3, str(new.get('id')) + ': practice answer %d needs Chinese' % i
-check_zh(json.loads(rd('lessons.json')))
+    for l in lessons:
+        if base_html and ('"' + str(l.get('id')) + '"') in base_html:
+            continue
+        for i, s in enumerate(l.get('sections') or []):
+            if len((s.get('en') or '').strip()) >= 40:
+                assert _cjk(s.get('zh')) >= 20, str(l.get('id')) + ': section %d needs a full Chinese explanation' % i
+        for g in l.get('grammar') or []:
+            if len((g.get('note') or '').strip()) >= 40:
+                assert _cjk(g.get('zh')) >= 20, str(l.get('id')) + ': grammar card needs a full Chinese note'
+        for i, p in enumerate(l.get('practice') or []):
+            assert _zh_run(p.get('a')) >= 4, str(l.get('id')) + ': practice answer %d needs a Chinese explanation, not just Japanese or a label' % i
+_base_html = open(args.release_base_html if args.release_base_html else os.path.join(R, 'index.html'), encoding='utf-8').read()
+check_zh(json.loads(rd('lessons.json')), _base_html)
 js=js.replace('__LESSONS__',rd('lessons.json').strip())
 import json as _json
 _w=_json.loads(wj)
