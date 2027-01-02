@@ -6308,5 +6308,82 @@
     "a": "範例：冷蔵庫にビールが冷やしてある。意思是有啤酒冰在冰箱裡，是有人刻意先冰好的狀態。"
    }
   ]
+ },
+ {
+  "id": "2027-01-03-sun",
+  "num": 12,
+  "date": "2027-01-03",
+  "lang": "mixed",
+  "title": "Japanese + German - Quiz 12 (review)",
+  "sections": [
+   {
+    "h": "Japanese part 日文",
+    "en": "(1) Choose ながら or て (two actions at the same time): 父はいつも音楽を聞き＿＿＿、新聞を読んでいます。\n(2) Rewrite with ～ながら: My brother talks on the phone while he walks. (散歩する)\n(3) Choose ておく or てしまう: 会議の資料を前もってコピーし＿＿＿。\n(4) Choose ておく or てしまう: 昨日、大切な書類をなくし＿＿＿。\n(5) Choose ておく or てある: 会議の前に、窓を開けて＿＿＿。 (open it in advance, so the room airs out)",
+    "zh": "(1) 選 ながら 或 て（兩個動作同時進行）：父はいつも音楽を聞き＿＿＿、新聞を読んでいます。\n(2) 用 ～ながら 改寫：哥哥一邊散步一邊講電話。（散歩する）\n(3) 選 ておく 或 てしまう：会議の資料を前もってコピーし＿＿＿。\n(4) 選 ておく 或 てしまう：昨日、大切な書類をなくし＿＿＿。\n(5) 選 ておく 或 てある：会議の前に、窓を開けて＿＿＿。（事先打開，讓空氣流通）"
+   },
+   {
+    "h": "German part 德文",
+    "en": "(6) Choose the relative pronoun (subject): Das ist der Lehrer, ___ uns jeden Tag unterrichtet.\n(7) Choose the relative pronoun (object): Der Film, ___ wir gestern gesehen haben, war langweilig.\n(8) Choose the preposition with its pronoun: Die Frau, mit ___ ich gesprochen habe, arbeitet hier.\n(9) Choose wo or was: Das ist das Dorf, ___ meine Großeltern wohnen.\n(10) Choose wo or was: Er hat alles gegessen, ___ auf dem Tisch stand.",
+    "zh": "(6) 選關係代名詞（主格）：Das ist der Lehrer, ___ uns jeden Tag unterrichtet.\n(7) 選關係代名詞（第四格）：Der Film, ___ wir gestern gesehen haben, war langweilig.\n(8) 選介系詞＋代名詞：Die Frau, mit ___ ich gesprochen habe, arbeitet hier.\n(9) 選 wo 或 was：Das ist das Dorf, ___ meine Großeltern wohnen.\n(10) 選 wo 或 was：Er hat alles gegessen, ___ auf dem Tisch stand."
+   },
+   {
+    "h": "Answers 答案",
+    "en": "Answers:\n\n(6) Das ist der Lehrer, der uns jeden Tag unterrichtet. Lehrer is masculine singular and the pronoun is the subject of unterrichtet, so the nominative der.\n(7) Der Film, den wir gestern gesehen haben, war langweilig. Film is masculine singular and the pronoun is the object of gesehen haben, so the accusative den.\n(8) Die Frau, mit der ich gesprochen habe, arbeitet hier. Frau is feminine and mit takes the dative, so der.\n(9) Das ist das Dorf, wo meine Großeltern wohnen. The clause says where they live, so the relative adverb wo.\n(10) Er hat alles gegessen, was auf dem Tisch stand. Alles is an indefinite neuter pronoun, so was.",
+    "zh": "答案：\n\n(1) ながら。父はいつも音楽を聞きながら、新聞を読んでいます。（爸爸總是一邊聽音樂一邊看報紙。）いつも 和「一邊…一邊…」的語境指出兩件事同時進行，所以用 ながら；兩個動作有先後順序時才用 て。\n\n(2) 兄は散歩しながら電話で話しています。（哥哥一邊散步一邊講電話。）ながら 接在動詞ます形去掉ます之後，後面放主要動作。\n\n(3) ておいた。会議の資料を前もってコピーしておいた。（事先把會議資料影印好了。）為了之後方便而先做，用 ておく。\n\n(4) てしまった。昨日、大切な書類をなくしてしまった。（昨天把重要的文件弄丟了。）不小心造成的結果，用 てしまう。\n\n(5) おいてください（或 おく）。会議の前に、窓を開けておいてください。（開會前先把窗戶打開。）這是為了之後而先做的動作，用 ておく；如果是描述窗戶已經開著、有人刻意開的狀態，才用 窓が開けてある。\n\n(6) der。Das ist der Lehrer, der uns jeden Tag unterrichtet.（那就是每天教我們的那位老師。）Lehrer 是陽性單數，關係代名詞在子句裡當主詞，用主格 der。\n\n(7) den。Der Film, den wir gestern gesehen haben, war langweilig.（我們昨天看的那部電影很無聊。）Film 是陽性單數，關係代名詞是 gesehen haben 的受詞，用第四格 den。\n\n(8) der。Die Frau, mit der ich gesprochen habe, arbeitet hier.（跟我說話的那位女士在這裡工作。）Frau 是陰性，mit 接第三格，所以用 der。\n\n(9) wo。Das ist das Dorf, wo meine Großeltern wohnen.（那就是我祖父母住的村子。）關係子句說的是地點，用關係副詞 wo。\n\n(10) was。Er hat alles gegessen, was auf dem Tisch stand.（他把桌上的東西全吃光了。）alles 是不定中性代名詞，後面用 was。"
+   }
+  ],
+  "words": [
+   "jpl36-09",
+   "jpl35-21",
+   "jpl34-04"
+  ],
+  "grammar": [
+   {
+    "point": "Review scope 複習範圍",
+    "note": "複習本週新學的文法，每一題只有一個正確答案。日文第 35 到 37 課：～ながら、～ておく／～てしまう、～てある。德文第 33 到 36 課：關係子句 der／die／das 的主格與第四格、介系詞＋關係代名詞、wo 與 was。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "選 ながら 或 て（兩個動作同時進行）：父はいつも音楽を聞き＿＿＿、新聞を読んでいます。",
+    "a": "ながら。父はいつも音楽を聞きながら、新聞を読んでいます。（爸爸總是一邊聽音樂一邊看報紙。）いつも 和「一邊…一邊…」的語境指出兩件事同時進行，所以用 ながら；兩個動作有先後順序時才用 て。"
+   },
+   {
+    "q": "用 ～ながら 改寫：哥哥一邊散步一邊講電話。（散歩する）",
+    "a": "兄は散歩しながら電話で話しています。（哥哥一邊散步一邊講電話。）ながら 接在動詞ます形去掉ます之後，後面放主要動作。"
+   },
+   {
+    "q": "選 ておく 或 てしまう：会議の資料を前もってコピーし＿＿＿。",
+    "a": "ておいた。会議の資料を前もってコピーしておいた。（事先把會議資料影印好了。）為了之後方便而先做，用 ておく。"
+   },
+   {
+    "q": "選 ておく 或 てしまう：昨日、大切な書類をなくし＿＿＿。",
+    "a": "てしまった。昨日、大切な書類をなくしてしまった。（昨天把重要的文件弄丟了。）不小心造成的結果，用 てしまう。"
+   },
+   {
+    "q": "選 ておく 或 てある：会議の前に、窓を開けて＿＿＿。（事先打開，讓空氣流通）",
+    "a": "おいてください（或 おく）。会議の前に、窓を開けておいてください。（開會前先把窗戶打開。）這是為了之後而先做的動作，用 ておく；如果是描述窗戶已經開著、有人刻意開的狀態，才用 窓が開けてある。"
+   },
+   {
+    "q": "選關係代名詞（主格）：Das ist der Lehrer, ___ uns jeden Tag unterrichtet.",
+    "a": "der。Das ist der Lehrer, der uns jeden Tag unterrichtet.（那就是每天教我們的那位老師。）Lehrer 是陽性單數，關係代名詞在子句裡當主詞，用主格 der。"
+   },
+   {
+    "q": "選關係代名詞（第四格）：Der Film, ___ wir gestern gesehen haben, war langweilig.",
+    "a": "den。Der Film, den wir gestern gesehen haben, war langweilig.（我們昨天看的那部電影很無聊。）Film 是陽性單數，關係代名詞是 gesehen haben 的受詞，用第四格 den。"
+   },
+   {
+    "q": "選介系詞＋代名詞：Die Frau, mit ___ ich gesprochen habe, arbeitet hier.",
+    "a": "der。Die Frau, mit der ich gesprochen habe, arbeitet hier.（跟我說話的那位女士在這裡工作。）Frau 是陰性，mit 接第三格，所以用 der。"
+   },
+   {
+    "q": "選 wo 或 was：Das ist das Dorf, ___ meine Großeltern wohnen.",
+    "a": "wo。Das ist das Dorf, wo meine Großeltern wohnen.（那就是我祖父母住的村子。）關係子句說的是地點，用關係副詞 wo。"
+   },
+   {
+    "q": "選 wo 或 was：Er hat alles gegessen, ___ auf dem Tisch stand.",
+    "a": "was。Er hat alles gegessen, was auf dem Tisch stand.（他把桌上的東西全吃光了。）alles 是不定中性代名詞，後面用 was。"
+   }
+  ]
  }
 ]

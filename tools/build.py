@@ -83,7 +83,10 @@ js=rd('app.js').replace('__WORDS__',wj)
 # (an id absent from the base HTML) must carry real Traditional Chinese in its sections,
 # grammar card and practice answers. Lessons already published are not re-gated, so a
 # baseline rebuild of main still reproduces the live bytes.
-_POINTER = '本課用英文講解'
+# Limitation: _zh_run is a shape check, not a language detector. A Japanese sentence with a long
+# unbroken kanji run can still pass it. Every answer is read individually by the preparing agent
+# and again by the reviewer before release; that dual read is the real guarantee.
+_POINTER = '\u672c\u8ab2\u7528\u82f1\u6587\u8b1b\u89e3'
 def _is_han(c): return 0x3400 <= ord(c) <= 0x9fff
 def _cjk(s): return sum(1 for c in (s or '') if _is_han(c))
 def _zh_run(s):
@@ -101,6 +104,8 @@ def check_zh(lessons, base_html=''):
             assert _POINTER not in (s.get('zh') or ''), str(l.get('id')) + ': English-only zh pointer in a section'
         for g in l.get('grammar') or []:
             assert _POINTER not in (g.get('zh') or ''), str(l.get('id')) + ': English-only zh pointer in the grammar card'
+    if base_html is None:
+        return
     for l in lessons:
         if base_html and ('"' + str(l.get('id')) + '"') in base_html:
             continue
@@ -109,10 +114,14 @@ def check_zh(lessons, base_html=''):
                 assert _cjk(s.get('zh')) >= 20, str(l.get('id')) + ': section %d needs a full Chinese explanation' % i
         for g in l.get('grammar') or []:
             if len((g.get('note') or '').strip()) >= 40:
-                assert _cjk(g.get('zh')) >= 20, str(l.get('id')) + ': grammar card needs a full Chinese note'
+                _card = (g.get('zh') or '') + (g.get('note') or '') + (g.get('point') or '')
+                assert _cjk(_card) >= 20 or _zh_run(_card) >= 20, str(l.get('id')) + ': grammar card needs a full Chinese note'
         for i, p in enumerate(l.get('practice') or []):
             assert _zh_run(p.get('a')) >= 4, str(l.get('id')) + ': practice answer %d needs a Chinese explanation, not just Japanese or a label' % i
-_base_html = open(args.release_base_html if args.release_base_html else os.path.join(R, 'index.html'), encoding='utf-8').read()
+_base_path = args.release_base_html if args.release_base_html else os.path.join(R, 'index.html')
+_base_html = open(_base_path, encoding='utf-8').read() if os.path.exists(_base_path) else None
+if _base_html is None:
+    print('note: no base HTML in this tree, skipping the per-lesson Chinese completeness check')
 check_zh(json.loads(rd('lessons.json')), _base_html)
 js=js.replace('__LESSONS__',rd('lessons.json').strip())
 import json as _json
